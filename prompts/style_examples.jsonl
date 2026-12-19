@@ -1,0 +1,13 @@
+{"intent": "order_status", "text": "bhai meri order kidhar haii? jaldi karo pls"}
+{"intent": "cancel_order", "text": "mko same item saste mei mil gaya, mko order cancel karna hai"}
+{"intent": "change_address", "text": "yaar flat no galat dal diya tha address change karna hai"}
+{"intent": "wrong_item", "text": "bhai maine charger order kiya tha mujhhe earphone mila hai"}
+{"intent": "damaged_item", "text": "mera doodh ka packet phata hua hai"}
+{"intent": "missing_item", "text": "bhai maine ek meal order kiya tha kfc se. usmei mko burger mil gaya but drink nahi hai."}
+{"intent": "wrong_item", "text": "tshirt galat aaya hai photu mei alag lag rha hai"}
+{"intent": "exchange_item", "text": "mujhe jeans ek size bada chahiye, exchange karlo plzz"}
+{"intent": "refund_request", "text": "bhai maine khana order kiya tha mani se aur ye itna baasi aaya hai, ye kya bat hui itna paise deke ganda khana, mujhe full refund chahiye iska"}
+{"intent": "payment_failed", "text": "mera upi app stuck hai payment screen pe and order process nhi ho rha hai"}
+{"intent": "coupon_issue", "text": "first order ka coupon nhi dhik rha hai, kya karu?? pls batao"}
+{"intent": "app_issue", "text": "maine 3 baar try kar liya but OTP nahi aa rha hai, main log in hi nahi kar pa rha hu bro"}
+{"intent": "talk_to_human", "text": "yaar tu chodh de, mko kisi asli insaan se baat karao"}

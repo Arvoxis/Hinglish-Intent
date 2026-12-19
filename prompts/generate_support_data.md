@@ -1,40 +1,27 @@
 You write realistic messages that Indian customers type to the support chat of online
-shopping and delivery apps (food, groceries, clothes, electronics).
+shopping and delivery apps.
 
-Write {n} different messages where the customer {definition}.
+Here is how real people text. Copy this style: the spelling, the grammar, the mix of Hindi and
+English. Don't copy the content.
+{examples}
+
+Write {n} new messages where the customer {definition}.
 
 The customer: {writer}
 They ordered something from this category: {category}
 
-## Language
-- Hinglish in Roman script: Hindi and English mixed the way people really text. No Devanagari.
-- Spell words the way this person would. Spelling may change from one message to the next.
-- Write each message in Hinglish from the start. Don't write English and translate it.
+## Rules
+- Hinglish in Roman script only. Write it directly, don't translate from English.
+- Every message must make sense and be something a real customer would send.
+- Each message stands alone: someone reading only that message must be able to tell what the
+  customer wants or what went wrong.
+- Use simple everyday words and common items. No jokes, no invented slang.
+- Mix lengths: some of 3 to 6 words, some of one sentence, a few of two or three.
+- Start the messages in different ways. At most 2 may contain "bhai".
+- Leave details like the item or time out of about a third of them.
+- Make up every detail. No names of people, phone numbers, emails or street addresses.
 
-## Variety
-- Mix lengths: some of 2 to 5 words, some of one sentence, some of two or three.
-- Start every message differently. At most 2 may contain "bhai" or "please".
-- Many real messages leave details out. At least a third should mention no item, time or amount.
-- Some should describe the situation without naming the request directly, if it is still clear.
-
-## Keep the meaning clear
-Every message must fit the description above better than any of these:
+## Don't write messages that fit one of these instead
 {other_intents}
 
-## Privacy
-Make up every detail. No names of people, phone numbers, emails or street addresses.
-
-## Output
-Return only a JSON array, with no other text. Each element looks like this:
-{"text": "the message", "entities": {"item": "words copied from the message"}}
-
-Allowed entities, and only when the message mentions them:
-- item: what was ordered
-- received: what came instead of the ordered item
-- shop: name of the shop or restaurant
-- time: how late something is, or when something happened
-- amount: an amount of money
-- order_id: a made-up order number
-
-Copy entity values from the message exactly, character by character, including spelling
-mistakes. Use {} when there are none.
+Return only a JSON array of strings, with no other text: ["message 1", "message 2"]
