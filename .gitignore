@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Downloaded data (recreate with scripts/download_massive.py)
+data/raw/
+
+# Trained models
+models/
+*.safetensors
+*.gguf
+
+# Python
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
