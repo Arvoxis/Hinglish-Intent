@@ -1,0 +1,10 @@
+{"id": 1, "writer": "w1", "text": "mera khaana ab tak nhi aaya, ek ghanta late hai", "intent": "order_status", "entities": {"item": "khaana", "time": "ek ghanta"}}
+{"id": 2, "writer": "w1", "text": "wrong order hogaya hai, i want to cancel it.", "intent": "cancel_order", "entities": {}}
+{"id": 3, "writer": "w1", "text": "maine jo order kiya tha vo aaya hi nhi, ek dusra item aagaya hai", "intent": "wrong_item", "entities": {}}
+{"id": 4, "writer": "w1", "text": "maine ek glass order kiya tha, vo toota hua hai", "intent": "damaged_item", "entities": {"item": "glass"}}
+{"id": 5, "writer": "w1", "text": "mera refund ab tak nhi aaya hai, 2 din pehle apply kiya tha", "intent": "refund_status", "entities": {"time": "2 din pehle"}}
+{"id": 6, "writer": "w1", "text": "maine red color shirt order kiya tha mko blue aaya hai, isko return karna hai", "intent": "return_item", "entities": {"item": "red color shirt", "received": "blue"}}
+{"id": 7, "writer": "w1", "text": "maine xy shop se chips order kiya tha 1 ghante pehle, ab tak nhi aaya hai kitna time?", "intent": "order_status", "entities": {"item": "chips", "shop": "xy shop", "time": "1 ghante pehle"}}
+{"id": 8, "writer": "w1", "text": "mera khaana aane mei kitna time hai?", "intent": "order_status", "entities": {"item": "khaana"}}
+{"id": 9, "writer": "w1", "text": "order cancel kaise karte hai? galti se hogaya hai", "intent": "cancel_order", "entities": {}}
+{"id": 10, "writer": "w1", "text": "aapke website mei kuch bug hai, main dilivery nhi dhek pa rha hu", "intent": "app_issue", "entities": {}}
