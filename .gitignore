@@ -1,7 +1,7 @@
 # Secrets
 .env
 
-# Downloaded data (recreate with scripts/download_massive.py)
+# Downloaded data (recreate with scripts/download_hinglish_top.py)
 data/raw/
 
 # Trained models
