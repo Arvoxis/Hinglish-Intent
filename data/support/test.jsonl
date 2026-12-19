@@ -8,3 +8,23 @@
 {"id": 8, "writer": "w1", "text": "mera khaana aane mei kitna time hai?", "intent": "order_status", "entities": {"item": "khaana"}}
 {"id": 9, "writer": "w1", "text": "order cancel kaise karte hai? galti se hogaya hai", "intent": "cancel_order", "entities": {}}
 {"id": 10, "writer": "w1", "text": "aapke website mei kuch bug hai, main dilivery nhi dhek pa rha hu", "intent": "app_issue", "entities": {}}
+{"id": 11, "writer": "w2", "text": "Maine total 3 bottles mangayi thi but mujhe 2 hi mili hai toh iska complaint register karo", "intent": "missing_item", "entities": {"item": "bottles"}}
+{"id": 12, "writer": "w2", "text": "Maine order kiya tha uske paise cut hue hai bank se but order place nhi hui hai toh pls dekho and update karo", "intent": "payment_failed", "entities": {}}
+{"id": 13, "writer": "w2", "text": "main jo order kiya tha vo mere naye address ke badle purane address pe gyahai toh vo pls agar ho paaye toh naye address bhej dijiye", "intent": "change_address", "entities": {}}
+{"id": 14, "writer": "w2", "text": "Maine ek phone cover mangaya tha vo pura tuta hua aya hai toh agar aap isko replace kar do yaa fir refund kar do pls", "intent": "exchange_item", "entities": {"item": "phone cover"}}
+{"id": 15, "writer": "w2", "text": "Maine jo order kiya tha uska 2 din se tracking same hi chal rha hai and update nhi hai toh pls tracking update kar doo", "intent": "order_status", "entities": {"time": "2 din"}}
+{"id": 16, "writer": "w3", "text": "Maine teen saman mangvya tha , unme se 2 he saman aya hai", "intent": "missing_item", "entities": {}}
+{"id": 17, "writer": "w3", "text": "Mere account se paise toh deduct hogye lekin mera order place nhi hua", "intent": "payment_failed", "entities": {}}
+{"id": 18, "writer": "w3", "text": "Mera order jo maine place kiya voh mere purane ghar ke address pe jaarha hai", "intent": "change_address", "entities": {}}
+{"id": 19, "writer": "w3", "text": "maine jo phone cover mnavaya tha voh tuta hua /cracked aaya hai", "intent": "damaged_item", "entities": {"item": "phone cover"}}
+{"id": 20, "writer": "w3", "text": "kalse tracking move nhi hua hai jaha pe tha kal vahi pe hai aaj bhi", "intent": "order_status", "entities": {"time": "kalse"}}
+{"id": 21, "writer": "w4", "text": "Maine 3 chize order ki thi par usmese sirf 2 hi recieve hui hai so plz look into it and deliver the missing order or initiate refund.", "intent": "missing_item", "entities": {}}
+{"id": 22, "writer": "w4", "text": "Maine apne order ke liye pay kiyaa par app mai meri order placed nhi dikhaa rhi please meri order placed krdo", "intent": "payment_failed", "entities": {}}
+{"id": 23, "writer": "w4", "text": "Maine naye address pe khaana order kiya tha par puraane address dikhaa rha app pe. If possible address change kro.", "intent": "change_address", "entities": {"item": "khaana"}}
+{"id": 24, "writer": "w4", "text": "Maine ek phone cover order kiya thaa par uski quality ekdum hi kharaab thi I want to return the product and refund chahiye.", "intent": "return_item", "entities": {"item": "phone cover"}}
+{"id": 25, "writer": "w4", "text": "Maine kal order placed kiyaa thaa abhi tak order ship nhi huaa. Track krne par bhi koi update nhi hai. Please jaraa dekhiye", "intent": "order_status", "entities": {"time": "kal"}}
+{"id": 26, "writer": "w5", "text": "Mera discount code kaam nahi kar raha hai", "intent": "coupon_issue", "entities": {}}
+{"id": 27, "writer": "w5", "text": "Bot repeat ho raha hai, insaan se baat karna hai mujhe", "intent": "talk_to_human", "entities": {}}
+{"id": 28, "writer": "w5", "text": "Mujhe refund chahiye, khana thanda deliver hua hai", "intent": "refund_request", "entities": {"item": "khana"}}
+{"id": 29, "writer": "w5", "text": "Ek hafta ho gaya hai aur ab tak refund nahi mila", "intent": "refund_status", "entities": {"time": "Ek hafta"}}
+{"id": 30, "writer": "w5", "text": "Kisi aur ka order mere paas aa gaya hai", "intent": "wrong_item", "entities": {}}

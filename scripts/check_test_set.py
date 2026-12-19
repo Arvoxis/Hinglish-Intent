@@ -13,7 +13,7 @@ TEST_FILE = Path(__file__).resolve().parent.parent / "data" / "support" / "test.
 # Meanings are in data/support/LABELS.md
 INTENTS = [
     "order_status", "cancel_order", "change_address", "wrong_item", "damaged_item",
-    "missing_item", "return_item", "refund_request", "refund_status", "payment_failed",
+    "missing_item", "return_item", "exchange_item", "refund_request", "refund_status", "payment_failed",
     "coupon_issue", "app_issue", "talk_to_human",
 ]  # fmt: skip
 ENTITIES = ["item", "received", "shop", "time", "amount", "order_id"]
