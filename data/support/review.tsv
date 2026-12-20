@@ -1,0 +1,197 @@
+verdict	line	intent	message	details
+	6	order_status	bhai itna late kyu? ghar pe khana nahi hai
+x	413	order_status	speaker pakda karo jaldi	item: speaker
+	583	order_status	bhai meri grocery order kaunsa raste pr hai jaldi bhejo
+	590	order_status	bhai delivery bahut delayed hai kyu
+	594	order_status	kitni der lagi ab tak
+	596	order_status	please update do order ka
+	777	order_status	my food is still pending, please update me
+	785	order_status	food pack ho chuka hai but rider nahi nikla
+	786	order_status	please expedite my delivery, urgent meeting hai
+	789	order_status	my lunch is late, please check the rider location
+	1398	order_status	order 2 ghante pehle diya tha, abhi bhi 'packing' likha hai, jaldi lao pls	time: 2 ghante
+x	1401	order_status	doodh aur roti ke liye order kiya tha, abhi tak bahar nikle hi nahi, mujhe dar lag rha hai
+	1407	order_status	mujhe pata hai ramzan hai par itna time kyu? 1 ghanta se vahi status hai	time: 1 ghanta
+	1409	order_status	aaj ka order kab tak aayega, main soch rhi thi ke skip kar doon
+	22	cancel_order	ye light green rug mujhe nahi chahiye, usse hata do order se	item: light green rug
+	250	cancel_order	mujhe ye phone chahiye nahi
+	251	cancel_order	cancel kaise kiya jata hai
+	260	cancel_order	bilkul mat bhejna, cancel karo
+	465	cancel_order	cushion cover ka order delete karna hai	item: cushion cover
+	469	cancel_order	curtain rod ka order hata do	item: curtain rod
+	472	cancel_order	study table ka order cancel karna hai	item: study table
+	914	cancel_order	delivery aane se pehle batao, cancel karna hai
+	918	cancel_order	cancel kiya toh kya hoga aage
+	1096	cancel_order	maine ghar ke saaman order kiye the, abhi nahi bheje jaye toh theek hai, cancel kar do
+refund_request	1099	cancel_order	ye item mujhe abhi zarurat nahi, kya refund milega?
+	1101	cancel_order	mujhe pata nahi ki cancel karna hai ya nahi, ek baar batao kya kare
+	1313	cancel_order	size galat hai, cancel and refund chahiye
+	1319	cancel_order	delivery pehle aaye bina cancel karo na
+	34	change_address	mukam ka name typo tha, please update karo
+	37	change_address	mai address edit karna chahta hu
+	272	change_address	galat pata daal diya, sahi karo yaar
+	538	change_address	kya main abhi address change kar sakti hu? delivery aane se pehle?
+	540	change_address	mujhe lag rha hai address block me galti hai, sahi karo pls
+	745	change_address	gaali no galti se 12 dal diya tha, 14 karna padega
+	850	change_address	address change karo pls
+x	855	change_address	yaar build ng 4 se 12 pe bhejna hai
+	1057	change_address	delivery pincode change karna hai
+	1064	change_address	abhi ghar pe nahi, dukaan ke aage bhejo
+	1067	change_address	parking lot me nahi, 3rd floor pe chhodo pls
+	1241	change_address	maine 204 likha hai but 240 me rehta hu. change karo
+	1247	change_address	gali ka naam galat likha tha. naya bhej do
+	1442	change_address	bhai address galat hai, delivery wale ghr aayenge to kya karunga
+	40	wrong_item	paneer alag brand ka aaya hai order me	item: paneer
+recieved entity?	41	wrong_item	bhai maine atta ka packet liya tha, mujhe puri ka packet mila hai	item: atta
+	47	wrong_item	egg tray me ande to hain lekin size galat hai	item: ande
+	51	wrong_item	maine fresh fruit manga tha, stale mile hain par item hi galat hai	item: fruit
+	427	wrong_item	parclet me kuch aur hai jo maine nahi order kiya	received: kuch aur
+	640	wrong_item	parcel me wo cheez nahi hai jo order ki thi
+	830	wrong_item	mujhe thali chahiye thi, par dal ke saath chapati aa gayi	item: thali, received: dal ke saath chapati
+	835	wrong_item	meri ordering mein ghalat ho gaya lag raha hai
+	988	wrong_item	hi, ye kya cheez hai? maine balm mangaya tha	item: balm
+	992	wrong_item	photo dekh kar order kiya tha par sach mein alag hi cheez hai
+	1197	wrong_item	yaar meri face cream ki jagah koi andi cheez aayi hai	item: face cream, received: andi cheez
+	1202	wrong_item	mera perfume nahi ya koi gandi cheez aayi	item: perfume, received: gandi cheez
+	1207	wrong_item	face pack nahi kya aaya hai ye	item: face pack, received: kya aaya
+	1209	wrong_item	mera order check karo galat cheez bheji hai	received: galat cheez
+x	61	damaged_item	paira phisla, top bhi toot gayi	item: paira
+	279	damaged_item	badhaai ho, aapka plastic bucket phat chuka hai	item: plastic bucket
+	285	damaged_item	meri iron ki sole plate nazar nahi aati, toot gayi thi	item: iron
+	289	damaged_item	bucket ka cover theek nahi hai, kya karein	item: bucket
+x	477	damaged_item	meri chappal ka heel toot chuka hai delivery se pehle hi, kya karun ab	item: chappal
+x	478	damaged_item	sneakers bag mein khole to andar se kanpe hue the, paisa white huega to	item: sneakers
+	488	damaged_item	chappal ka ek side ka rakshana toot chuka tha	item: chappal
+	489	damaged_item	dress ka ek button ghusa hua tha	item: dress
+	899	damaged_item	usb port fit nahi ho rha	item: usb port
+	905	damaged_item	wireless mouse battery bhi nahi chal rhi	item: wireless mouse
+	1108	damaged_item	namaste, thora purane tomato mile hai	item: tomato
+x	1114	damaged_item	fresh nahi hue bahut the
+wrong item?	1272	damaged_item	bhai subzi wali plate me se sirf masala nikla	item: subzi
+	1275	damaged_item	bhai ye kya tohfa hai itna ganda packing	item: tohfa
+	183	missing_item	maine pehli baar order kiya, doosra item nahi mila
+	184	missing_item	dekh liya maine, ek line ka pullover missing hai	item: pullover
+	186	missing_item	ji, 2nd item ka koi nishan nahi hai
+	290	missing_item	rice bag empty hai bhai	item: rice bag
+x	554	missing_item	kabli mein toy nahi tha	item: kabli
+x	555	missing_item	parde se wala baki jo tha wo nahi mila	item: parde
+	557	missing_item	fan ka remote nahi diya	item: fan
+	559	missing_item	camera ka lens cover missing	item: camera
+amout?	865	missing_item	hello, mere order me 3 diners the but sirf 1 aaya hai
+	870	missing_item	bhai pakka gine hain items, kuch toh missing hai
+	873	missing_item	bhai thodi der pehle order mila, kuch cheezein nahi thi
+x	1068	missing_item	charger kitne aaya hai 2 haal to ek hi hai	item: charger
+	1222	missing_item	meri pizza aayi hai par khaane ke saath wali minjar nahi thi	item: minjar
+	1425	missing_item	data cable ki jagah kuch aur dala hai?	item: data cable
+	83	return_item	wo saree ki border quality bahut average thi, wapas bhejna hai	item: saree
+	306	return_item	dhoka lag gaya, khana kha nahi saka, wapas karne ka tareeka batao	item: khana
+x	543	return_item	milk curd aaya hai, return kar do pls	item: milk curd
+	549	return_item	return request kaise file karni hai?
+	600	return_item	bhai shampoo bottle leak kar rahi thi, ab return karna padega	item: shampoo bottle
+	609	return_item	sunscreen sticky ho rahi thi, return karna hai	item: sunscreen
+x	795	return_item	thali mein sabzi ka phool tha, wapas bhej raha hun	item: thali
+x	1032	return_item	chhotisar wala return kr do pls
+x	1033	return_item	ye kya ghar pe phone karo return
+	1036	return_item	ye cheez mujhe nahi chahiye return
+	1038	return_item	ye sach me kya hai return karo
+	1039	return_item	galat size aaya hai return
+	1040	return_item	ye kya hua hai return karna hai
+	1451	return_item	yaar blazer return karna hai	item: blazer
+	91	exchange_item	bread meeli thi aur rusk bhi galat size ka	item: bread
+	95	exchange_item	cold drink ka size chota aaya bada chahiye	item: cold drink
+	98	exchange_item	orange thoda sa jhad gaye thay replace karo	item: orange
+	311	exchange_item	shoes ka colour blue chahiye tha, red aa gaya hai kya badal sakte ho	item: shoes, received: red
+x	314	exchange_item	mujhe ye jacket chahiye theek se, aur wali loose hai plz change karo	item: jacket
+	318	exchange_item	mera order size 42 tha, 40 aa gaya hai kya karu	received: 40
+	319	exchange_item	shirt pe stain hai, kya clean ek aur milega	item: shirt, received: stain
+	495	exchange_item	curry me namak zyada hua hai, doosra bhejo
+	499	exchange_item	thala ki dal me chana nahi tha, dobara bhejo
+	923	exchange_item	charger fast charging nahi ho raha proper working wala do	item: charger
+	1125	exchange_item	mein nervous hoon pehli baar hai, thali galat aayi hai. kya naya order ho sakta hai?	item: thali
+	1131	exchange_item	pakodiyan bini aayi hain, naya set do	item: pakodiyan
+	1324	exchange_item	wire dead hai, naya do	item: wire
+	1334	exchange_item	speaker ka sound ek side se aa raha, naya do	item: speaker
+	106	refund_request	mujhe product nahi chahiya ab, refund process karo
+	201	refund_request	bhai ye khana bilkul cold aaya hai, refund karo pls	item: khana
+	449	refund_request	refund do iska waste item hai
+	452	refund_request	shipping charge deke aisa kachra mila refund immediately karo
+	457	refund_request	ye mascara water ho rha hai paisa wapas do	item: mascara
+	666	refund_request	ye bilkul alag cheez bheji hai, paise wapas karo
+	974	refund_request	is kamaal ki shirt ka paisa wapas do	item: shirt
+	975	refund_request	color bilkul galat aaya hai, money return karo
+	977	refund_request	mujhe ye joota pasand nahi aaya, refund do pls	item: joota
+	1177	refund_request	kya refund milega iski?
+	1178	refund_request	ye tshirt bahut badi hai, paisa wapas dena
+	1180	refund_request	mujhe sirf refund chahiye
+	1181	refund_request	order ki details galat thi, paise wapas karo
+	1381	refund_request	ye item totally useless hai, paisa waste, refund karo
+	122	refund_status	refund kyu ruk gaya hai
+	126	refund_status	kya refund mein delay hai?
+	511	refund_status	refund amount credit nahi hui account me
+	616	refund_status	refund process itna slow kyu hai ye
+	620	refund_status	refund aane ka koi update do
+	813	refund_status	refund process slow ho rha hai jaldi karo
+	817	refund_status	refund amount galat aa rha hai check karo
+	823	refund_status	refund kyu hold hua hai usse clear karo
+	1052	refund_status	account me paisa nahi aaya abhi tak
+	1053	refund_status	refund process slow hai bahut
+	1150	refund_status	3 din ho gaye ab kya karna hoga	time: 3 din
+	1154	refund_status	refund wala update bhejo
+	1156	refund_status	refund ki koi awaaz nahi
+	1285	refund_status	refund kab aayega, main tension me hoon
+	129	payment_failed	bhai maine shoes order kiye the, paisa deduct hai par order id kahan milegi?
+	220	payment_failed	kya karu? paisa chala gaya and ghar ka maal nahi mila
+	376	payment_failed	grocery order kiya tha, payment successful dikha but order list mein nahi hai
+	380	payment_failed	atm card se transaction decline hua but balance deduct hua
+x	383	payment_failed	order cancel hua automatically, payment to deda tha
+	386	payment_failed	payment success message aaya but order pending hai
+	567	payment_failed	balance se pay kiya par order cancel ho gya automatically
+item?	572	payment_failed	lip balm liya tha payment hua par status pending hi reh gya
+	767	payment_failed	payment link expire ho gaya, dobara try karu to double charge hoga
+	969	payment_failed	payment gateway se fail ho gya par statement me entry aa gayi
+	1159	payment_failed	account se 250 rupaye gaye, khaana nahi order hua
+	1169	payment_failed	pehli transaction failed thi, doosri mein paise gaye par order nahi aaya
+	1386	payment_failed	card se payment fail hua but balance gaya hai
+	1394	payment_failed	transaction id hai but order nahi dikha rha
+	142	coupon_issue	checkout pe error aa rha hai, offer use nahi kar pa raha
+	144	coupon_issue	grocery ki first order discount kaha hai?
+	149	coupon_issue	ye offer sirf ek baar ka hai? 2nd baar nahi laga
+x	341	coupon_issue	bhai, atka mana coupon apply karne ka button
+	344	coupon_issue	mujhe kya karna hai taaki discount mile?
+	351	coupon_issue	checkout pe discount field empty hai, kya hua?
+	526	coupon_issue	offer ka screenshot bhejta hu, par system accept nahi kar rha
+	740	coupon_issue	code DAIRY50 use nahi ho rha, kyu?
+	945	coupon_issue	bhai promo code use kiya par total same hi hai
+x	950	coupon_issue	mko benefit dikhao na pls
+	1136	coupon_issue	plz check karo, mera new user offer kahan hai?
+	1140	coupon_issue	aur yaar, pehla order hai to koi bhi offer work nahi karta
+	1339	coupon_issue	ye beauty coupon kyu reject hua
+	1350	coupon_issue	ye new user discount kaha gayaa
+	154	app_issue	mujhe item search me nahi mil rha
+	155	app_issue	yaar app slow chala rha hai idhar
+	156	app_issue	login ho rha nahi hai
+	161	app_issue	notifications band kaise karu
+	228	app_issue	mera login screen pe yaar otp na aa raha hai bhai
+	231	app_issue	ye site itni slow kyu hai yaar 5 min se load ho rhi
+	232	app_issue	search bar me type karta hu to nahi dikhta kuch bhi
+	390	app_issue	photo load nahi ho rahi product page pe
+	709	app_issue	mera account block ho kyu gaya hai? main toh naya hoon yahan
+	712	app_issue	login karte waqt OTP box me number type nahi ho rha
+	1081	app_issue	app pe new update ke baad sab blank dikh rha hai
+	1085	app_issue	mujhe bill download karna hai kahan se hoga ye link
+	1089	app_issue	ye app bahut zyada memory le rha hai, phone hang ho gya
+	1296	app_issue	login karne pe error aa rha hai
+	164	talk_to_human	yaar inhe samajh nahi aata, kisi junior manager se baat karna hai
+	169	talk_to_human	sir, kya koi senior ya supervisor yahaan hai?
+	352	talk_to_human	stop giving me scripts i need a human
+	432	talk_to_human	yaar koi asli insaan milega?
+	433	talk_to_human	chatbot mat dikhao bhai
+x	435	talk_to_human	main waise toh agent se baat karna chahta hu
+	771	talk_to_human	bhai koi human mile to accha hoga
+	953	talk_to_human	na chahiye, koi real bat karne wala lao
+	1006	talk_to_human	koi insaan milega ya sirf ye chat hi hai
+	1016	talk_to_human	yaar koi insaan baat karao, ye bot kaam nahi kar rha
+	1233	talk_to_human	ye automated reply mat bhejo mko solution chahiye
+	1356	talk_to_human	I am a new customer and got very confused with the delivery update for my earbuds, can a human help me?
+	1358	talk_to_human	Bhai, mere order ki details samajh nahi aa rahi hain, koi agent baat kare
+	1367	talk_to_human	mujhe kisi real employee se baat karni hai

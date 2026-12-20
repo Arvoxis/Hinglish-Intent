@@ -1,0 +1,1460 @@
+{"text": "12 min se wait ho raha hai, order kahan hai?", "intent": "order_status", "entities": {"time": "12 min"}}
+{"text": "delivery late ho rahi hai, eta update karo", "intent": "order_status", "entities": {}}
+{"text": "mera order 30 min late hai, kya hua?", "intent": "order_status", "entities": {"time": "30 min"}}
+{"text": "aaja jaldi, pet kha liya hai ab tak", "intent": "order_status", "entities": {}}
+{"text": "itna time laga? road par atka hua hai?", "intent": "order_status", "entities": {}}
+{"text": "bhai itna late kyu? ghar pe khana nahi hai", "intent": "order_status", "entities": {}}
+{"text": "please update do, kitna time aur lagega?", "intent": "order_status", "entities": {}}
+{"text": "order status same hai abhi, check karo", "intent": "order_status", "entities": {}}
+{"text": "thoda jaldi karo na, baqi sab time pe aata hai", "intent": "order_status", "entities": {}}
+{"text": "hi yaar, pehli baar order kiya tha. kya main ye curd set cancel kar sakta hu? galti se order ho gaya tha", "intent": "cancel_order", "entities": {"item": "curd set"}}
+{"text": "mujhe samajh nahi aa raha cancel ka button kaha hai, please batao", "intent": "cancel_order", "entities": {}}
+{"text": "bhai ye mat ki mat, main hi cancel karna chahta hu. cash coupon kya se hoga?", "intent": "cancel_order", "entities": {}}
+{"text": "order abhi pahuncha hi nahi tha, kya late cancel possible hai?", "intent": "cancel_order", "entities": {}}
+{"text": "mujhe ye artificial monstera plant chahiye nahi tha, please cancel kardo", "intent": "cancel_order", "entities": {"item": "artificial monstera plant"}}
+{"text": "cancel karke phir se order karna hai kya?", "intent": "cancel_order", "entities": {}}
+{"text": "dhyan se dekho, payment nahi karwana, bas order hi remove karna hai", "intent": "cancel_order", "entities": {}}
+{"text": "bhai ek kitchen utensils ki basket order kiya tha, but ab soch ke dekh to diya toh bahut zyada saamaan hai. kya main partially cancel kar sakta hu?", "intent": "cancel_order", "entities": {"item": "kitchen utensils ki basket"}}
+{"text": "yes please cancel it", "intent": "cancel_order", "entities": {}}
+{"text": "mujhe paisa wapas nahi chahiye, bas order mat bhejo. kya hoga?", "intent": "cancel_order", "entities": {}}
+{"text": "woh teraara? nahi, main cancel karna chahta hu kyunki bijli band hai aur packing karna mushkil hai", "intent": "cancel_order", "entities": {}}
+{"text": "kya main call karke cancel kar sakta hu ya sirf app se hi?", "intent": "cancel_order", "entities": {}}
+{"text": "ye light green rug mujhe nahi chahiye, usse hata do order se", "intent": "cancel_order", "entities": {"item": "light green rug"}}
+{"text": "sorry yaar, main confuse ho gaya hu. kya abhi cancel karne se koi penalty lagega?", "intent": "cancel_order", "entities": {}}
+{"text": "please remove this item from cart and cancel the order", "intent": "cancel_order", "entities": {}}
+{"text": "bhai address galat ho gaya, change karo", "intent": "change_address", "entities": {}}
+{"text": "maine flat 204 likha tha 214 hona chahiye kya", "intent": "change_address", "entities": {}}
+{"text": "naya address dalna hai kaise", "intent": "change_address", "entities": {}}
+{"text": "yaar building no change karni hai", "intent": "change_address", "entities": {}}
+{"text": "locality ka name galat tha, fix karo pls", "intent": "change_address", "entities": {}}
+{"text": "maine galti se old address select kar liya", "intent": "change_address", "entities": {}}
+{"text": "delivery wale ko naya pin code do", "intent": "change_address", "entities": {}}
+{"text": "bhai maine office ka address likha tha, ghar pe chahiye", "intent": "change_address", "entities": {}}
+{"text": "landmark change kar sakte ho kya", "intent": "change_address", "entities": {}}
+{"text": "mukam ka name typo tha, please update karo", "intent": "change_address", "entities": {}}
+{"text": "room no 501 hai us 511 mat likhna", "intent": "change_address", "entities": {}}
+{"text": "street name aadha tha pura karo", "intent": "change_address", "entities": {}}
+{"text": "maine address edit karna chahta hu", "intent": "change_address", "entities": {}}
+{"text": "pin code 560001 karna hai 560008 tha", "intent": "change_address", "entities": {}}
+{"text": "yaar building ka naam check karo, galat hai", "intent": "change_address", "entities": {}}
+{"text": "paneer alag brand ka aaya hai order me", "intent": "wrong_item", "entities": {"item": "paneer"}}
+{"text": "bhai maine atta ka packet liya tha, mujhe puri ka packet mila hai", "intent": "wrong_item", "entities": {"item": "atta"}}
+{"text": "milk packet galat aaya hai, kya hua?", "intent": "wrong_item", "entities": {"item": "milk"}}
+{"text": "mein first time order kar rha tha, aaj aaya hai lekin cheezein galat hain", "intent": "wrong_item", "entities": {}}
+{"text": "mangoes ki jagah oranges mil gaye bag me", "intent": "wrong_item", "entities": {"item": "oranges"}}
+{"text": "bhai ghee ka tub chhota aaya hai jo maine nahi manga tha", "intent": "wrong_item", "entities": {"item": "ghee"}}
+{"text": "chips ka flavour bhi alag hai jo app me tha", "intent": "wrong_item", "entities": {"item": "chips"}}
+{"text": "egg tray me ande to hain lekin size galat hai", "intent": "wrong_item", "entities": {"item": "ande"}}
+{"text": "tiffin box me sabzi galat daali gayi hai, parh lo please", "intent": "wrong_item", "entities": {"item": "sabzi"}}
+{"text": "milk bhi galat aaya hai, maine toned manga tha whole milk mila", "intent": "wrong_item", "entities": {"item": "milk"}}
+{"text": "bhai maida ka brand galat hai jo aaya hai", "intent": "wrong_item", "entities": {"item": "maida"}}
+{"text": "maine fresh fruit manga tha, stale mile hain par item hi galat hai", "intent": "wrong_item", "entities": {"item": "fruit"}}
+{"text": "oil ka can bhi alag aaya hai label dekho", "intent": "wrong_item", "entities": {"item": "oil"}}
+{"text": "yaar mera kapda toodh ke aaya hai", "intent": "damaged_item", "entities": {"item": "kapda"}}
+{"text": "shoes ka heel gir gaya hai", "intent": "damaged_item", "entities": {"item": "shoes"}}
+{"text": "shirt ke button toot chuke hai", "intent": "damaged_item", "entities": {"item": "shirt"}}
+{"text": "kya baat hai, pure cheez pe charon taraf", "intent": "damaged_item", "entities": {}}
+{"text": "meri jeans ka pant phat chuka tha", "intent": "damaged_item", "entities": {"item": "jeans"}}
+{"text": "yaar cloth mein gundagi lagi hui hai", "intent": "damaged_item", "entities": {"item": "cloth"}}
+{"text": "shoe ka laces hi toot hua hai", "intent": "damaged_item", "entities": {"item": "shoe"}}
+{"text": "ye kapda bhi bhaga hua kya aaya?", "intent": "damaged_item", "entities": {}}
+{"text": "paira phisla, top bhi toot gayi", "intent": "damaged_item", "entities": {"item": "paira"}}
+{"text": "yaar ek jooti ka saboot hi kho gaya", "intent": "damaged_item", "entities": {}}
+{"text": "shirt ka collar hi alag ho gaya", "intent": "damaged_item", "entities": {"item": "shirt"}}
+{"text": "kya bakwas hai, muthi bana ke aaya hai", "intent": "damaged_item", "entities": {}}
+{"text": "meri chappal ka saboot nikal gaya", "intent": "damaged_item", "entities": {"item": "chappal"}}
+{"text": "yaar kapda toot ke aaya hai", "intent": "damaged_item", "entities": {"item": "kapda"}}
+{"text": "shoe ka ek hissa hi khoar gaya", "intent": "damaged_item", "entities": {"item": "shoe"}}
+{"text": "order me ek pair hi aaya do tha kya", "intent": "missing_item", "entities": {}}
+{"text": "yaar delivery boy ne bag chhod diye gaye", "intent": "missing_item", "entities": {}}
+{"text": "do shirt tha ek hi mila", "intent": "missing_item", "entities": {}}
+{"text": "item missing hai please help", "intent": "missing_item", "entities": {}}
+{"text": "bhai ye shirt size galat aayi hai, return karna hai", "intent": "return_item", "entities": {"item": "shirt"}}
+{"text": "wo sneakers mere size mein tight hai, main wo wapas bhejna chahta hu", "intent": "return_item", "entities": {"item": "sneakers"}}
+{"text": "wo jeans nikal kar wapas karna hai", "intent": "return_item", "entities": {"item": "jeans"}}
+{"text": "wo kurta ka stain nahi nikla, return process karo please", "intent": "return_item", "entities": {"item": "kurta"}}
+{"text": "wo shoes ka color mujhe pasand nahi aaya, refund nahi return chahiye", "intent": "return_item", "entities": {"item": "shoes"}}
+{"text": "wo leather wallet ka zip kharab hai, wo wapas karna hai", "intent": "return_item", "entities": {"item": "leather wallet"}}
+{"text": "wo dupatta ka material bahut patla hai, return kar du?", "intent": "return_item", "entities": {"item": "dupatta"}}
+{"text": "wo blazer ka button gir gaya thi, wapas bhej raha hu", "intent": "return_item", "entities": {"item": "blazer"}}
+{"text": "wo chappal ka sole chipak gaya hai, isse return karna hai", "intent": "return_item", "entities": {"item": "chappal"}}
+{"text": "wo shirt ka collor fade ho gaya pehle hi use mein, wapas karna hai", "intent": "return_item", "entities": {"item": "shirt"}}
+{"text": "wo shoes ka box kharab tha aur shoes waise bhi pasand nahi aaye, return karo", "intent": "return_item", "entities": {"item": "shoes"}}
+{"text": "wo saree ki border quality bahut average thi, wapas bhejna hai", "intent": "return_item", "entities": {"item": "saree"}}
+{"text": "wo t-shirt ka print ek taraf jhuka hua hai, return chahiye", "intent": "return_item", "entities": {"item": "t-shirt"}}
+{"text": "wo shoes ka khushbu bahut strong hai, return karna hai", "intent": "return_item", "entities": {"item": "shoes"}}
+{"text": "wo jacket ka lining alag ho rahi hai, return kar do", "intent": "return_item", "entities": {"item": "jacket"}}
+{"text": "milk expired hai replace karo", "intent": "exchange_item", "entities": {"item": "milk"}}
+{"text": "orange ka packet phat chuka tha naya do", "intent": "exchange_item", "entities": {"item": "orange"}}
+{"text": "chocolate ka colour galat aaya red chahiye thi", "intent": "exchange_item", "entities": {"item": "chocolate"}}
+{"text": "bhai eggs half tooti hui thi exchange kr do", "intent": "exchange_item", "entities": {"item": "eggs"}}
+{"text": "bread meeli thi aur rusk bhi galat size ka", "intent": "exchange_item", "entities": {"item": "bread"}}
+{"text": "yumayum batata hu naya packet bhejo", "intent": "exchange_item", "entities": {"item": "yumayum"}}
+{"text": "packaging kharab thi dusra box bhejo pls", "intent": "exchange_item", "entities": {}}
+{"text": "pani ki bottle gali hui thi replace", "intent": "exchange_item", "entities": {"item": "bottle"}}
+{"text": "cold drink ka size chota aaya bada chahiye", "intent": "exchange_item", "entities": {"item": "cold drink"}}
+{"text": "bread bilkul phata hua tha naya dao", "intent": "exchange_item", "entities": {"item": "bread"}}
+{"text": "masala chai ka box alag aaya galat ek chahiye", "intent": "exchange_item", "entities": {"item": "masala chai"}}
+{"text": "orange thoda sa jhad gaye thay replace karo", "intent": "exchange_item", "entities": {"item": "orange"}}
+{"text": "bhai butter ka packet squish ho chuka tha", "intent": "exchange_item", "entities": {"item": "butter"}}
+{"text": "milk bottle ka naak khatam tha dusri do", "intent": "exchange_item", "entities": {"item": "milk"}}
+{"text": "cold drink ka cap tight nahi tha replace", "intent": "exchange_item", "entities": {"item": "cold drink"}}
+{"text": "lipstick ka color bilkul alag aaya, refund chahiye please", "intent": "refund_request", "entities": {"item": "lipstick"}}
+{"text": "hair oil khul chuka tha aur muddi khub nikla hai, paisa wapas karo", "intent": "refund_request", "entities": {"item": "hair oil"}}
+{"text": "ye kya sujan ho gayi chehre pe face sepril use karne se, money back do", "intent": "refund_request", "entities": {"item": "face sepril"}}
+{"text": "perfume ka kapa phata hua tha, full refund do", "intent": "refund_request", "entities": {"item": "perfume"}}
+{"text": "mujhe product nahi chahiya ab, refund process karo", "intent": "refund_request", "entities": {}}
+{"text": "lipstick ka cap gire hue aaya tha, refund dena", "intent": "refund_request", "entities": {"item": "lipstick"}}
+{"text": "mera skin pe rash ho gaya is face pack se, paisa wapas karo", "intent": "refund_request", "entities": {"item": "face pack"}}
+{"text": "refund chahiye iska, product kharab nikla", "intent": "refund_request", "entities": {}}
+{"text": "pehle se hi pichka hua packet aaya tha, refund dena", "intent": "refund_request", "entities": {}}
+{"text": "mujhe refund dena iska, product nahi chahiya", "intent": "refund_request", "entities": {}}
+{"text": "refund abhi tak aaya nahi hai, please check", "intent": "refund_status", "entities": {}}
+{"text": "bhai refund status pending hai 2 din se", "intent": "refund_status", "entities": {}}
+{"text": "kya refund approve ho chuka hai?", "intent": "refund_status", "entities": {}}
+{"text": "paise wapas nahi aaye, kya issue hai?", "intent": "refund_status", "entities": {}}
+{"text": "refund request kiya tha, update do", "intent": "refund_status", "entities": {}}
+{"text": "abhi bhi refund process mein hai kya?", "intent": "refund_status", "entities": {}}
+{"text": "money back kab milega batao pls", "intent": "refund_status", "entities": {}}
+{"text": "refund cancel ho gaya kya app mein?", "intent": "refund_status", "entities": {}}
+{"text": "dajama refund abhi nahi aaya", "intent": "refund_status", "entities": {}}
+{"text": "please expedite the refund", "intent": "refund_status", "entities": {}}
+{"text": "refund kyu ruk gaya hai", "intent": "refund_status", "entities": {}}
+{"text": "wallet mein paise nahi aaye abhi tak", "intent": "refund_status", "entities": {}}
+{"text": "refund confirmed hai kya?", "intent": "refund_status", "entities": {}}
+{"text": "bhai jaldi refund karo pls", "intent": "refund_status", "entities": {}}
+{"text": "kya refund mein delay hai?", "intent": "refund_status", "entities": {}}
+{"text": "ji, mera paisa kuta par order confirm nahi hua, kya karu?", "intent": "payment_failed", "entities": {}}
+{"text": "upi se 2000 rupees cut hue par app pe error aa gaya. puri process kat ja rhi thi. please check kijiye.", "intent": "payment_failed", "entities": {"amount": "2000 rupees"}}
+{"text": "bhai maine shoes order kiye the, paisa deduct hai par order id kahan milegi?", "intent": "payment_failed", "entities": {}}
+{"text": "card se dikh rha debit, par transaction fail kiya. yeh toh tension badha rha hai.", "intent": "payment_failed", "entities": {}}
+{"text": "account se paisa gaye, par screen pe likha order placed nahi hua. urgent help chahiye.", "intent": "payment_failed", "entities": {}}
+{"text": "maine payment kiya saba ke liye, par ab order list mein nahi aa raha. kya galat gila hua?", "intent": "payment_failed", "entities": {}}
+{"text": "paisa cut ho chuka hai, order kya banega ya nahi? bata dijiye please.", "intent": "payment_failed", "entities": {}}
+{"text": "upi ki success message mila, par shopping cart khali hai. kya bana aisa?", "intent": "payment_failed", "entities": {}}
+{"text": "maine card se payment kiya, par app crash ho gaya. paisa wapas aayega kya?", "intent": "payment_failed", "entities": {}}
+{"text": "bhai, paisa nikal gaye par order confirm nahi hua. main first time use kar rha hoon is app ka. kya karu?", "intent": "payment_failed", "entities": {}}
+{"text": "coupon aa nahi rha checkout pe", "intent": "coupon_issue", "entities": {}}
+{"text": "bhai ye offer code galat ho kya? apply hi nahi ho rha", "intent": "coupon_issue", "entities": {}}
+{"text": "milk aur bread order kiya, discount nahi laga", "intent": "coupon_issue", "entities": {}}
+{"text": "kya karu bhai? coupon expire ho gya hai?", "intent": "coupon_issue", "entities": {}}
+{"text": "500 rupaye ka coupon hai but nahi chal rha", "intent": "coupon_issue", "entities": {}}
+{"text": "checkout pe error aa rha hai, offer use nahi kar pa raha", "intent": "coupon_issue", "entities": {}}
+{"text": "ye promo code apply nahi ho raha bhai, check karo", "intent": "coupon_issue", "entities": {}}
+{"text": "grocery ki first order discount kaha hai?", "intent": "coupon_issue", "entities": {}}
+{"text": "mujhe ye coupon apply karna hai, batao", "intent": "coupon_issue", "entities": {}}
+{"text": "code use kiya but amount same hi dikha", "intent": "coupon_issue", "entities": {}}
+{"text": "wallet balance aa nahi rha, coupon fail hua", "intent": "coupon_issue", "entities": {}}
+{"text": "bhai thoda jaldi solve karo, coupon band ho raha hai", "intent": "coupon_issue", "entities": {}}
+{"text": "ye offer sirf ek baar ka hai? 2nd baar nahi laga", "intent": "coupon_issue", "entities": {}}
+{"text": "code likha lekin apply button grey hai", "intent": "coupon_issue", "entities": {}}
+{"text": "mujhe pure order pe 30% off chahiye tha, nahi mila", "intent": "coupon_issue", "entities": {}}
+{"text": "app crash ho gya checkout pe", "intent": "app_issue", "entities": {}}
+{"text": "cart empty kar rha hai apne aap", "intent": "app_issue", "entities": {}}
+{"text": "mujhe item search me nahi mil rha", "intent": "app_issue", "entities": {}}
+{"text": "yaar app slow chala rha hai idhar", "intent": "app_issue", "entities": {}}
+{"text": "login ho rha nahi hai", "intent": "app_issue", "entities": {}}
+{"text": "bhai menu me ye option dikh nahi rha", "intent": "app_issue", "entities": {}}
+{"text": "payment page white screen aa rha", "intent": "app_issue", "entities": {}}
+{"text": "wallet balance update hi nahi ho rha", "intent": "app_issue", "entities": {}}
+{"text": "app install nahi ho rha hai phone pe", "intent": "app_issue", "entities": {}}
+{"text": "notifications band kaise karu", "intent": "app_issue", "entities": {}}
+{"text": "koi asli banda hai ya sirf bot hai", "intent": "talk_to_human", "entities": {}}
+{"text": "suno tu mere se gyaan mat de, sales rep ko utha", "intent": "talk_to_human", "entities": {}}
+{"text": "yaar inhe samajh nahi aata, kisi junior manager se baat karna hai", "intent": "talk_to_human", "entities": {}}
+{"text": "automated replies chhod do, mujhe kisi insaan ki zarurat hai jo kaam kare", "intent": "talk_to_human", "entities": {}}
+{"text": "pleass kisi real person se connect karo, ye chat kaam nahi kar rahi", "intent": "talk_to_human", "entities": {}}
+{"text": "maine thodi der pehle poochha tha, ab bhi wahi wahi bol rahe ho", "intent": "talk_to_human", "entities": {}}
+{"text": "ye number do kisi employee ka, main call pe baat karunga", "intent": "talk_to_human", "entities": {}}
+{"text": "sir, kya koi senior ya supervisor yahaan hai?", "intent": "talk_to_human", "entities": {}}
+{"text": "tu bas menu dikhata reh, mujhe solution chahiye kisi shastriji se", "intent": "talk_to_human", "entities": {}}
+{"text": "mera kaam koi insaan hi karega, bot se kuch nahi hoga", "intent": "talk_to_human", "entities": {}}
+{"text": "bhai kisi aise se dila do jo decision le sakta ho", "intent": "talk_to_human", "entities": {}}
+{"text": "mujhe ek aisi baat karni hai jo inhe nahi samajh aayegi", "intent": "talk_to_human", "entities": {}}
+{"text": "suno na, koi toh karo kisi zinda insaan ko dila do", "intent": "talk_to_human", "entities": {}}
+{"text": "ye bot mera time waste kar raha hai, admin ko nikal do", "intent": "talk_to_human", "entities": {}}
+{"text": "mujhe kisi support executive ki baat karni hai, turant", "intent": "talk_to_human", "entities": {}}
+{"text": "namaste ji packet me sirf ek kurta tha, do pehne the", "intent": "missing_item", "entities": {"item": "kurta"}}
+{"text": "shoes ki doosri side missing hai box me", "intent": "missing_item", "entities": {"item": "shoes"}}
+{"text": "kya karun yaar, second kapda nahi mila", "intent": "missing_item", "entities": {"item": "kapda"}}
+{"text": "mummy ne order kiya tha, sirf ek tshirt aaya hai", "intent": "missing_item", "entities": {"item": "tshirt"}}
+{"text": "packaging kholne par pair wali chappal nahi thi", "intent": "missing_item", "entities": {"item": "chappal"}}
+{"text": "3 hi cheezein thi par 1 kaun sa tha pata nahi", "intent": "missing_item", "entities": {}}
+{"text": "maine pehli baar order kiya, doosra item nahi mila", "intent": "missing_item", "entities": {}}
+{"text": "dekh liya maine, ek line ka pullover missing hai", "intent": "missing_item", "entities": {"item": "pullover"}}
+{"text": "box khola toh upar wala shirt dikh nahi raha", "intent": "missing_item", "entities": {"item": "shirt"}}
+{"text": "ji, 2nd item ka koi nishan nahi hai", "intent": "missing_item", "entities": {}}
+{"text": "shoe ka cover tha usme, wo nahi mila", "intent": "missing_item", "entities": {"item": "cover"}}
+{"text": "pehli baar use kiya ye app, order 2 ghante pehle kiya tha par abhi tak nahi aaya, kitni der hogi?", "intent": "order_status", "entities": {"time": "2 ghante"}}
+{"text": "mera grocery order kidhar hai? location pe stuck dikh raha hai", "intent": "order_status", "entities": {}}
+{"text": "bhia, milk aur bread kitne time me aayega? ghar pe khatam ho gaya", "intent": "order_status", "entities": {"item": "milk"}}
+{"text": "order confirm hua tha par status update nahi ho raha, kuch bataye", "intent": "order_status", "entities": {}}
+{"text": "sharma ji ke ghar ka order late hai, kya hua?", "intent": "order_status", "entities": {"shop": "sharma ji"}}
+{"text": "waise hi pooch raha tha, delivery kitni der me hogi?", "intent": "order_status", "entities": {}}
+{"text": "app pe 45 min me deliver likha tha, ab 1 ghanta ho gaya, kya karna chahiye?", "intent": "order_status", "entities": {"time": "45 min"}}
+{"text": "mera order cancel not cancel status me hai, tension ho rahi hai", "intent": "order_status", "entities": {}}
+{"text": "kya ho raha hai? order aaj tak nahi mila, pehli baar itni der li", "intent": "order_status", "entities": {}}
+{"text": "pls help, saptaah pehli baar kharidari ki aur abhi tak saman nahi aaya", "intent": "order_status", "entities": {}}
+{"text": "kitni der aur? bhookh lagi hai sabzi aur roti ka", "intent": "order_status", "entities": {"item": "sabzi"}}
+{"text": "status abhi bhi 'packed' hai, 2 ghante se yahi dekha ja raha hai", "intent": "order_status", "entities": {}}
+{"text": "koi toh bata de order kab aayega, main intezaar kar raha hu", "intent": "order_status", "entities": {}}
+{"text": "bhai ye khana bilkul cold aaya hai, refund karo pls", "intent": "refund_request", "entities": {"item": "khana"}}
+{"text": "mujhe full refund chahiye, item sirf adha mil rha hai", "intent": "refund_request", "entities": {}}
+{"text": "wrong delivery kiya hai, paise wapas karo", "intent": "refund_request", "entities": {}}
+{"text": "ye paise itne ka kya khana hai? refund do", "intent": "refund_request", "entities": {"amount": "paise"}}
+{"text": "order cancel nahi hua par paise cut ho gaye, refund chahiye", "intent": "refund_request", "entities": {}}
+{"text": "food quality bahut kharab hai, paise wapas karo pls", "intent": "refund_request", "entities": {}}
+{"text": "maine order kiya the par kuch nahi mila, refund do", "intent": "refund_request", "entities": {}}
+{"text": "packaging kharab thi aur khana gila tha, give me refund", "intent": "refund_request", "entities": {"item": "khana"}}
+{"text": "bhai kya bakwas hai ye, itna masala nahi hai, refund chahiye", "intent": "refund_request", "entities": {"item": "masala"}}
+{"text": "meri payment double ho gayi hai, extra paise wapas karo", "intent": "refund_request", "entities": {"amount": "extra paise"}}
+{"text": "khana time pe nahi aaya aur cold tha, money back do", "intent": "refund_request", "entities": {"item": "khana"}}
+{"text": "item list me tha par order me nahi, refund karo please", "intent": "refund_request", "entities": {}}
+{"text": "ye nahi chahiye mujhe, paise wapas karo", "intent": "refund_request", "entities": {}}
+{"text": "app me glitch hua aur extra charge hua, refund do", "intent": "refund_request", "entities": {"amount": "extra charge"}}
+{"text": "khana khane layak hi nahi tha, full refund required", "intent": "refund_request", "entities": {"item": "khana"}}
+{"text": "mere upi se paisa kate lekin order ban nahi hua", "intent": "payment_failed", "entities": {}}
+{"text": "bhai moong dal ki daggi ka payment ho gya but confirmation nahi aaya", "intent": "payment_failed", "entities": {}}
+{"text": "neem ke sabun ka order me double charge kiya hua hai", "intent": "payment_failed", "entities": {}}
+{"text": "debit card se 200 rupaye gine lekin kuch purchase nahi hua", "intent": "payment_failed", "entities": {"amount": "200 rupaye"}}
+{"text": "kya karu? paisa chala gaya and ghar ka maal nahi mila", "intent": "payment_failed", "entities": {}}
+{"text": "mere account se rakam cut ho gayi hai", "intent": "payment_failed", "entities": {}}
+{"text": "steel dabba ka online payment fail hua par paise gayab", "intent": "payment_failed", "entities": {"item": "steel dabba"}}
+{"text": "net banking se rupees nikal gaye order kahi nahi dikh raha", "intent": "payment_failed", "entities": {}}
+{"text": "fridge magnet purchase me double deduction ho gaya hai bhai", "intent": "payment_failed", "entities": {"item": "fridge magnet"}}
+{"text": "payment success aaya but order na bane", "intent": "payment_failed", "entities": {}}
+{"text": "upi se 500 rupaye gaye lekin khana nahi banta", "intent": "payment_failed", "entities": {"amount": "500 rupaye"}}
+{"text": "app crash ho rha hai size select karte hi", "intent": "app_issue", "entities": {}}
+{"text": "mera login screen pe yaar otp na aa raha hai bhai", "intent": "app_issue", "entities": {}}
+{"text": "photo load nahi ho rhi review dalne ke liye", "intent": "app_issue", "entities": {}}
+{"text": "size chart ka option hi nahi dikh raha mujhe", "intent": "app_issue", "entities": {}}
+{"text": "ye site itni slow kyu hai yaar 5 min se load ho rhi", "intent": "app_issue", "entities": {}}
+{"text": "search bar me type karta hu to nahi dikhta kuch bhi", "intent": "app_issue", "entities": {}}
+{"text": "mera order page pe blank screen aa rha hai, data hack hua kya", "intent": "app_issue", "entities": {}}
+{"text": "ui me button click hote hi app band ho jata hai", "intent": "app_issue", "entities": {}}
+{"text": "notification setting off chahiye but option nahi mil rha", "intent": "app_issue", "entities": {}}
+{"text": "yaar cart me item add karo to price badal rhi kya ye bug hai", "intent": "app_issue", "entities": {}}
+{"text": "login out to karo to aise hi hua, refresh karo to wahi", "intent": "app_issue", "entities": {}}
+{"text": "namaste, packing me kuch aur chij ho gayi hai", "intent": "wrong_item", "entities": {}}
+{"text": "photo wala ektal nahi tha", "intent": "wrong_item", "entities": {}}
+{"text": "meine masala kit diya tha lekin mirchi aa gayi hai", "intent": "wrong_item", "entities": {"item": "masala kit", "received": "mirchi"}}
+{"text": "kya hua? galat saman pack ho gaya", "intent": "wrong_item", "entities": {}}
+{"text": "ye to purana model ka samanya hai", "intent": "wrong_item", "entities": {}}
+{"text": "maine naya order kiya tha par purana item mila", "intent": "wrong_item", "entities": {}}
+{"text": "ekdum alag cheez hai yeh", "intent": "wrong_item", "entities": {}}
+{"text": "bhai ye to mera order bhi nahi", "intent": "wrong_item", "entities": {}}
+{"text": "galat tuta hua nahi, bilkul alag hai", "intent": "wrong_item", "entities": {}}
+{"text": "ye to apna saman nahi hai", "intent": "wrong_item", "entities": {}}
+{"text": "order cancel karo abhi", "intent": "cancel_order", "entities": {}}
+{"text": "kitna time lagega cancel hone me", "intent": "cancel_order", "entities": {}}
+{"text": "mujhe ye phone chahiye nahi", "intent": "cancel_order", "entities": {}}
+{"text": "cancel kaise kiya jata hai", "intent": "cancel_order", "entities": {}}
+{"text": "mera order cancel kiya jaye", "intent": "cancel_order", "entities": {}}
+{"text": "bhai jaldi cancel karo", "intent": "cancel_order", "entities": {}}
+{"text": "cancel kar do plzz", "intent": "cancel_order", "entities": {}}
+{"text": "mujhe ye item nahi chahiye", "intent": "cancel_order", "entities": {}}
+{"text": "cancel option kaha hai", "intent": "cancel_order", "entities": {}}
+{"text": "turant cancel karo bhai", "intent": "cancel_order", "entities": {}}
+{"text": "order cancel karo", "intent": "cancel_order", "entities": {}}
+{"text": "cancel request send karo", "intent": "cancel_order", "entities": {}}
+{"text": "bilkul mat bhejna, cancel karo", "intent": "cancel_order", "entities": {}}
+{"text": "namaste, maine blender order kiya tha. address galat tha, change karna hai", "intent": "change_address", "entities": {"item": "blender"}}
+{"text": "beta, meri naya phone ka delivery naya ghar par karo", "intent": "change_address", "entities": {"item": "naya phone"}}
+{"text": "address change karna hai please", "intent": "change_address", "entities": {}}
+{"text": "sir, main first time use kar raha hoon. laptop ka order address galat hai, theek karo", "intent": "change_address", "entities": {"item": "laptop"}}
+{"text": "yaar, maine electric kettle liya. ghar ka pata badal dena plz", "intent": "change_address", "entities": {"item": "electric kettle"}}
+{"text": "delivery wale ko naya address batao please", "intent": "change_address", "entities": {}}
+{"text": "bhai, maine speaker liya tha. address wrong chala gaya, fix karo", "intent": "change_address", "entities": {"item": "speaker"}}
+{"text": "mere order ka address update karna hai", "intent": "change_address", "entities": {}}
+{"text": "namaste ji, maine fan kiya tha. office par delivery karna hai ghar par nahi", "intent": "change_address", "entities": {"item": "fan"}}
+{"text": "address change option nahi mil raha, kya karu?", "intent": "change_address", "entities": {}}
+{"text": "bhaiya, please address change karo. maine microwave liya tha", "intent": "change_address", "entities": {"item": "microwave"}}
+{"text": "galat pata daal diya, sahi karo yaar", "intent": "change_address", "entities": {}}
+{"text": "delivery address badalna hai kya ho sakta hai?", "intent": "change_address", "entities": {}}
+{"text": "maine ac unit liya tha. naya flat par lana hai", "intent": "change_address", "entities": {"item": "ac unit"}}
+{"text": "address update karo please, thoda der ho rahi hai", "intent": "change_address", "entities": {}}
+{"text": "namaste, mera container thoda toota hua hai andar se", "intent": "damaged_item", "entities": {"item": "container"}}
+{"text": "yaar bottle ka cap aur bhi khul rha hai, kya karein?", "intent": "damaged_item", "entities": {"item": "bottle"}}
+{"text": "kettle ki cord theek nahi lag rhi, chalta nahi hai", "intent": "damaged_item", "entities": {"item": "kettle"}}
+{"text": "badhaai ho, aapka plastic bucket phat chuka hai", "intent": "damaged_item", "entities": {"item": "plastic bucket"}}
+{"text": "mko toota hua glass order kiya kyu bheja", "intent": "damaged_item", "entities": {"item": "glass"}}
+{"text": "dabba gum ho gaya hai, kya karun?", "intent": "damaged_item", "entities": {"item": "dabba"}}
+{"text": "table ki ek taangee toot gayi thi packing mein", "intent": "damaged_item", "entities": {"item": "table"}}
+{"text": "mujhe toote hue saaman mil rahe hai hamesha", "intent": "damaged_item", "entities": {}}
+{"text": "bucket ka handle alag ho rha hai, kya karein", "intent": "damaged_item", "entities": {"item": "bucket"}}
+{"text": "meri iron ki sole plate nazar nahi aati, toot gayi thi", "intent": "damaged_item", "entities": {"item": "iron"}}
+{"text": "bhai jhaadu ki kadiyan toot rhi hai, kya karein", "intent": "damaged_item", "entities": {"item": "jhaadu"}}
+{"text": "plastic chair ki seat phat rhi hai, kya karein", "intent": "damaged_item", "entities": {"item": "plastic chair"}}
+{"text": "mujhe toota hua saaman mila hai, kya karein", "intent": "damaged_item", "entities": {}}
+{"text": "bucket ka cover theek nahi hai, kya karein", "intent": "damaged_item", "entities": {"item": "bucket"}}
+{"text": "rice bag empty hai bhai", "intent": "missing_item", "entities": {"item": "rice bag"}}
+{"text": "mein 6 eggs order kiye the sirf 4 aaye hain", "intent": "missing_item", "entities": {"item": "eggs", "order_id": "6"}}
+{"text": "chamchay ke 3 the ab 1 hai", "intent": "missing_item", "entities": {"item": "chamchay"}}
+{"text": "bhai winglets hi gayab ho gaye", "intent": "missing_item", "entities": {"item": "winglets"}}
+{"text": "2 bottles adur se kam hain", "intent": "missing_item", "entities": {"item": "bottles"}}
+{"text": "ye khana kha ke muh me gya hai, return karne k liye dikha do", "intent": "return_item", "entities": {"item": "khana"}}
+{"text": "chai thandi thi, wapas karne ka process kya hai", "intent": "return_item", "entities": {"item": "chai"}}
+{"text": "rotiyan chitiyan ho gye the, wapas bhejna hai", "intent": "return_item", "entities": {"item": "rotiyan"}}
+{"text": "mujhe ye thali nahi chahiye ab, return kaise karu", "intent": "return_item", "entities": {"item": "thali"}}
+{"text": "swad kharab tha, wapas karne ka option mat de rhe the", "intent": "return_item", "entities": {}}
+{"text": "bhai biryani me jhaag tha, wapas bhejna chahunga", "intent": "return_item", "entities": {"item": "biryani"}}
+{"text": "ice cream toot gayi thi, return mein paisa milega?", "intent": "return_item", "entities": {"item": "ice cream"}}
+{"text": "ye packing kharab thi, wapas bhejne ki koshish kar rha hu", "intent": "return_item", "entities": {}}
+{"text": "garam na raha tha, isliye wapas bhejna chahta hu", "intent": "return_item", "entities": {}}
+{"text": "mujhe ye order wapas dena hai, thoda daud raha tha", "intent": "return_item", "entities": {}}
+{"text": "curd tak kharab tha, wapas bhejne ka link bhejo", "intent": "return_item", "entities": {"item": "curd"}}
+{"text": "dhoka lag gaya, khana kha nahi saka, wapas karne ka tareeka batao", "intent": "return_item", "entities": {"item": "khana"}}
+{"text": "ye maa ke haath ki biryani nahi thi, wapas bhejna hai", "intent": "return_item", "entities": {"item": "biryani"}}
+{"text": "masale kam the, wapas bhejne ki process start karo", "intent": "return_item", "entities": {"item": "masale"}}
+{"text": "thoda sa bhi nahi kha pa rha, wapas bhejna chahu", "intent": "return_item", "entities": {}}
+{"text": "ji, mera kapda tight hai kya bada size me exchange kar sakte ho", "intent": "exchange_item", "entities": {"item": "kapda"}}
+{"text": "shoes ka colour blue chahiye tha, red aa gaya hai kya badal sakte ho", "intent": "exchange_item", "entities": {"item": "shoes", "received": "red"}}
+{"text": "exchange karna hai, size galat aaya hai please", "intent": "exchange_item", "entities": {"item": "size"}}
+{"text": "hello, shirt ka button toot ke aaya hai kya replacement mil jayega", "intent": "exchange_item", "entities": {"item": "shirt", "received": "button toot ke"}}
+{"text": "mujhe ye jacket chahiye theek se, aur wali loose hai plz change karo", "intent": "exchange_item", "entities": {"item": "jacket"}}
+{"text": "sandal chhoti hai beti ke liye, kya aur badi milegi bhai", "intent": "exchange_item", "entities": {"item": "sandal"}}
+{"text": "colour change karna hai, black ke jagah grey chahiye", "intent": "exchange_item", "entities": {"item": "colour"}}
+{"text": "ji haa, please replacement bhejiye quality kharab hai", "intent": "exchange_item", "entities": {"item": "quality"}}
+{"text": "mera order size 42 tha, 40 aa gaya hai kya karu", "intent": "exchange_item", "entities": {"received": "40"}}
+{"text": "shirt pe stain hai, kya clean ek aur milega", "intent": "exchange_item", "entities": {"item": "shirt", "received": "stain"}}
+{"text": "exchange process karo, fitting sahi nahi hai", "intent": "exchange_item", "entities": {"item": "fitting"}}
+{"text": "shoes mei ek hi number aaya hai, do alag chahiye", "intent": "exchange_item", "entities": {"item": "shoes", "received": "ek hi number"}}
+{"text": "plz naya kapda bhejo, ye aur ka dhaaga khul rha hai", "intent": "exchange_item", "entities": {"item": "kapda", "received": "dhaaga khul rha"}}
+{"text": "sir, jacket ka button ghum raha hai, kya theek karke bhejoge", "intent": "exchange_item", "entities": {"item": "jacket", "received": "button ghum raha"}}
+{"text": "refund bhai 5 din ho gya ab", "intent": "refund_status", "entities": {"time": "5 din"}}
+{"text": "kitna time aur lagega paisa wapas aane me", "intent": "refund_status", "entities": {}}
+{"text": "lipstick mai likha tha refund approved par khali hai wallet", "intent": "refund_status", "entities": {}}
+{"text": "face cream ki refund kab aayegi?", "intent": "refund_status", "entities": {}}
+{"text": "status update karo refund ka", "intent": "refund_status", "entities": {}}
+{"text": "mera paisa kab milega itna lena dena mat karo", "intent": "refund_status", "entities": {}}
+{"text": "refund pending hi hai ab 3 din se", "intent": "refund_status", "entities": {"time": "3 din"}}
+{"text": "upi se cut hua tha soch lo ab kya hoga", "intent": "refund_status", "entities": {}}
+{"text": "refund reject mat karna pls, sahi cheej bhejo to", "intent": "refund_status", "entities": {}}
+{"text": "3 din se wait kar rha hoon refund ke liye", "intent": "refund_status", "entities": {"time": "3 din"}}
+{"text": "refund ka process bhola mat karo", "intent": "refund_status", "entities": {}}
+{"text": "wallet me nahi aaya refund", "intent": "refund_status", "entities": {}}
+{"text": "refunds me dikh rha hai successful lekin pocket me nahi", "intent": "refund_status", "entities": {}}
+{"text": "ab batao refund kab aayega", "intent": "refund_status", "entities": {}}
+{"text": "namaste, meri naya account hai, 100 rupaya ke offer nahi chal raha, kya galat hua?", "intent": "coupon_issue", "entities": {"amount": "100 rupaya"}}
+{"text": "coupon code apply nahi ho raha hai checkout pe", "intent": "coupon_issue", "entities": {}}
+{"text": "mujhe first order discount nahi mila, kya karun?", "intent": "coupon_issue", "entities": {}}
+{"text": "bhai, atka mana coupon apply karne ka button", "intent": "coupon_issue", "entities": {}}
+{"text": "maine rules padh liye par offer nahi aa raha, galati kahan hai?", "intent": "coupon_issue", "entities": {}}
+{"text": "doodh aur bread liye par 50 rupaya ki chhoot nahi lagi", "intent": "coupon_issue", "entities": {"amount": "50 rupaya"}}
+{"text": "mujhe kya karna hai taaki discount mile?", "intent": "coupon_issue", "entities": {}}
+{"text": "coupon expire hone wala hai par apply nahi ho raha", "intent": "coupon_issue", "entities": {}}
+{"text": "kya muje koi aur code dena chahiye?", "intent": "coupon_issue", "entities": {}}
+{"text": "offer section mein likha hai 20% off, par bill pe full amount dikh raha hai", "intent": "coupon_issue", "entities": {"amount": "20%"}}
+{"text": "bhai, kya yeh code sirf ek baar ka hai?", "intent": "coupon_issue", "entities": {}}
+{"text": "mujhe offer nahi mil rahi, please help karo", "intent": "coupon_issue", "entities": {}}
+{"text": "maine purana coupon use kiya hai, naya kaise layun?", "intent": "coupon_issue", "entities": {}}
+{"text": "checkout pe discount field empty hai, kya hua?", "intent": "coupon_issue", "entities": {}}
+{"text": "stop giving me scripts i need a human", "intent": "talk_to_human", "entities": {}}
+{"text": "please connect me to someone real", "intent": "talk_to_human", "entities": {}}
+{"text": "bot se kya baat karun bolna hai kisi se", "intent": "talk_to_human", "entities": {}}
+{"text": "mujhe kisi staff member se baat karni hai", "intent": "talk_to_human", "entities": {}}
+{"text": "bhai ek asli person se baat karao pls", "intent": "talk_to_human", "entities": {}}
+{"text": "support team ko kya karun yeh bot kaun chala raha hai", "intent": "talk_to_human", "entities": {}}
+{"text": "kuch bhi mat bolo maine human chahiye", "intent": "talk_to_human", "entities": {}}
+{"text": "meri complaint bot ko sunke kya hoga", "intent": "talk_to_human", "entities": {}}
+{"text": "good evening, the tissue box was empty inside", "intent": "missing_item", "entities": {"item": "tissue box"}}
+{"text": "bhai bas packaging tha andar kuch nahi tha", "intent": "missing_item", "entities": {"item": "packaging"}}
+{"text": "maine 4 soap liye the but sirf 2 aaye hai", "intent": "missing_item", "entities": {"item": "soap"}}
+{"text": "the plastic cover of the water bottle is missing", "intent": "missing_item", "entities": {"item": "plastic cover"}}
+{"text": "small screw for the shelf did not come with it", "intent": "missing_item", "entities": {"item": "small screw"}}
+{"text": "sahi hai, but lid nahi mila jar ka", "intent": "missing_item", "entities": {"item": "lid"}}
+{"text": "i ordered one piece but the box was only half filled", "intent": "missing_item", "entities": {"item": "one piece"}}
+{"text": "bhai the instruction manual was not included", "intent": "missing_item", "entities": {"item": "instruction manual"}}
+{"text": "maine 100 sheets ki packet li thi, but andar 80 thi", "intent": "missing_item", "entities": {"item": "100 sheets"}}
+{"text": "hai, the second brush from the set is not there", "intent": "missing_item", "entities": {"item": "second brush"}}
+{"text": "there was no power plug in the package", "intent": "missing_item", "entities": {"item": "power plug"}}
+{"text": "maya das here, the box feels too light for 5kg rice", "intent": "missing_item", "entities": {"item": "5kg rice"}}
+{"text": "can you please check, i am missing 2 items from my list", "intent": "missing_item", "entities": {}}
+{"text": "money cut ho gya but order process nahi hua", "intent": "payment_failed", "entities": {}}
+{"text": "upi se 200 rs kat gaye, order id nahi mil rahi", "intent": "payment_failed", "entities": {"amount": "200 rs"}}
+{"text": "mera card pe double charge ho gaya kya kare", "intent": "payment_failed", "entities": {}}
+{"text": "grocery order kiya tha, payment successful dikha but order list mein nahi hai", "intent": "payment_failed", "entities": {}}
+{"text": "bhai payment fail hua lekin pin request aa rahi thi", "intent": "payment_failed", "entities": {}}
+{"text": "netbanking se paisa kuta but app crash ho gya", "intent": "payment_failed", "entities": {}}
+{"text": "kya mujhe dobara pay karna padega?", "intent": "payment_failed", "entities": {}}
+{"text": "atm card se transaction decline hua but balance deduct hua", "intent": "payment_failed", "entities": {}}
+{"text": "payment gateway error aya, ab kya karna hai", "intent": "payment_failed", "entities": {}}
+{"text": "meri order ki payment 2 baar kat gayi", "intent": "payment_failed", "entities": {}}
+{"text": "order cancel hua automatically, payment to deda tha", "intent": "payment_failed", "entities": {}}
+{"text": "kya aap verify kar sakte ho? wallet balance kam hua", "intent": "payment_failed", "entities": {}}
+{"text": "upi collect request bheji thi, confirm nahi hua", "intent": "payment_failed", "entities": {}}
+{"text": "payment success message aaya but order pending hai", "intent": "payment_failed", "entities": {}}
+{"text": "app crash ho gaya checkout pe, retry nahi kar pa raha hu", "intent": "app_issue", "entities": {}}
+{"text": "mko phone order kiya tha but app freeze ho gaya, kya ho jayega kya?", "intent": "app_issue", "entities": {}}
+{"text": "loading spinner ghum raha hai last 10 mins se, kya karu?", "intent": "app_issue", "entities": {}}
+{"text": "photo load nahi ho rahi product page pe", "intent": "app_issue", "entities": {}}
+{"text": "cart add hota nahi hai, button greyed out dikh raha hai", "intent": "app_issue", "entities": {}}
+{"text": "search mein wali item aa nahi rha, spelling bhi sahi hai", "intent": "app_issue", "entities": {}}
+{"text": "notification aa rhi hai but app open nahi ho rha, bhai kya issue hai?", "intent": "app_issue", "entities": {}}
+{"text": "quantity increase not working, 1 se upar jaa nahi rha", "intent": "app_issue", "entities": {}}
+{"text": "address save nahi ho raha, har baar naya daalna pada", "intent": "app_issue", "entities": {}}
+{"text": "login pe OTP delay hua, ab login hi nahi ho pa rha", "intent": "app_issue", "entities": {}}
+{"text": "review section mein stars click nahi ho rahe", "intent": "app_issue", "entities": {}}
+{"text": "app mein dark mode option missing hai kya?", "intent": "app_issue", "entities": {}}
+{"text": "internet slow hai toh bhi page open hi nahi hua", "intent": "app_issue", "entities": {}}
+{"text": "filter lagaya toh result khali aa rha", "intent": "app_issue", "entities": {}}
+{"text": "app update ke baad login hi nahi hun kar pa rha, password reset link nahi aa rha", "intent": "app_issue", "entities": {}}
+{"text": "order kidhar hai?", "intent": "order_status", "entities": {}}
+{"text": "bhai charger abhi tk nahi aaya, kya hua?", "intent": "order_status", "entities": {"item": "charger"}}
+{"text": "5 ghante se pending hai delivery", "intent": "order_status", "entities": {"time": "5 ghante"}}
+{"text": "mera bluetooth speaker bhejo jaldi", "intent": "order_status", "entities": {"item": "bluetooth speaker"}}
+{"text": "delivery boy phone pe pick up nahi kar raha", "intent": "order_status", "entities": {}}
+{"text": "tracker pe status change nahi ho rha", "intent": "order_status", "entities": {}}
+{"text": "bhai aaj bhi nahi aaya na?", "intent": "order_status", "entities": {}}
+{"text": "order late hai, kya time milega?", "intent": "order_status", "entities": {}}
+{"text": "phone order kiya tha, location track nahi ho rhi", "intent": "order_status", "entities": {"item": "phone"}}
+{"text": "jaldi karo bhai, urgent chahiye tha", "intent": "order_status", "entities": {}}
+{"text": "3 din se expected date cross ho gayi", "intent": "order_status", "entities": {"time": "3 din"}}
+{"text": "speaker pakda karo jaldi", "intent": "order_status", "entities": {"item": "speaker"}}
+{"text": "expected time 8 baje tha, ab 10 ho gaye", "intent": "order_status", "entities": {"time": "8 baje"}}
+{"text": "order 2 se bhi bahar hai", "intent": "order_status", "entities": {}}
+{"text": "kya hua? jo 1 hour mein aana tha wo abhi tk nahi aaya", "intent": "order_status", "entities": {"time": "1 hour"}}
+{"text": "kitchen rack order kiya tha but curtain rongla aaya hai", "intent": "wrong_item", "entities": {"item": "kitchen rack", "received": "curtain"}}
+{"text": "hello, my order has different item", "intent": "wrong_item", "entities": {}}
+{"text": "bhai maine moka pot order kiya tha uske jagah cup aaya hai", "intent": "wrong_item", "entities": {"item": "moka pot", "received": "cup"}}
+{"text": "matress galat size ka nahi, wrong pattern ka aa gaya hai", "intent": "wrong_item", "entities": {"item": "matress"}}
+{"text": "sir, parcel open kiya toh bhine ka saman mila", "intent": "wrong_item", "entities": {"received": "bhine ka saman"}}
+{"text": "i ordered a table lamp but got a floor stand", "intent": "wrong_item", "entities": {"item": "table lamp", "received": "floor stand"}}
+{"text": "galat item deliver kiya hai aapne", "intent": "wrong_item", "entities": {}}
+{"text": "home decor item galat aaya hai, photo match nahi kar rha", "intent": "wrong_item", "entities": {}}
+{"text": "bhai drawer unit ki jagah shelf aa gayi hai", "intent": "wrong_item", "entities": {"item": "drawer unit", "received": "shelf"}}
+{"text": "order kiya tha wall clock ka but hang mat aaya", "intent": "wrong_item", "entities": {"item": "wall clock", "received": "hang"}}
+{"text": "parclet me kuch aur hai jo maine nahi order kiya", "intent": "wrong_item", "entities": {"received": "kuch aur"}}
+{"text": "light bulb ka order tha, led strip aa gayi", "intent": "wrong_item", "entities": {"item": "light bulb", "received": "led strip"}}
+{"text": "kya karu ab yeh galat saman dekhker", "intent": "wrong_item", "entities": {}}
+{"text": "office chair nahi, dining chair aa gayi hai", "intent": "wrong_item", "entities": {"item": "office chair", "received": "dining chair"}}
+{"text": "wrong product delivered hai, please check", "intent": "wrong_item", "entities": {}}
+{"text": "yaar koi asli insaan milega?", "intent": "talk_to_human", "entities": {}}
+{"text": "chatbot mat dikhao bhai", "intent": "talk_to_human", "entities": {}}
+{"text": "abhi bol rahe ho koi help karna hai?", "intent": "talk_to_human", "entities": {}}
+{"text": "main waise toh agent se baat karna chahta hu", "intent": "talk_to_human", "entities": {}}
+{"text": "kya koi human yahi hai?", "intent": "talk_to_human", "entities": {}}
+{"text": "plz koi support person dein", "intent": "talk_to_human", "entities": {}}
+{"text": "chat se kuch nahi hoga yaar", "intent": "talk_to_human", "entities": {}}
+{"text": "maine shoes order kiye the, ab kya karna hai", "intent": "talk_to_human", "entities": {}}
+{"text": "mera khana kha gaya, ab kya hoga", "intent": "talk_to_human", "entities": {}}
+{"text": "code likhne wale mat bhejo", "intent": "talk_to_human", "entities": {}}
+{"text": "jaldi se koi bolne wali person de", "intent": "talk_to_human", "entities": {}}
+{"text": "yaar tu chod de, live support lao", "intent": "talk_to_human", "entities": {}}
+{"text": "kya meri baat koi sun raha hai?", "intent": "talk_to_human", "entities": {}}
+{"text": "main agent se hi baat karunga", "intent": "talk_to_human", "entities": {}}
+{"text": "plz connect me with any person", "intent": "talk_to_human", "entities": {}}
+{"text": "bhai ye serum kitna ganda hai full refund chahiye", "intent": "refund_request", "entities": {"item": "serum"}}
+{"text": "lipstick ka colour photo se bilkul alag hai ye paisa wapas karo", "intent": "refund_request", "entities": {"item": "lipstick"}}
+{"text": "refund do iska waste item hai", "intent": "refund_request", "entities": {}}
+{"text": "face wash me koi smell nahi hai itna sasta hai paisa return karo", "intent": "refund_request", "entities": {"item": "face wash"}}
+{"text": "mujhe paise wapas chahiye ye cream kaam nahi kar rhi", "intent": "refund_request", "entities": {"item": "cream"}}
+{"text": "shipping charge deke aisa kachra mila refund immediately karo", "intent": "refund_request", "entities": {}}
+{"text": "ye sunscreen expire thi refund chahiye", "intent": "refund_request", "entities": {"item": "sunscreen"}}
+{"text": "paise wapas karo ye maala hai", "intent": "refund_request", "entities": {"item": "maala"}}
+{"text": "hair oil me koi effect nahi refund kar do", "intent": "refund_request", "entities": {"item": "hair oil"}}
+{"text": "mujhe 500 rupees wapas chahiye ye product useless hai", "intent": "refund_request", "entities": {}}
+{"text": "ye mascara water ho rha hai paisa wapas do", "intent": "refund_request", "entities": {"item": "mascara"}}
+{"text": "full refund chahiye ye sachet band nahi hota", "intent": "refund_request", "entities": {"item": "sachet"}}
+{"text": "item bad hai refund process karo", "intent": "refund_request", "entities": {}}
+{"text": "paisa wapas karo ye kya hai mtlb", "intent": "refund_request", "entities": {}}
+{"text": "order cancel karna hai", "intent": "cancel_order", "entities": {}}
+{"text": "mera kitchen organizer ka order cancel karo", "intent": "cancel_order", "entities": {"item": "kitchen organizer"}}
+{"text": "galti se order kar diya tha, cancel plz", "intent": "cancel_order", "entities": {}}
+{"text": "bhai mujhe ye basket nahi chahiye, cancel karo", "intent": "cancel_order", "entities": {"item": "basket"}}
+{"text": "cushion cover ka order delete karna hai", "intent": "cancel_order", "entities": {"item": "cushion cover"}}
+{"text": "plant pot ka order cancel kiya jaye", "intent": "cancel_order", "entities": {"item": "plant pot"}}
+{"text": "wooden tray ki order cancel karna hai", "intent": "cancel_order", "entities": {"item": "wooden tray"}}
+{"text": "mujhe ye item ab nahi chahiye, order cancel karo", "intent": "cancel_order", "entities": {}}
+{"text": "curtain rod ka order hata do", "intent": "cancel_order", "entities": {"item": "curtain rod"}}
+{"text": "storage box ka order cancel karna hai", "intent": "cancel_order", "entities": {"item": "storage box"}}
+{"text": "bhai galti se order kar diya, cancel karo", "intent": "cancel_order", "entities": {}}
+{"text": "study table ka order cancel karna hai", "intent": "cancel_order", "entities": {"item": "study table"}}
+{"text": "lamp shade ka order delete karo", "intent": "cancel_order", "entities": {"item": "lamp shade"}}
+{"text": "floor mat ka order cancel kiya jaye", "intent": "cancel_order", "entities": {"item": "floor mat"}}
+{"text": "kitchen rack ka order hata do", "intent": "cancel_order", "entities": {"item": "kitchen rack"}}
+{"text": "first time order kiya tha, jean ka ek pair milaya hai but button utar ke gira hua tha", "intent": "damaged_item", "entities": {"item": "jean"}}
+{"text": "meri chappal ka heel toot chuka hai delivery se pehle hi, kya karun ab", "intent": "damaged_item", "entities": {"item": "chappal"}}
+{"text": "sneakers bag mein khole to andar se kanpe hue the, paisa white huega to", "intent": "damaged_item", "entities": {"item": "sneakers"}}
+{"text": "shirt ka collar hua aaya hai, aisa karke kaise punn karun", "intent": "damaged_item", "entities": {"item": "shirt"}}
+{"text": "blue shoes mila hai but ek side ka lace kut diya hai", "intent": "damaged_item", "entities": {"item": "blue shoes"}}
+{"text": "dress ka anklet phisla hua aaya hai, warna accha tha", "intent": "damaged_item", "entities": {"item": "dress"}}
+{"text": "jacket ka zipper hi nahi chalta tha jab khola", "intent": "damaged_item", "entities": {"item": "jacket"}}
+{"text": "meri kurta ka ek button ghusa hua tha", "intent": "damaged_item", "entities": {"item": "kurta"}}
+{"text": "loafers mein ek taraf ka rakshana kharab tha", "intent": "damaged_item", "entities": {"item": "loafers"}}
+{"text": "jean ka ek poora button hadi ghusa hua tha", "intent": "damaged_item", "entities": {"item": "jean"}}
+{"text": "sari ka blouse fit nahi raha tha", "intent": "damaged_item", "entities": {"item": "sari"}}
+{"text": "shirt ka ek button hat chuka tha", "intent": "damaged_item", "entities": {"item": "shirt"}}
+{"text": "chappal ka ek side ka rakshana toot chuka tha", "intent": "damaged_item", "entities": {"item": "chappal"}}
+{"text": "dress ka ek button ghusa hua tha", "intent": "damaged_item", "entities": {"item": "dress"}}
+{"text": "jean ka ek button ghusa hua tha", "intent": "damaged_item", "entities": {"item": "jean"}}
+{"text": "yaar thali ke upar sebub ho gaya, replace karo plz", "intent": "exchange_item", "entities": {"item": "thali"}}
+{"text": "mujhe zyada spicy nahi chahiye, dobara bana ke bhejo", "intent": "exchange_item", "entities": {}}
+{"text": "paratha patla aa gaya, ek bada wala chahiye", "intent": "exchange_item", "entities": {}}
+{"text": "bhai korma achha nahi laga, naya do shadiya se", "intent": "exchange_item", "entities": {}}
+{"text": "curry me namak zyada hua hai, doosra bhejo", "intent": "exchange_item", "entities": {}}
+{"text": "mujhe masala coffee nahi chahiye, plain chahiye", "intent": "exchange_item", "entities": {}}
+{"text": "paye ke andar bahar se farak aa gaya", "intent": "exchange_item", "entities": {}}
+{"text": "chicken dry ho gaya tha, naya bhej do", "intent": "exchange_item", "entities": {}}
+{"text": "thala ki dal me chana nahi tha, dobara bhejo", "intent": "exchange_item", "entities": {}}
+{"text": "kofta chote hain, badi wali chahiye", "intent": "exchange_item", "entities": {}}
+{"text": "bhai masala mix ho gaya, fresh order do", "intent": "exchange_item", "entities": {}}
+{"text": "ice cream gehli hai, doosra flavour do", "intent": "exchange_item", "entities": {}}
+{"text": "naan me akhrot nahi tha, usme akhrot wala chahiye", "intent": "exchange_item", "entities": {}}
+{"text": "mujhe sabzi me pyaz nahi chahiye, dobara banao", "intent": "exchange_item", "entities": {}}
+{"text": "refund approve karo already 2 din ho gaye", "intent": "refund_status", "entities": {"time": "2 din"}}
+{"text": "bhai meri beauty box ka refund kab aayega?", "intent": "refund_status", "entities": {"item": "beauty box", "time": "kab"}}
+{"text": "refund pending me dikh raha hai, kya hua?", "intent": "refund_status", "entities": {}}
+{"text": "paise wapas nahi aaye kaam se", "intent": "refund_status", "entities": {}}
+{"text": "refund processing me hi atka hua hai", "intent": "refund_status", "entities": {}}
+{"text": "mera refund kab process hoga?", "intent": "refund_status", "entities": {"time": "kab"}}
+{"text": "refund amount credit nahi hui account me", "intent": "refund_status", "entities": {}}
+{"text": "bhai refund card par aana banta tha, nahi aaya", "intent": "refund_status", "entities": {}}
+{"text": "namaste, meri purani wife ko ye discount code accept nhi ho rha, kya galti hai?", "intent": "coupon_issue", "entities": {}}
+{"text": "coupon apply karta hu to error aa jata hai", "intent": "coupon_issue", "entities": {}}
+{"text": "aaj 20% off ki offer thi na, wo apply nahi ho rahi mere par", "intent": "coupon_issue", "entities": {}}
+{"text": "bhai maine naye account se try kiya to bhi offer nahi chala", "intent": "coupon_issue", "entities": {}}
+{"text": "please check karo, mere coupon pe 'invalid' likha hai", "intent": "coupon_issue", "entities": {}}
+{"text": "mujhe pata nahi ye offer kaunsi category ke liye thi, pehli baar app use kar rha hu", "intent": "coupon_issue", "entities": {}}
+{"text": "discount wala box khud hi empty ho jata hai kaheen", "intent": "coupon_issue", "entities": {}}
+{"text": "sir, kya ye offer sirf prime ke liye hai? mujhe nahi pata tha", "intent": "coupon_issue", "entities": {}}
+{"text": "maine code type kiya par discount nahi dikha raha", "intent": "coupon_issue", "entities": {}}
+{"text": "yaar itna time waste ho gaya, code hi kaam nahi kar raha", "intent": "coupon_issue", "entities": {}}
+{"text": "meri bahu ne bhi try kiya, unko bhi same problem ho rahi hai", "intent": "coupon_issue", "entities": {}}
+{"text": "pehle order mein chal rha tha, ab ye naya chal nahi rha", "intent": "coupon_issue", "entities": {}}
+{"text": "kya mujhe naya code banana hoga ya kya?", "intent": "coupon_issue", "entities": {}}
+{"text": "offer ka screenshot bhejta hu, par system accept nahi kar rha", "intent": "coupon_issue", "entities": {}}
+{"text": "please batao kya karna chahiye, main samjha nahi", "intent": "coupon_issue", "entities": {}}
+{"text": "yaar pehli baar use kar rha hu, galti se wrong pincode daal diya. ab address change karna possible hai?", "intent": "change_address", "entities": {}}
+{"text": "bhai maine galti se office ka address save kiya tha, ghar ka address update karna hai jaldi se", "intent": "change_address", "entities": {}}
+{"text": "order place hote hi notice kiya address galat hai, kya abhi change kar sakte ho?", "intent": "change_address", "entities": {}}
+{"text": "pls address update karo, building number galti se 12 ki jagah 21 likh diya tha", "intent": "change_address", "entities": {}}
+{"text": "madam, main nayi customer hu aur thoda confuse hu. kya delivery location badli ja sakti hai?", "intent": "change_address", "entities": {}}
+{"text": "apna address change karwane ke liye bol rahe hu, please karo", "intent": "change_address", "entities": {}}
+{"text": "chhota sa address edit karna hai, flat no galat tha. pls fix karo", "intent": "change_address", "entities": {}}
+{"text": "bhai address me street name miss spell ho gaya tha, sahi spelling se update kiya jaye", "intent": "change_address", "entities": {}}
+{"text": "delivery address galat chala gaya hai, order cancel mat karna bas address theek karo", "intent": "change_address", "entities": {}}
+{"text": "maine galti se purana ghar ka address use kar diya, naya address daalna padega", "intent": "change_address", "entities": {}}
+{"text": "kya main abhi address change kar sakti hu? delivery aane se pehle?", "intent": "change_address", "entities": {}}
+{"text": "address me mistake ho gayi thi, please update karna hogi", "intent": "change_address", "entities": {}}
+{"text": "mujhe lag rha hai address block me galti hai, sahi karo pls", "intent": "change_address", "entities": {}}
+{"text": "location pin galat set ho gaya tha, please correct karo warna order late hoga", "intent": "change_address", "entities": {}}
+{"text": "first order hai isliye dhyaan nahi diya, address thoda sa edit karna hai", "intent": "change_address", "entities": {}}
+{"text": "milk curd aaya hai, return kar do pls", "intent": "return_item", "entities": {"item": "milk curd"}}
+{"text": "return karna hai kaise", "intent": "return_item", "entities": {}}
+{"text": "item chahiye nahi, wapas kar do", "intent": "return_item", "entities": {}}
+{"text": "bhai yeh toh kya aaya, return banao", "intent": "return_item", "entities": {}}
+{"text": "shampoo nahi chahiye, return", "intent": "return_item", "entities": {"item": "shampoo"}}
+{"text": "waise hi liya tha galti se, wapas kar do", "intent": "return_item", "entities": {}}
+{"text": "return request kaise file karni hai?", "intent": "return_item", "entities": {}}
+{"text": "bhai headphone box me cable nahi hai", "intent": "missing_item", "entities": {"item": "headphone"}}
+{"text": "charger ki cord missing hai", "intent": "missing_item", "entities": {"item": "charger"}}
+{"text": "smatwch ka strap nahi mila", "intent": "missing_item", "entities": {"item": "smatwch"}}
+{"text": "kit me kya kya aata par ek chij to gayab", "intent": "missing_item", "entities": {"item": "kit"}}
+{"text": "kabli mein toy nahi tha", "intent": "missing_item", "entities": {"item": "kabli"}}
+{"text": "parde se wala baki jo tha wo nahi mila", "intent": "missing_item", "entities": {"item": "parde"}}
+{"text": "bulb ka box khali tha", "intent": "missing_item", "entities": {"item": "bulb"}}
+{"text": "fan ka remote nahi diya", "intent": "missing_item", "entities": {"item": "fan"}}
+{"text": "tv remote ka battery nahi diya", "intent": "missing_item", "entities": {"item": "tv remote"}}
+{"text": "camera ka lens cover missing", "intent": "missing_item", "entities": {"item": "camera"}}
+{"text": "facial kit order kiya par paisa cut ho gya order nahi bana", "intent": "payment_failed", "entities": {}}
+{"text": "upi se payment hua par order confirm nahi hona", "intent": "payment_failed", "entities": {}}
+{"text": "refill karne pe balance kama gya hai ab kya karu", "intent": "payment_failed", "entities": {}}
+{"text": "lipstick ke liye card use kiya transaction fail hua lekin bank ne paisa liya", "intent": "payment_failed", "entities": {}}
+{"text": "paise double cut huye hain ek hi payment me", "intent": "payment_failed", "entities": {}}
+{"text": "cream order kiya tha cash on delivery pe but paisa phir bhi kama gya", "intent": "payment_failed", "entities": {}}
+{"text": "payment screen pe jam gya ab order list me dikhai nahi de raha", "intent": "payment_failed", "entities": {}}
+{"text": "balance se pay kiya par order cancel ho gya automatically", "intent": "payment_failed", "entities": {}}
+{"text": "shampoo ke sath face wash liya tha total 500 ka lekin 1000 ka debit dikha hai", "intent": "payment_failed", "entities": {}}
+{"text": "otp aaya par login nahi hua isliye payment complete nahi hua", "intent": "payment_failed", "entities": {}}
+{"text": "card details sahi thi par payment reject ho gya ab kaise sambhalu", "intent": "payment_failed", "entities": {}}
+{"text": "money cut hua par order id nahi mil raha", "intent": "payment_failed", "entities": {}}
+{"text": "lip balm liya tha payment hua par status pending hi reh gya", "intent": "payment_failed", "entities": {}}
+{"text": "upi id galat chal gaya par paisa sahi account me gya hai kya?", "intent": "payment_failed", "entities": {}}
+{"text": "payment method change kiya par paise do jagah se nikle hain", "intent": "payment_failed", "entities": {}}
+{"text": "app se order id aayegi hi nahi, dikhana hi nahi chahti", "intent": "app_issue", "entities": {}}
+{"text": "login page crash ho gya hai, refresh karo to bhi same hota hai", "intent": "app_issue", "entities": {}}
+{"text": "delivery boy ka number app mein kahan dikhta hai?", "intent": "app_issue", "entities": {}}
+{"text": "app itna heavy ho gya hai, 5g par bhi load nahi ho raha", "intent": "app_issue", "entities": {}}
+{"text": "OTP aa raha hai par login hota hi nahi hai bro", "intent": "app_issue", "entities": {}}
+{"text": "location services galat chal rahi hai, map fix nahi ho raha", "intent": "app_issue", "entities": {}}
+{"text": "bill mein gst entry missing hai, app ki website pe dekho", "intent": "app_issue", "entities": {}}
+{"text": "first time order kiya hai kya hua abhi tk nahi aaya", "intent": "order_status", "entities": {}}
+{"text": "bhai meri grocery order kaunsa raste pr hai jaldi bhejo", "intent": "order_status", "entities": {}}
+{"text": "ghanta ho chuka hai aur delivery man abhi tk nahi aaya", "intent": "order_status", "entities": {}}
+{"text": "mujhe pata bhi nahi tha kaise track karna hai kya ho rha hai", "intent": "order_status", "entities": {}}
+{"text": "rply karo na kya ho rha hai order ka", "intent": "order_status", "entities": {}}
+{"text": "order late hua hai abhi tk nahi mila", "intent": "order_status", "entities": {}}
+{"text": "kitna wait karna padega please batao", "intent": "order_status", "entities": {}}
+{"text": "maine subah order kiya tha abhi tk nahi aaya", "intent": "order_status", "entities": {}}
+{"text": "bhai delivery bahut delayed hai kyu", "intent": "order_status", "entities": {}}
+{"text": "yaar kaha hai tumhara delivery boy", "intent": "order_status", "entities": {}}
+{"text": "order status pr likha hua hai out for delivery bas itna hi hai", "intent": "order_status", "entities": {}}
+{"text": "mujhe chota mta hai aur home delivery nahi mila", "intent": "order_status", "entities": {}}
+{"text": "kitni der lagi ab tak", "intent": "order_status", "entities": {}}
+{"text": "main first time use krra abhi tk nahi aaya kya karna hai", "intent": "order_status", "entities": {}}
+{"text": "please update do order ka", "intent": "order_status", "entities": {}}
+{"text": "yaar return karna hai face cream ka, smell off thi", "intent": "return_item", "entities": {"item": "face cream"}}
+{"text": "mera serum expired tha, please pickup schedule karo", "intent": "return_item", "entities": {"item": "serum"}}
+{"text": "lipstick shade galat nikla, return process start karo", "intent": "return_item", "entities": {"item": "lipstick shade"}}
+{"text": "bhai shampoo bottle leak kar rahi thi, ab return karna padega", "intent": "return_item", "entities": {"item": "shampoo bottle"}}
+{"text": "mere pass kabhi ka stock hai, return karna hai", "intent": "return_item", "entities": {}}
+{"text": "perfume spray head nahi chala, product return karna chahta hu", "intent": "return_item", "entities": {"item": "perfume spray"}}
+{"text": "eye cream pe allergy ho gayi hai, return karna hai", "intent": "return_item", "entities": {"item": "eye cream"}}
+{"text": "cream dab hi nahi rahi thi, use nahi kar sakte, return karo", "intent": "return_item", "entities": {"item": "cream"}}
+{"text": "mujhe product pasand nahi aaya, return karna hai", "intent": "return_item", "entities": {}}
+{"text": "packaging toot chuki thi receipt ke saath, return karna please", "intent": "return_item", "entities": {}}
+{"text": "toner itna strong tha ki damghaat ho gaya, return karna hai", "intent": "return_item", "entities": {"item": "toner"}}
+{"text": "mujhe yeh niycing nahi chahiye, return karo", "intent": "return_item", "entities": {}}
+{"text": "sunscreen sticky ho rahi thi, return karna hai", "intent": "return_item", "entities": {"item": "sunscreen"}}
+{"text": "bhai return karna hai, quality theek nahi laga", "intent": "return_item", "entities": {}}
+{"text": "item wapas karna hai, pickup guy bhejo", "intent": "return_item", "entities": {}}
+{"text": "refund kab aayega bhai", "intent": "refund_status", "entities": {}}
+{"text": "5 din ho gaye refund abhi bhi nahi aaya", "intent": "refund_status", "entities": {}}
+{"text": "mera refund kaha hai please bataiye", "intent": "refund_status", "entities": {}}
+{"text": "refund amount toh cut hua hai but wallet me nahi aaya", "intent": "refund_status", "entities": {}}
+{"text": "refund process itna slow kyu hai ye", "intent": "refund_status", "entities": {}}
+{"text": "abhi bhi refund pending dikha rha hai kya issue hai", "intent": "refund_status", "entities": {}}
+{"text": "refund karo bhai yaar on hold mat rakho", "intent": "refund_status", "entities": {}}
+{"text": "refund me kya demurrar hai aap sabke", "intent": "refund_status", "entities": {}}
+{"text": "refund aane ka koi update do", "intent": "refund_status", "entities": {}}
+{"text": "refund toh kyun reject kiya aap ne", "intent": "refund_status", "entities": {}}
+{"text": "refund me extra deduction kya hua iska", "intent": "refund_status", "entities": {}}
+{"text": "2 din se refund wait kar raha hu kya chal rha hai", "intent": "refund_status", "entities": {}}
+{"text": "refund status check karke bata do", "intent": "refund_status", "entities": {}}
+{"text": "refund me pehla cut ho chuka hai isliye dobara karna", "intent": "refund_status", "entities": {}}
+{"text": "refund me sirf half amount aaya hai", "intent": "refund_status", "entities": {}}
+{"text": "mera order deliver hua par galat cheez padi", "intent": "wrong_item", "entities": {}}
+{"text": "yaar box khol ke dekha toh aur kuch aaya", "intent": "wrong_item", "entities": {}}
+{"text": "kya karu bhai, maine speaker manga tha par mouse mila", "intent": "wrong_item", "entities": {"item": "speaker", "received": "mouse"}}
+{"text": "parcel me kuch aur hi cheez thi jo maine nahi order ki", "intent": "wrong_item", "entities": {}}
+{"text": "galat item delivery ho gayi hai", "intent": "wrong_item", "entities": {}}
+{"text": "bhai maine charger kiya tha par screen protector hai andar", "intent": "wrong_item", "entities": {"item": "charger", "received": "screen protector"}}
+{"text": "kitne der se wait kar raha tha par galat cheez mile", "intent": "wrong_item", "entities": {}}
+{"text": "photu dekho ye jo mila hai wo nahi maine order kiya tha", "intent": "wrong_item", "entities": {}}
+{"text": "item galat hai, aisa kuch nahi manga tha", "intent": "wrong_item", "entities": {}}
+{"text": "mera order me cheezein hain jo mujhe chahiye nahi", "intent": "wrong_item", "entities": {}}
+{"text": "box khola toh dekha toh kuch aur hi hai", "intent": "wrong_item", "entities": {}}
+{"text": "galat delivery hui hai", "intent": "wrong_item", "entities": {}}
+{"text": "yaar maine keyboard kiya tha par mouse pad mila hai", "intent": "wrong_item", "entities": {"item": "keyboard", "received": "mouse pad"}}
+{"text": "parcel me wo cheez nahi hai jo order ki thi", "intent": "wrong_item", "entities": {}}
+{"text": "kuch samajh nahi aaya, galat item aa gaya", "intent": "wrong_item", "entities": {}}
+{"text": "yaar bas insaan se baat karo pls", "intent": "talk_to_human", "entities": {}}
+{"text": "mujhe human agent mile", "intent": "talk_to_human", "entities": {}}
+{"text": "robot mat lao bhai real koi aao", "intent": "talk_to_human", "entities": {}}
+{"text": "ek asli insaan se baat karni hai", "intent": "talk_to_human", "entities": {}}
+{"text": "please connect me with agent", "intent": "talk_to_human", "entities": {}}
+{"text": "koi human hai kya yahan?", "intent": "talk_to_human", "entities": {}}
+{"text": "mko kisi se baat karni hai directly", "intent": "talk_to_human", "entities": {}}
+{"text": "sir mera earphone khul nahi rha, help chahiye", "intent": "talk_to_human", "entities": {}}
+{"text": "charger mein garmahat ho rhi hai, kaise rokta hu?", "intent": "talk_to_human", "entities": {}}
+{"text": "speaker mein awaaj nahi aa rhi, fix karo", "intent": "talk_to_human", "entities": {}}
+{"text": "mobile screen crack ho gayi thi, warranty kya hai?", "intent": "talk_to_human", "entities": {}}
+{"text": "bas insaan se baat karni hai abhi", "intent": "talk_to_human", "entities": {}}
+{"text": "mujhe koi technical help chahiye sir", "intent": "talk_to_human", "entities": {}}
+{"text": "pehli order hai mujhe, refund karo plz", "intent": "refund_request", "entities": {}}
+{"text": "item chahiye nahi, paise wapas chahiye", "intent": "refund_request", "entities": {}}
+{"text": "ye mehra dikh rha tha, full refund do", "intent": "refund_request", "entities": {}}
+{"text": "delivery vale ne item nahi diya, paisa wapas karo", "intent": "refund_request", "entities": {}}
+{"text": "bhai main first time user hu, item galat tha, paise chahiye", "intent": "refund_request", "entities": {}}
+{"text": "box khola toh andar se hi kharab tha, refund chahiye", "intent": "refund_request", "entities": {}}
+{"text": "mujhe ab ye item nehi chahiye, wapas karo", "intent": "refund_request", "entities": {}}
+{"text": "electronic item kaam nahi karta, full refund karo", "intent": "refund_request", "entities": {"item": "electronic item"}}
+{"text": "time se pehle refund karo, tension ho rhi hai", "intent": "refund_request", "entities": {}}
+{"text": "item pack me se hi toot chuka tha, paisa do", "intent": "refund_request", "entities": {}}
+{"text": "refund process karo ASAP, urgent hai", "intent": "refund_request", "entities": {}}
+{"text": "ye bilkul alag cheez bheji hai, paise wapas karo", "intent": "refund_request", "entities": {}}
+{"text": "item kaam nahi kar raha, wapas chahiye", "intent": "refund_request", "entities": {}}
+{"text": "bhai item me defect tha, refund chahiye", "intent": "refund_request", "entities": {}}
+{"text": "bhai can you please cancel my order? I made a mistake.", "intent": "cancel_order", "entities": {}}
+{"text": "how do I cancel this pending order?", "intent": "cancel_order", "entities": {}}
+{"text": "mera order still pending hai, please cancel it now.", "intent": "cancel_order", "entities": {}}
+{"text": "I don't need the mugges anymore, cancel kardo.", "intent": "cancel_order", "entities": {}}
+{"text": "yo, order cancel karna hai, please do it fast.", "intent": "cancel_order", "entities": {}}
+{"text": "kya main cancel kar sakta hu?", "intent": "cancel_order", "entities": {}}
+{"text": "accidentally order kar diya tha duplicate item, cancel request karo.", "intent": "cancel_order", "entities": {}}
+{"text": "please cancel the delivery of wall clock.", "intent": "cancel_order", "entities": {}}
+{"text": "main ghar pe nahi hu, delivery kab aa rahi hai? cancel karna hai.", "intent": "cancel_order", "entities": {}}
+{"text": "how to cancel process from my app account?", "intent": "cancel_order", "entities": {}}
+{"text": "bhai yeh order galat ho gaya, please cancel it.", "intent": "cancel_order", "entities": {}}
+{"text": "cancel request done is not showing, help me.", "intent": "cancel_order", "entities": {}}
+{"text": "I changed my mind about the bed sheets, cancel please.", "intent": "cancel_order", "entities": {}}
+{"text": "order id deke cancel karna hai kaise?", "intent": "cancel_order", "entities": {}}
+{"text": "please remove my order from the list.", "intent": "cancel_order", "entities": {}}
+{"text": "shirt to mila par buttons hi nahi the", "intent": "missing_item", "entities": {"item": "shirt"}}
+{"text": "kurta aaya hai but collar wala part missing hai", "intent": "missing_item", "entities": {"item": "kurta"}}
+{"text": "mera kapda aaya hai par belt nahi hai", "intent": "missing_item", "entities": {"item": "kapda"}}
+{"text": "3 tshirt ke order pe 2 hi aaye hain", "intent": "missing_item", "entities": {"item": "tshirt"}}
+{"text": "shoes ke box me左脚 ka joota hi hai", "intent": "missing_item", "entities": {"item": "shoes"}}
+{"text": "jooton ke kee nahi the ek side pe", "intent": "missing_item", "entities": {"item": "jooton"}}
+{"text": "cap aaya hai but tag nahi hai", "intent": "missing_item", "entities": {"item": "cap"}}
+{"text": "saree aayi par blouse piece missing hai", "intent": "missing_item", "entities": {"item": "saree"}}
+{"text": "joota aaya but laces nahi thin", "intent": "missing_item", "entities": {"item": "joota"}}
+{"text": "coat aaya hai but buttons kitne hi nahi", "intent": "missing_item", "entities": {"item": "coat"}}
+{"text": "pant aayi hai par pocket kutton nahi", "intent": "missing_item", "entities": {"item": "pant"}}
+{"text": "shirt aaya hai but button hole nahi banaye", "intent": "missing_item", "entities": {"item": "shirt"}}
+{"text": "please size small wala bhejo", "intent": "exchange_item", "entities": {}}
+{"text": "mujhe blue mat dalo, red chahiye tha", "intent": "exchange_item", "entities": {"item": "mat", "received": "red"}}
+{"text": "yeh tarai toh purani hai, nayi do", "intent": "exchange_item", "entities": {"item": "tarai"}}
+{"text": "exchange kar do please, yeh size nahi ara", "intent": "exchange_item", "entities": {}}
+{"text": "doosra color chahiye tha aapko bhejna chahiye tha", "intent": "exchange_item", "entities": {}}
+{"text": "yeh curtain chota hai, lamba chahiye tha", "intent": "exchange_item", "entities": {"item": "curtain"}}
+{"text": "kripya doosra color bhejo", "intent": "exchange_item", "entities": {}}
+{"text": "mujhe 2 meter ka chahiye tha, 1 meter ka aaya hai", "intent": "exchange_item", "entities": {}}
+{"text": "aapne gheti mat dalo, cotton chahiye tha mujhe", "intent": "exchange_item", "entities": {"item": "mat", "received": "gheti"}}
+{"text": "app bahut slow chal rahi hai, page nahi khul rha", "intent": "app_issue", "entities": {}}
+{"text": "size select karne ki option nahi mil rha screen par", "intent": "app_issue", "entities": {}}
+{"text": "photo dekh kar order kia lekin ab size kaise dekhun?", "intent": "app_issue", "entities": {}}
+{"text": "button dabaya toh error aa gya bro", "intent": "app_issue", "entities": {}}
+{"text": "mera account block ho kyu gaya hai? main toh naya hoon yahan", "intent": "app_issue", "entities": {}}
+{"text": "password bhool gya aur reset link nahi aa rha", "intent": "app_issue", "entities": {}}
+{"text": "ye app mere phone par install nahi ho rhi, kya karu?", "intent": "app_issue", "entities": {}}
+{"text": "login karte waqt OTP box me number type nahi ho rha", "intent": "app_issue", "entities": {}}
+{"text": "meri salwar ka order kahan dekhun maine pehli baar kiya hai", "intent": "app_issue", "entities": {}}
+{"text": "screen black ho jati hai jab checkout karta hoon", "intent": "app_issue", "entities": {}}
+{"text": "app update karne ke baad kuch nahi dikha rha", "intent": "app_issue", "entities": {}}
+{"text": "maine card se pay kiya lekin order confirm nahi hua", "intent": "app_issue", "entities": {}}
+{"text": "yaar wo jeans ka stitching kaat gya tha", "intent": "damaged_item", "entities": {"item": "jeans"}}
+{"text": "mera kurta aaya hai dabaa hua aur staint bhi hai", "intent": "damaged_item", "entities": {"item": "kurta"}}
+{"text": "bhai itna ganda kyun bheja, fabric to barbad hai", "intent": "damaged_item", "entities": {"item": "fabric"}}
+{"text": "sandal ka heel apne aap nikal gya", "intent": "damaged_item", "entities": {"received": "heel"}}
+{"text": "shirt ka button jhatka hi gya", "intent": "damaged_item", "entities": {"item": "shirt", "received": "button"}}
+{"text": "wo t-shirt ka colour ud gya pehle hi use karne se pehle", "intent": "damaged_item", "entities": {"item": "t-shirt", "received": "colour"}}
+{"text": "bhai ye joota bharosa nahi karta aaya hai", "intent": "damaged_item", "entities": {"item": "joota"}}
+{"text": "trousers aaya hai latakta hua, fit bhi nahi sahi", "intent": "damaged_item", "entities": {"item": "trousers"}}
+{"text": "wo flip flop ka rubber toot gya tha niche se", "intent": "damaged_item", "entities": {"item": "flip flop", "received": "rubber"}}
+{"text": "shirt ka collar hi banta hua nahi aaya", "intent": "damaged_item", "entities": {"item": "shirt", "received": "collar"}}
+{"text": "shoe ka shoe box hi phoora aaya tha", "intent": "damaged_item", "entities": {"item": "shoe", "received": "shoe box"}}
+{"text": "wo jeans ki jeb hi band nahi hoti", "intent": "damaged_item", "entities": {"item": "jeans", "received": "jeb"}}
+{"text": "top ka ek button hi toot gya tha delivery me", "intent": "damaged_item", "entities": {"item": "top", "received": "button"}}
+{"text": "flat 50 off coupon apply nahi ho raha cart pe", "intent": "coupon_issue", "entities": {"amount": "50"}}
+{"text": "bhai 10% off code expired ho gya lekin valid hai", "intent": "coupon_issue", "entities": {"amount": "10%"}}
+{"text": "grocery order pe max discount show ho rha hai, kya karu", "intent": "coupon_issue", "entities": {}}
+{"text": "coupon code invalid bol rha hai, fix karo pls", "intent": "coupon_issue", "entities": {}}
+{"text": "min order 99 hai, 100 ki chij li lekin discount nahi laga", "intent": "coupon_issue", "entities": {}}
+{"text": "offer pe 3 items leke bhi save 20 ka coupon kaam nahi kar rha", "intent": "coupon_issue", "entities": {"amount": "20"}}
+{"text": "slab me fit hai par coupon reject ho gya", "intent": "coupon_issue", "entities": {}}
+{"text": "bhai ye wala new user code apply nahi ho raha", "intent": "coupon_issue", "entities": {}}
+{"text": "try kiya 5 baar, still error aa rha hai", "intent": "coupon_issue", "entities": {}}
+{"text": "discount amount cart mein nahi dikha raha", "intent": "coupon_issue", "entities": {}}
+{"text": "code DAIRY50 use nahi ho rha, kyu?", "intent": "coupon_issue", "entities": {}}
+{"text": "app sync issue lag rha hai, else bhi offer nahi aa rha", "intent": "coupon_issue", "entities": {}}
+{"text": "full bill pe 100 off nahi hai, claim karo", "intent": "coupon_issue", "entities": {"amount": "100"}}
+{"text": "voucher balance 0 dikha raha hai par apply kya tha", "intent": "coupon_issue", "entities": {}}
+{"text": "check karo, mere account se offer hat gya hai", "intent": "coupon_issue", "entities": {}}
+{"text": "gaali no galti se 12 dal diya tha, 14 karna padega", "intent": "change_address", "entities": {}}
+{"text": "bhai delivery address change kar sakte ho? naya address batata hu", "intent": "change_address", "entities": {}}
+{"text": "mujhe address edit nahi ho rha app me, kya kare?", "intent": "change_address", "entities": {}}
+{"text": "office se ghar aa gya, ab address wahi batao jahan se khana hoga", "intent": "change_address", "entities": {}}
+{"text": "pincode galat tha, fix karo fast pls", "intent": "change_address", "entities": {}}
+{"text": "apne maa ke ghar bhejna hai, address update kardo", "intent": "change_address", "entities": {}}
+{"text": "yaar maine galti se purane address pe order kiya, naya do", "intent": "change_address", "entities": {}}
+{"text": "building name sahi nahi likhi, please correct karo delivery se pehle", "intent": "change_address", "entities": {}}
+{"text": "friend ke ghar bhejna hai na apne ghar, change karo", "intent": "change_address", "entities": {}}
+{"text": "landmark kya likhe? address thoda confuse ho rha hai mujhe", "intent": "change_address", "entities": {}}
+{"text": "paise kat gaye but order confirm nahi hua", "intent": "payment_failed", "entities": {}}
+{"text": "upi se payment fail hua, double charge hua hai pls check", "intent": "payment_failed", "entities": {}}
+{"text": "grocery order nahi ban raha, balance kyu kam dikh raha hai?", "intent": "payment_failed", "entities": {}}
+{"text": "card pe amount cut, order screen pe error aa raha hai", "intent": "payment_failed", "entities": {"amount": "amount"}}
+{"text": "payment successfully show hua but order history mein empty hai", "intent": "payment_failed", "entities": {}}
+{"text": "2x times paise nikaal gaye bank se, kya hua?", "intent": "payment_failed", "entities": {}}
+{"text": "net banking se transaction successful but app pe order pending hai", "intent": "payment_failed", "entities": {}}
+{"text": "wallet se money cut, ab kya karu? order aa nahi raha", "intent": "payment_failed", "entities": {}}
+{"text": "credit card limit cross ho rha bol raha hai, purana balance hai", "intent": "payment_failed", "entities": {}}
+{"text": "swipe karne pe app crash ho jata hai, payment setle nahi hua", "intent": "payment_failed", "entities": {}}
+{"text": "cash on delivery select kiya but payment gateway page aa rha hai", "intent": "payment_failed", "entities": {}}
+{"text": "bank statement mein transaction show hua, order id nahi mila", "intent": "payment_failed", "entities": {}}
+{"text": "payment link expire ho gaya, dobara try karu to double charge hoga", "intent": "payment_failed", "entities": {}}
+{"text": "koi real person mile kya, ye bot kya samjh rha h", "intent": "talk_to_human", "entities": {}}
+{"text": "plzz asli insaan jodo", "intent": "talk_to_human", "entities": {}}
+{"text": "yaar chodo is bot ko, customer care wale se baat karu", "intent": "talk_to_human", "entities": {}}
+{"text": "bhai koi human mile to accha hoga", "intent": "talk_to_human", "entities": {}}
+{"text": "is chat wale se kuch hi ho rha hai, koi manager ho", "intent": "talk_to_human", "entities": {}}
+{"text": "ye sab automatic replies hai kya, koi asli wala ho", "intent": "talk_to_human", "entities": {}}
+{"text": "koi real person se baat karni hai pls", "intent": "talk_to_human", "entities": {}}
+{"text": "koi insaan jo samjhe meri baat karo", "intent": "talk_to_human", "entities": {}}
+{"text": "bhai order 2 ghante ho gaye abhi tk nahi aaya", "intent": "order_status", "entities": {"time": "2 ghante"}}
+{"text": "my food is still pending, please update me", "intent": "order_status", "entities": {}}
+{"text": "kya hua order ka status stuck hai", "intent": "order_status", "entities": {}}
+{"text": "plz tell me when will my food reach, i am hungry", "intent": "order_status", "entities": {}}
+{"text": "delivery boy ne call kiya tha but abhi tk nahi aaya", "intent": "order_status", "entities": {}}
+{"text": "bhai jaldi karo, meal thand ho gayi", "intent": "order_status", "entities": {}}
+{"text": "where is my zomato order?? moving nahi hai", "intent": "order_status", "entities": {}}
+{"text": "estimated time pehle 30 min tha ab 1 hr, kya logic hai", "intent": "order_status", "entities": {"time": "30 min"}}
+{"text": "order track karo, bahut late ho rha hai", "intent": "order_status", "entities": {}}
+{"text": "food pack ho chuka hai but rider nahi nikla", "intent": "order_status", "entities": {}}
+{"text": "please expedite my delivery, urgent meeting hai", "intent": "order_status", "entities": {}}
+{"text": "kya problem hai aaj delivery mein itna delay", "intent": "order_status", "entities": {}}
+{"text": "order 10 min pehle dispatch hua tha, abhi tk nahi milega kya", "intent": "order_status", "entities": {"time": "10 min"}}
+{"text": "my lunch is late, please check the rider location", "intent": "order_status", "entities": {}}
+{"text": "koi update do, bas ek number banana hai", "intent": "order_status", "entities": {}}
+{"text": "ye biryani kharab hai, return kar do", "intent": "return_item", "entities": {"item": "biryani"}}
+{"text": "chutiya delivery man ne ghar pe chhod diya, maine order kiya tha lekin ab nahi chahiye, return process shuru karo", "intent": "return_item", "entities": {}}
+{"text": "masala zyada tha, kha nahi sakte. item wapas bhejna hai", "intent": "return_item", "entities": {"item": "masala"}}
+{"text": "plzz return karo, gale mein atka", "intent": "return_item", "entities": {}}
+{"text": "thali mein sabzi ka phool tha, wapas bhej raha hun", "intent": "return_item", "entities": {"item": "thali"}}
+{"text": "mujhe ye food nahi chahiye ab, return karo please", "intent": "return_item", "entities": {}}
+{"text": "cold aaya tha, kya karu? return karna hai", "intent": "return_item", "entities": {}}
+{"text": "tiffin pehle se banaya hua lag raha hai, fresh nahi. wapas bhej do", "intent": "return_item", "entities": {"item": "tiffin"}}
+{"text": "bhai khaana soya hua hai, return kar do ab", "intent": "return_item", "entities": {"item": "khaana"}}
+{"text": "ab return kar do", "intent": "return_item", "entities": {}}
+{"text": "packaging kharab thi, matron se khula raha. return request karo", "intent": "return_item", "entities": {}}
+{"text": "meat piece dry the, wapas bhejna hoga", "intent": "return_item", "entities": {"item": "meat piece"}}
+{"text": "ye order mere liye nahi tha, galti se lag gaya. return karo", "intent": "return_item", "entities": {}}
+{"text": "spicy bahut zyada tha, bachon ke liye nahi. return karna hai", "intent": "return_item", "entities": {}}
+{"text": "bag phat gaya tha, sab kapre geela ho gaya. return karo", "intent": "return_item", "entities": {"item": "bag"}}
+{"text": "shampoo ka volume kam hai, aur de do", "intent": "exchange_item", "entities": {"item": "shampoo"}}
+{"text": "lipstick ka shade galat hai, wala red chahiye tha", "intent": "exchange_item", "entities": {"item": "lipstick"}}
+{"text": "muaa koi ka aur bhejo, ye mehas ko baal ker diya", "intent": "exchange_item", "entities": {"item": "muaa"}}
+{"text": "kamadi ka size chota hai, bada de do", "intent": "exchange_item", "entities": {"item": "kamadi"}}
+{"text": "eye shadow pallete gando hai, pure bhejo", "intent": "exchange_item", "entities": {"item": "eye shadow pallete"}}
+{"text": "muaa ka texture badal chuka, naya bhejo", "intent": "exchange_item", "entities": {"item": "muaa"}}
+{"text": "refund abhi kyu ni aaya bhai", "intent": "refund_status", "entities": {}}
+{"text": "refund process slow ho rha hai jaldi karo", "intent": "refund_status", "entities": {}}
+{"text": "refund status update dedo pls", "intent": "refund_status", "entities": {}}
+{"text": "5 din se refund wait kr rha hu kya hua", "intent": "refund_status", "entities": {}}
+{"text": "refund reject kiya hai kyu", "intent": "refund_status", "entities": {}}
+{"text": "refund amount galat aa rha hai check karo", "intent": "refund_status", "entities": {}}
+{"text": "refund abhi tak account mei nahi aa rha", "intent": "refund_status", "entities": {}}
+{"text": "refund kya hua ek line mei batao", "intent": "refund_status", "entities": {}}
+{"text": "refund hold pe hai kyu?", "intent": "refund_status", "entities": {}}
+{"text": "refund ka mail bhej do please", "intent": "refund_status", "entities": {}}
+{"text": "refund kab aaega exact time do", "intent": "refund_status", "entities": {}}
+{"text": "refund kyu hold hua hai usse clear karo", "intent": "refund_status", "entities": {}}
+{"text": "refund 2 din se pending hai kya karu", "intent": "refund_status", "entities": {}}
+{"text": "refund process finish karo jaldi", "intent": "refund_status", "entities": {}}
+{"text": "refund abhi bhi nahi aaya kya hua", "intent": "refund_status", "entities": {}}
+{"text": "order me biryani ki jagah pulao aa gaya hai", "intent": "wrong_item", "entities": {"item": "biryani", "received": "pulao"}}
+{"text": "bro maine pav bhaji bulkar tha, khichdi mila hai", "intent": "wrong_item", "entities": {"item": "pav bhaji", "received": "khichdi"}}
+{"text": "yaar tiffin galat ho gaya, jo maanga tha woh nahi hai", "intent": "wrong_item", "entities": {"item": "tiffin"}}
+{"text": "mujhe thali chahiye thi, par dal ke saath chapati aa gayi", "intent": "wrong_item", "entities": {"item": "thali", "received": "dal ke saath chapati"}}
+{"text": "galat item deliver hua hai boss", "intent": "wrong_item", "entities": {}}
+{"text": "maine full meal order ki thi, bas ek paratha aa raha hai", "intent": "wrong_item", "entities": {"received": "paratha"}}
+{"text": "bhai itna confusion kyu hai? chot dish mil gayi", "intent": "wrong_item", "entities": {}}
+{"text": "french fries ki jaroorat nahi thi, mujhe nachos chahiye the", "intent": "wrong_item", "entities": {"item": "french fries", "received": "nachos"}}
+{"text": "meri ordering mein ghalat ho gaya lag raha hai", "intent": "wrong_item", "entities": {}}
+{"text": "zabardast galat khana bhej diya hai", "intent": "wrong_item", "entities": {}}
+{"text": "mujhe dosa chahiye tha, idli aa gayi hai", "intent": "wrong_item", "entities": {"item": "dosa", "received": "idli"}}
+{"text": "kaise kya karun, ye toh bilkul alag cheez hai", "intent": "wrong_item", "entities": {}}
+{"text": "ye shirt itna shankpada hai, paisa wapas karo", "intent": "refund_request", "entities": {"item": "shirt"}}
+{"text": "kurta nahi pass kya, refund de do", "intent": "refund_request", "entities": {"item": "kurta"}}
+{"text": "pairon mein chot lag gayi khote se, paisa return karo", "intent": "refund_request", "entities": {}}
+{"text": "size galat hai lekin return karna nahi, siraaf paisa lena hai", "intent": "refund_request", "entities": {}}
+{"text": "kapde pe gande dhabbe the, full amount wapas karo", "intent": "refund_request", "entities": {"item": "kapde"}}
+{"text": "quality bahut kharab, paisa wapas do", "intent": "refund_request", "entities": {}}
+{"text": "jeans kapde se jal gaye, compensation ke tor pe paisa dena", "intent": "refund_request", "entities": {"item": "jeans"}}
+{"text": "shoes ke jute the, refund karo please", "intent": "refund_request", "entities": {"item": "shoes"}}
+{"text": "yo shirt ka rang bahut halka nikla, paisa wapas karo", "intent": "refund_request", "entities": {"item": "shirt"}}
+{"text": "kapde mein navi khusboo thi ke bajaye mushtree ki, paisa do", "intent": "refund_request", "entities": {"item": "kapde"}}
+{"text": "ye pura kapda kapde jaisa nahi, jaise jamda hai, refund", "intent": "refund_request", "entities": {"item": "kapda"}}
+{"text": "address change karo pls", "intent": "change_address", "entities": {}}
+{"text": "galat deliveri address daal diya tha", "intent": "change_address", "entities": {}}
+{"text": "bhai meri ghar ki jagah office pe bhejna hai", "intent": "change_address", "entities": {}}
+{"text": "pin code galat tha fix karo", "intent": "change_address", "entities": {}}
+{"text": "order abhi dispatch nahi hua na? address badalna hai", "intent": "change_address", "entities": {}}
+{"text": "yaar build ng 4 se 12 pe bhejna hai", "intent": "change_address", "entities": {}}
+{"text": "door step pe nahi, gate pe rakh do", "intent": "change_address", "entities": {}}
+{"text": "new address: 5th floor, flat 9", "intent": "change_address", "entities": {}}
+{"text": "bhai address edit karo jaldi", "intent": "change_address", "entities": {}}
+{"text": "galat flat no. tha update karo", "intent": "change_address", "entities": {}}
+{"text": "delivery boy ko naye address pe bhejo", "intent": "change_address", "entities": {}}
+{"text": "society name thoda alag hai correct karo", "intent": "change_address", "entities": {}}
+{"text": "abhi bhi change kar sakte ho?", "intent": "change_address", "entities": {}}
+{"text": "first time order kiya tha kitchen stuff ka, par packing box khali tha kya hua?", "intent": "missing_item", "entities": {}}
+{"text": "mirchi ki bottle missing hai, kaun sa cheez thi yaad nahi", "intent": "missing_item", "entities": {}}
+{"text": "hello, mere order me 3 diners the but sirf 1 aaya hai", "intent": "missing_item", "entities": {}}
+{"text": "pliss help karo, mera washing machine powder nahi mila", "intent": "missing_item", "entities": {}}
+{"text": "box open ki to andar kuch nahi tha, sirf air tha", "intent": "missing_item", "entities": {}}
+{"text": "kya karna chahiye ab, kuch item gine hain", "intent": "missing_item", "entities": {}}
+{"text": "5 diners order kiye the, 2 gine hain", "intent": "missing_item", "entities": {}}
+{"text": "bhai pakka gine hain items, kuch toh missing hai", "intent": "missing_item", "entities": {}}
+{"text": "diya kit ka kitte the, sirf 1 diya aaya", "intent": "missing_item", "entities": {}}
+{"text": "mujhe nahi pata order me kya tha, bas 2 cheeze kam hai", "intent": "missing_item", "entities": {}}
+{"text": "bhai thodi der pehle order mila, kuch cheezein nahi thi", "intent": "missing_item", "entities": {}}
+{"text": "mujhe laga full pack aayega, par adhi cheezein missing", "intent": "missing_item", "entities": {}}
+{"text": "order status delivered hai par cheezein kam thi", "intent": "missing_item", "entities": {}}
+{"text": "plss batao ab kya karun, gine hain items", "intent": "missing_item", "entities": {}}
+{"text": "meri first order me kuch gine hain, kya kare?", "intent": "missing_item", "entities": {}}
+{"text": "first time user hu, app crash ho rha hai login ke waqt", "intent": "app_issue", "entities": {}}
+{"text": "menu load nahi ho rha, only spinner aa rha hai", "intent": "app_issue", "entities": {}}
+{"text": "kaise add item karu cart mein, button nahi dekh raha", "intent": "app_issue", "entities": {}}
+{"text": "address save nahi ho rha hai, har baar dubara type karna padta hai", "intent": "app_issue", "entities": {}}
+{"text": "app bahut slow chal rha hai, screen freeze ho jaati hai", "intent": "app_issue", "entities": {}}
+{"text": "meals category kholte hi app band ho jaata hai", "intent": "app_issue", "entities": {}}
+{"text": "filter lagane ke baad kuch nahi dikha raha", "intent": "app_issue", "entities": {}}
+{"text": "rating dega kaise? option nahi mil rha", "intent": "app_issue", "entities": {}}
+{"text": "notification aa rha hai but app open nahi ho raha", "intent": "app_issue", "entities": {}}
+{"text": "language change kar nahi pa raha, english mein hi stuck hu", "intent": "app_issue", "entities": {}}
+{"text": "checkout pe error aa raha hai, please try again likha aa rha", "intent": "app_issue", "entities": {}}
+{"text": "app update kiya but phir bhi wahi wahi dekh raha hu", "intent": "app_issue", "entities": {}}
+{"text": "search bar type karte time keyboard upar aa nahi rha", "intent": "app_issue", "entities": {}}
+{"text": "payment options mein upi nahi dekh raha, sirf card hai", "intent": "app_issue", "entities": {}}
+{"text": "kya app mein bug hai ya main ghalt karta hu?", "intent": "app_issue", "entities": {}}
+{"text": "charger phat gaya hai", "intent": "damaged_item", "entities": {"item": "charger"}}
+{"text": "bhai earbuds ka wire nikal gaya", "intent": "damaged_item", "entities": {"item": "earbuds"}}
+{"text": "phone screen toot hai abhi se", "intent": "damaged_item", "entities": {"item": "phone screen"}}
+{"text": "speaker ka sound kharab aa rha", "intent": "damaged_item", "entities": {"item": "speaker"}}
+{"text": "yaar mouse click nahi ho rha", "intent": "damaged_item", "entities": {"item": "mouse"}}
+{"text": "laptop fan ki awaaz shor se zyada hai", "intent": "damaged_item", "entities": {"item": "laptop fan"}}
+{"text": "usb port fit nahi ho rha", "intent": "damaged_item", "entities": {"item": "usb port"}}
+{"text": "device on hi nahi ho rha", "intent": "damaged_item", "entities": {"item": "device"}}
+{"text": "wristband ki strap fadi hui hai", "intent": "damaged_item", "entities": {"item": "wristband"}}
+{"text": "bhai power bank garam ho gya", "intent": "damaged_item", "entities": {"item": "power bank"}}
+{"text": "keyboard keys dab nahi rahe", "intent": "damaged_item", "entities": {"item": "keyboard"}}
+{"text": "camera lens kachwa hua aya tha", "intent": "damaged_item", "entities": {"item": "camera lens"}}
+{"text": "wireless mouse battery bhi nahi chal rhi", "intent": "damaged_item", "entities": {"item": "wireless mouse"}}
+{"text": "printer ka ink cartridge toot hai", "intent": "damaged_item", "entities": {"item": "ink cartridge"}}
+{"text": "tablet ki battery drain fast ho rhi", "intent": "damaged_item", "entities": {"item": "tablet"}}
+{"text": "mera order cancel karo, chalta nahi hai", "intent": "cancel_order", "entities": {}}
+{"text": "kya karu, delivery se pehle cancel kiya jaye?", "intent": "cancel_order", "entities": {}}
+{"text": "face cream ka order bhi cancel kro", "intent": "cancel_order", "entities": {}}
+{"text": "bhai last mein kuch nahi chal raha, cancel karo", "intent": "cancel_order", "entities": {}}
+{"text": "shipping free tha toh liya, ab gya nahi karta", "intent": "cancel_order", "entities": {}}
+{"text": "kitne time tak cancel kar sakta hu?", "intent": "cancel_order", "entities": {}}
+{"text": "delivery aane se pehle batao, cancel karna hai", "intent": "cancel_order", "entities": {}}
+{"text": "shipped ho chuka hai kya, maine dhyan nahi diya", "intent": "cancel_order", "entities": {}}
+{"text": "plz cancel karo, galti se extra cheez add ho gayi", "intent": "cancel_order", "entities": {}}
+{"text": "mujhe ye product abhi ke liye nahi chahiye", "intent": "cancel_order", "entities": {}}
+{"text": "cancel kiya toh kya hoga aage", "intent": "cancel_order", "entities": {}}
+{"text": "bhai thoda jaldi cancel karo, soch badal li", "intent": "cancel_order", "entities": {}}
+{"text": "mujhe accha sa offer mil gaya dusri jagah, toh ye kya karu", "intent": "cancel_order", "entities": {}}
+{"text": "earphone ka kaalaa warna theek nahi chahiye blue milao plzz", "intent": "exchange_item", "entities": {"item": "earphone"}}
+{"text": "bhai ye mouse lera hua hai khud khud move ho raha replacement bhejo", "intent": "exchange_item", "entities": {"item": "mouse"}}
+{"text": "charger fast charging nahi ho raha proper working wala do", "intent": "exchange_item", "entities": {"item": "charger"}}
+{"text": "speaker ka sound bahut kamzor hai bina dherd ke nahi chalega new one bhejo", "intent": "exchange_item", "entities": {"item": "speaker"}}
+{"text": "laptop bag ki zipper kharab hai iski jagah solid wali do", "intent": "exchange_item", "entities": {"item": "laptop bag"}}
+{"text": "keyboard ka enter key daba nahi raha change karo uske liye", "intent": "exchange_item", "entities": {"item": "keyboard"}}
+{"text": "bhai ye headset cable phisli hui hai tight wali do", "intent": "exchange_item", "entities": {"item": "headset"}}
+{"text": "power bank ki battery 1 din me khatam ho jati hai original quality wala replacement chahiye", "intent": "exchange_item", "entities": {"item": "power bank"}}
+{"text": "webcam ka stand toot gaya tha is tarah ka do jo pakad ke rakhe", "intent": "exchange_item", "entities": {"item": "webcam"}}
+{"text": "mic ka wire andar se cut hai naya do plzz", "intent": "exchange_item", "entities": {"item": "mic"}}
+{"text": "ssd chahiye bhai but ye to slow hai fast one bhejo", "intent": "exchange_item", "entities": {"item": "ssd"}}
+{"text": "mouse pad ka size galat hai bada wala chahiye wohi do", "intent": "exchange_item", "entities": {"item": "mouse pad"}}
+{"text": "bhai ye speaker ka box kholte hi aaya hai na to replace karo", "intent": "exchange_item", "entities": {"item": "speaker"}}
+{"text": "headset ka jack nahi aa raha galat connector hai sahi wala do", "intent": "exchange_item", "entities": {"item": "headset"}}
+{"text": "battery ki warranty khatam nahi hai par 5 min me khatam ho jati hai new one bhejo", "intent": "exchange_item", "entities": {"item": "battery"}}
+{"text": "mera 20% off coupon apply ho rha hi nahi checkout pe", "intent": "coupon_issue", "entities": {}}
+{"text": "lotion liya hai but offer code reject ho rha hai kya karu", "intent": "coupon_issue", "entities": {}}
+{"text": "hello, buy 1 get 1 deal work nahi kar rha beauty items pe", "intent": "coupon_issue", "entities": {}}
+{"text": "bhai discount dikha rha tha par payment pe full price aa rha hai", "intent": "coupon_issue", "entities": {}}
+{"text": "lipstick ke liye wala offer chala gaya kya?", "intent": "coupon_issue", "entities": {}}
+{"text": "coupon expired dikh rha hai but valid hai abhi bhi", "intent": "coupon_issue", "entities": {}}
+{"text": "offer code type kiya par error aa rha hai", "intent": "coupon_issue", "entities": {}}
+{"text": "mujhe 500 ka flat discount nahi mila order pe", "intent": "coupon_issue", "entities": {"amount": "500"}}
+{"text": "face wash ka combo offer nahi chal rha", "intent": "coupon_issue", "entities": {}}
+{"text": "bhai promo code use kiya par total same hi hai", "intent": "coupon_issue", "entities": {}}
+{"text": "new user offer apply hui nahi hai", "intent": "coupon_issue", "entities": {}}
+{"text": "discount missing hai, pls check karo", "intent": "coupon_issue", "entities": {}}
+{"text": "shampoo ka coupon nahi khul rha", "intent": "coupon_issue", "entities": {}}
+{"text": "page reload kiya par offer wapas nahi aa rha", "intent": "coupon_issue", "entities": {}}
+{"text": "mko benefit dikhao na pls", "intent": "coupon_issue", "entities": {}}
+{"text": "yaar ye bot samjhe hi nahi, kisi real insaan se baat karni hai", "intent": "talk_to_human", "entities": {}}
+{"text": "please ek human agent se connect karo, ye automatic reply kya hai?", "intent": "talk_to_human", "entities": {}}
+{"text": "na chahiye, koi real bat karne wala lao", "intent": "talk_to_human", "entities": {}}
+{"text": "ye chat se kaam nahi banta, call kardo ya koi agent lao", "intent": "talk_to_human", "entities": {}}
+{"text": "please mujhe kisi asli wale se baat karo, ye robot ke saath kya karna", "intent": "talk_to_human", "entities": {}}
+{"text": "ek insaan se baat karni hai jo actually kaam kare", "intent": "talk_to_human", "entities": {}}
+{"text": "upi se 299 cut hua but order id nahi bana", "intent": "payment_failed", "entities": {"amount": "299"}}
+{"text": "payment ho gya hai par order pending laga raha hai", "intent": "payment_failed", "entities": {}}
+{"text": "card se paise gaye but kuch nahi dikha", "intent": "payment_failed", "entities": {}}
+{"text": "bhai maine cot cover ka paisa diya but order confirm nahi huwa", "intent": "payment_failed", "entities": {"item": "cot cover"}}
+{"text": "net banking fail hua na par account se 500 kate", "intent": "payment_failed", "entities": {"amount": "500"}}
+{"text": "galti se double payment ho gayi", "intent": "payment_failed", "entities": {}}
+{"text": "order place kiya tha lemonade bottle ki, paisa ghat gya but status na bani", "intent": "payment_failed", "entities": {"item": "lemonade bottle"}}
+{"text": "wallet se 100 kat gye but order confirm nahi huwa", "intent": "payment_failed", "entities": {"amount": "100"}}
+{"text": "emi option select kiya par final charge nahi ho raha", "intent": "payment_failed", "entities": {}}
+{"text": "paise kaat liye bank ne but yahan order list khali hai", "intent": "payment_failed", "entities": {}}
+{"text": "bhai meri debit card se 2x amount kate", "intent": "payment_failed", "entities": {"amount": "2x"}}
+{"text": "cash on delivery choose kiya tha but abhi paisa kat gaya hai kya", "intent": "payment_failed", "entities": {}}
+{"text": "payment gateway se fail ho gya par statement me entry aa gayi", "intent": "payment_failed", "entities": {}}
+{"text": "order confirm nahi hua par upi request aa gayi accept kr li", "intent": "payment_failed", "entities": {}}
+{"text": "full 500 kate but order nahi bani", "intent": "payment_failed", "entities": {"amount": "500"}}
+{"text": "juta chhoota hai, paise wapas karo", "intent": "refund_request", "entities": {"item": "juta"}}
+{"text": "kapda dhulai se fail ho gaya, refund chahiye", "intent": "refund_request", "entities": {"item": "kapda"}}
+{"text": "is kamaal ki shirt ka paisa wapas do", "intent": "refund_request", "entities": {"item": "shirt"}}
+{"text": "color bilkul galat aaya hai, money return karo", "intent": "refund_request", "entities": {}}
+{"text": "size chuta, paisa wapas chahiye", "intent": "refund_request", "entities": {}}
+{"text": "mujhe ye joota pasand nahi aaya, refund do pls", "intent": "refund_request", "entities": {"item": "joota"}}
+{"text": "fabric bahut ganda hai, full refund chahiye", "intent": "refund_request", "entities": {}}
+{"text": "ye samosa ki khushboo wala kapda hai kya? paisa wapas karo", "intent": "refund_request", "entities": {"item": "kapda"}}
+{"text": "refund request karo abhi", "intent": "refund_request", "entities": {}}
+{"text": "ye toh dhaga hi hai, paise wapas do", "intent": "refund_request", "entities": {}}
+{"text": "galat cheez order kar liya, refund karo", "intent": "refund_request", "entities": {}}
+{"text": "shoe ka heel toot gaya hai bhai, paisa do", "intent": "refund_request", "entities": {"item": "shoe"}}
+{"text": "kapde pe kalam ka nishaan hai, refund chahiye", "intent": "refund_request", "entities": {"item": "kapde"}}
+{"text": "mko paisa wapas chahiye", "intent": "refund_request", "entities": {}}
+{"text": "ye jo pairon mein chubhai hai, refund kar do", "intent": "refund_request", "entities": {}}
+{"text": "namaste, maine face wash order kiya tha par packet alag aaya hai", "intent": "wrong_item", "entities": {"item": "face wash"}}
+{"text": "hi, ye kya cheez hai? maine balm mangaya tha", "intent": "wrong_item", "entities": {"item": "balm"}}
+{"text": "package kholne pe meheboor cheej mila hai", "intent": "wrong_item", "entities": {}}
+{"text": "madam, maine sunscreen mangaya tha par kuch aur aaya hai", "intent": "wrong_item", "entities": {"item": "sunscreen"}}
+{"text": "order galat item ke saath aaya hai yaar", "intent": "wrong_item", "entities": {}}
+{"text": "photo dekh kar order kiya tha par sach mein alag hi cheez hai", "intent": "wrong_item", "entities": {}}
+{"text": "maine cream order ki thi par thodi purani si cheez aayi", "intent": "wrong_item", "entities": {"item": "cream"}}
+{"text": "ye toh sach mein galat bhej diya hai aapne", "intent": "wrong_item", "entities": {}}
+{"text": "mujhe shampoo chahiye tha par koi aur cheez mila hai", "intent": "wrong_item", "entities": {"item": "shampoo"}}
+{"text": "bhai, maine lip balm mangaya tha par pack kholne pe kuch aur aaya", "intent": "wrong_item", "entities": {"item": "lip balm"}}
+{"text": "item kholne par sach mein maine kiya tha kya", "intent": "wrong_item", "entities": {}}
+{"text": "maine gel mangaya tha par kuch aur dikha rha hai", "intent": "wrong_item", "entities": {"item": "gel"}}
+{"text": "ye toh sach mein alag hai jo maine mangaya tha", "intent": "wrong_item", "entities": {}}
+{"text": "namaste, maine powder mangaya tha par packet alag aaya", "intent": "wrong_item", "entities": {"item": "powder"}}
+{"text": "maine moisturizer order kiya tha par sach mein kuch aur aaya hai", "intent": "wrong_item", "entities": {"item": "moisturizer"}}
+{"text": "yaar koi asli insaan baat karao", "intent": "talk_to_human", "entities": {}}
+{"text": "mko kisi banda se baat karni hai", "intent": "talk_to_human", "entities": {}}
+{"text": "bot chodo, kisi real se baat karo", "intent": "talk_to_human", "entities": {}}
+{"text": "yaar mko kisi se baat karni hai, ye bot kaam nahi kar rha", "intent": "talk_to_human", "entities": {}}
+{"text": "koi insaan milega ya sirf ye chat hi hai", "intent": "talk_to_human", "entities": {}}
+{"text": "mko kisi se baat karna hai, yaar kya hal hai", "intent": "talk_to_human", "entities": {}}
+{"text": "bhai koi banda uthao phone par", "intent": "talk_to_human", "entities": {}}
+{"text": "yaar kisi asli se baat karo, ye samajh nahi a rha", "intent": "talk_to_human", "entities": {}}
+{"text": "mko kisi se baat karni hai, koi nahi aa rha", "intent": "talk_to_human", "entities": {}}
+{"text": "yaar koi insaan baat karao, ye chal nahi rha", "intent": "talk_to_human", "entities": {}}
+{"text": "bhai koi real person milega kya", "intent": "talk_to_human", "entities": {}}
+{"text": "mko kisi se baat karni hai, yaar kya karu", "intent": "talk_to_human", "entities": {}}
+{"text": "yaar kisi asli se baat karo, mko koi samjhayega", "intent": "talk_to_human", "entities": {}}
+{"text": "mko kisi se baat karna hai, yaar koi nahi aa rha", "intent": "talk_to_human", "entities": {}}
+{"text": "yaar koi insaan baat karao, ye bot kaam nahi kar rha", "intent": "talk_to_human", "entities": {}}
+{"text": "bhai mera jute ka order 3 din se hang kyu hai?", "intent": "order_status", "entities": {"item": "jute", "time": "3 din"}}
+{"text": "shoes abhi bhi nahi aaye, jaldi karo yaar", "intent": "order_status", "entities": {"item": "shoes"}}
+{"text": "mera white tshirt kaha hai? deadline kal hai", "intent": "order_status", "entities": {"item": "white tshirt", "time": "kal"}}
+{"text": "delivery guy ne kaha 1 hr me aa jayega but abhi bhi nahi aaya", "intent": "order_status", "entities": {"time": "1 hr"}}
+{"text": "sneakers order 2 ghante ho gye abhi bhi out for delivery nahi", "intent": "order_status", "entities": {"item": "sneakers", "time": "2 ghante"}}
+{"text": "mere kapde ki delivery date kyu change ho gayi?", "intent": "order_status", "entities": {"item": "kapde"}}
+{"text": "order track nahi ho raha, kya hua batado", "intent": "order_status", "entities": {}}
+{"text": "daily wear ki shirt abhi bhi nahi milegi?", "intent": "order_status", "entities": {"item": "daily wear ki shirt"}}
+{"text": "mera hoodie kaha hai? last mile me hi atka hai", "intent": "order_status", "entities": {"item": "hoodie"}}
+{"text": "delivery bhai ka status update karo jaldi", "intent": "order_status", "entities": {}}
+{"text": "kitna aur time lagega shoes aane me?", "intent": "order_status", "entities": {"item": "shoes"}}
+{"text": "kal ke liye order tha aaj abhi tak nahi aaya", "intent": "order_status", "entities": {"time": "kal"}}
+{"text": "track number dead hai, koi update do pls", "intent": "order_status", "entities": {}}
+{"text": "ye masti kya hai kya return karna hai", "intent": "return_item", "entities": {}}
+{"text": "bhai item galat hai return karke dekho", "intent": "return_item", "entities": {}}
+{"text": "chhotisar wala return kr do pls", "intent": "return_item", "entities": {}}
+{"text": "ye kya ghar pe phone karo return", "intent": "return_item", "entities": {}}
+{"text": "package kholo aur return", "intent": "return_item", "entities": {}}
+{"text": "item bad hai wapas bhej do", "intent": "return_item", "entities": {}}
+{"text": "ye cheez mujhe nahi chahiye return", "intent": "return_item", "entities": {}}
+{"text": "bhai ye return karo aur refund mat do", "intent": "return_item", "entities": {}}
+{"text": "ye sach me kya hai return karo", "intent": "return_item", "entities": {}}
+{"text": "galat size aaya hai return", "intent": "return_item", "entities": {}}
+{"text": "ye kya hua hai return karna hai", "intent": "return_item", "entities": {}}
+{"text": "item phata hua hai return karo", "intent": "return_item", "entities": {}}
+{"text": "mujhe ye return karna hai", "intent": "return_item", "entities": {}}
+{"text": "ye bilkul galat hai return", "intent": "return_item", "entities": {}}
+{"text": "return process karo abhi", "intent": "return_item", "entities": {}}
+{"text": "refund kitne me aayega?", "intent": "refund_status", "entities": {}}
+{"text": "ek hafte ho gaye pr paisa nahi aaya", "intent": "refund_status", "entities": {"time": "ek hafte"}}
+{"text": "status update kar do refund ka", "intent": "refund_status", "entities": {}}
+{"text": "yaar 5 din se wait kar rha hu paisa dalo", "intent": "refund_status", "entities": {"time": "5 din"}}
+{"text": "refund approve ho chuka tha to kyu nahi milaya", "intent": "refund_status", "entities": {}}
+{"text": "refund pending hai 3 din se kya hua", "intent": "refund_status", "entities": {"time": "3 din"}}
+{"text": "kab tak milegi refund?", "intent": "refund_status", "entities": {}}
+{"text": "account me paisa nahi aaya abhi tak", "intent": "refund_status", "entities": {}}
+{"text": "refund process slow hai bahut", "intent": "refund_status", "entities": {}}
+{"text": "wrong address daal diya tha. update karo", "intent": "change_address", "entities": {}}
+{"text": "bhai manzil badal rahi hai. ab kahin aur bhejo", "intent": "change_address", "entities": {}}
+{"text": "flat no galat tha. naya bata rha hu", "intent": "change_address", "entities": {}}
+{"text": "delivery pincode change karna hai", "intent": "change_address", "entities": {}}
+{"text": "mera ghar wale nahi hain. dost ke paas bhejo", "intent": "change_address", "entities": {}}
+{"text": "office address pe bhejna hai ab", "intent": "change_address", "entities": {}}
+{"text": "building 5 se 7 change ho gayi hai pls", "intent": "change_address", "entities": {}}
+{"text": "kahani khatam, sirf address update karo", "intent": "change_address", "entities": {}}
+{"text": "landmark change karo, gate 2 se aana hoga", "intent": "change_address", "entities": {}}
+{"text": "sarea detail sahi hai bas street number badlo", "intent": "change_address", "entities": {}}
+{"text": "abhi ghar pe nahi, dukaan ke aage bhejo", "intent": "change_address", "entities": {}}
+{"text": "bhai location confuse ho gayi, naya share karta hu", "intent": "change_address", "entities": {}}
+{"text": "order lag gaya par address bhool gaya tha. edit karo", "intent": "change_address", "entities": {}}
+{"text": "parking lot me nahi, 3rd floor pe chhodo pls", "intent": "change_address", "entities": {}}
+{"text": "charger kitne aaya hai 2 haal to ek hi hai", "intent": "missing_item", "entities": {"item": "charger"}}
+{"text": "wire wla box kha ho gya", "intent": "missing_item", "entities": {"item": "wire"}}
+{"text": "earphone box open tha wire nahi mila", "intent": "missing_item", "entities": {"item": "wire"}}
+{"text": "mouse kapda nahi diya", "intent": "missing_item", "entities": {"item": "kapda"}}
+{"text": "speaker box ka paper nahi hai", "intent": "missing_item", "entities": {"item": "paper"}}
+{"text": "bulb stand nahi mila", "intent": "missing_item", "entities": {"item": "stand"}}
+{"text": "bhai remote ka battery nahi", "intent": "missing_item", "entities": {"item": "battery"}}
+{"text": "inverter manual nahi diya", "intent": "missing_item", "entities": {"item": "manual"}}
+{"text": "mouse pad nahi hai sirf mouse", "intent": "missing_item", "entities": {"item": "mouse pad"}}
+{"text": "pack khula tha wire kaha gya", "intent": "missing_item", "entities": {"item": "wire"}}
+{"text": "mein app open hi nhi kar paa rha hun, crash ho jata hai", "intent": "app_issue", "entities": {}}
+{"text": "login page pe ghoomta hua chakkar aa rha hai, kya problem h", "intent": "app_issue", "entities": {}}
+{"text": "yaar order track karna chata tha but map nahi aa rha", "intent": "app_issue", "entities": {}}
+{"text": "app pe new update ke baad sab blank dikh rha hai", "intent": "app_issue", "entities": {}}
+{"text": "mujhe notification off karna hai kaise karu bhai", "intent": "app_issue", "entities": {}}
+{"text": "phone pe slow chal rha hai app, refresh bhi nahi hota", "intent": "app_issue", "entities": {}}
+{"text": "chittha bhejna hai support ko par option nahi dikha", "intent": "app_issue", "entities": {}}
+{"text": "mujhe bill download karna hai kahan se hoga ye link", "intent": "app_issue", "entities": {}}
+{"text": "har baar OTP nahi aata, 5 bar try kiya", "intent": "app_issue", "entities": {}}
+{"text": "app me mere purane orders list se gayab ho gaye", "intent": "app_issue", "entities": {}}
+{"text": "camera permission dena chahiye leke scan nahi ho rha", "intent": "app_issue", "entities": {}}
+{"text": "ye app bahut zyada memory le rha hai, phone hang ho gya", "intent": "app_issue", "entities": {}}
+{"text": "search bar me type kiya to auto nahi aa rha", "intent": "app_issue", "entities": {}}
+{"text": "login kiye bina order kar sakta hu kya? password bhool gya", "intent": "app_issue", "entities": {}}
+{"text": "app close karna hi padta hai, background me nahi chalta", "intent": "app_issue", "entities": {}}
+{"text": "namaste, kya main ye order cancel karwa sakta hu?", "intent": "cancel_order", "entities": {}}
+{"text": "mujhe galti se kuch aur order ho gaya, kya cancel ka option hai?", "intent": "cancel_order", "entities": {}}
+{"text": "meri behen ko ye cheez nahi chahiye, please cancel karein", "intent": "cancel_order", "entities": {}}
+{"text": "maine ghar ke saaman order kiye the, abhi nahi bheje jaye toh theek hai, cancel kar do", "intent": "cancel_order", "entities": {}}
+{"text": "cancel kaise karein app me? main nahi samajh pa raha", "intent": "cancel_order", "entities": {}}
+{"text": "pls cancel my order, address galat tha", "intent": "cancel_order", "entities": {}}
+{"text": "ye item mujhe abhi zarurat nahi, kya refund milega?", "intent": "cancel_order", "entities": {}}
+{"text": "order cancel karne ke liye kaun sa button dabana hai?", "intent": "cancel_order", "entities": {}}
+{"text": "mujhe pata nahi ki cancel karna hai ya nahi, ek baar batao kya kare", "intent": "cancel_order", "entities": {}}
+{"text": "please cancel karein, galti se double order ho gaya", "intent": "cancel_order", "entities": {}}
+{"text": "main purane app use nahi karta, yeh cancel karna hai", "intent": "cancel_order", "entities": {}}
+{"text": "kya main abhi cancel kar sakta hu? delivery aane se pehle", "intent": "cancel_order", "entities": {}}
+{"text": "order cancel kar do, main soch samajh ke wela nahi paya", "intent": "cancel_order", "entities": {}}
+{"text": "ek choti si galti ho gayi, kya cancel hoga?", "intent": "cancel_order", "entities": {}}
+{"text": "agar main cancel karoon toh paisa wapas milega na?", "intent": "cancel_order", "entities": {}}
+{"text": "namaste, amirne thora purane tomato mile hai", "intent": "damaged_item", "entities": {"item": "tomato"}}
+{"text": "bhai aaya hua doodh khata hua tha", "intent": "damaged_item", "entities": {"item": "doodh"}}
+{"text": "thode aaloo kachche hue hai, kya karun?", "intent": "damaged_item", "entities": {"item": "aaloo"}}
+{"text": "amiya thodi gandi machli mile thi aaj", "intent": "damaged_item", "entities": {"item": "machli"}}
+{"text": "mango ka packet phata hua aaya tha", "intent": "damaged_item", "entities": {"item": "mango"}}
+{"text": "bhai amirne kela bade black hue milaye", "intent": "damaged_item", "entities": {"item": "kela"}}
+{"text": "amirne fresh nahi hue bahut the", "intent": "damaged_item", "entities": {}}
+{"text": "amirne thoda kharab butter mila hai", "intent": "damaged_item", "entities": {"item": "butter"}}
+{"text": "bhai amirne thori khaskhase hue gajar mile", "intent": "damaged_item", "entities": {"item": "gajar"}}
+{"text": "amirne thoda purana roti bhi thi", "intent": "damaged_item", "entities": {"item": "roti"}}
+{"text": "mango thode kharab hue hue hue", "intent": "damaged_item", "entities": {"item": "mango"}}
+{"text": "bhai amirne thori gandi hui hui bahut thi", "intent": "damaged_item", "entities": {}}
+{"text": "food aaya hai but thanda hai, naya warm meal bata sakti ho?", "intent": "exchange_item", "entities": {}}
+{"text": "mein pehli baar order kar rha hoon, rice upar se gira hua hai. please replacement bhejo", "intent": "exchange_item", "entities": {"item": "rice"}}
+{"text": "burger galat aaya hai, mujhe cheesy one chahiye tha. naya bhejo", "intent": "exchange_item", "entities": {"item": "burger", "received": "burger"}}
+{"text": "khana kharab lag rha hai, swap karo please", "intent": "exchange_item", "entities": {}}
+{"text": "chips packet pehle se khula aa gya hai, bilkul naya do", "intent": "exchange_item", "entities": {"item": "chips"}}
+{"text": "mein nervous hoon pehli baar hai, thali galat aayi hai. kya naya order ho sakta hai?", "intent": "exchange_item", "entities": {"item": "thali"}}
+{"text": "ladi food aaya hai, kya main kya karu? naya bhejo please", "intent": "exchange_item", "entities": {}}
+{"text": "icecream container ulta hua aa gaya, ghal hi hoga. fresh do", "intent": "exchange_item", "entities": {"item": "icecream"}}
+{"text": "mein first time user hoon, thoda worried hoon. pulao mein paani zyada hai, naya bana ke bhejo", "intent": "exchange_item", "entities": {"item": "pulao"}}
+{"text": "masala chai ka cup chota aaya hai, bada wala chahiye tha. exchange karo", "intent": "exchange_item", "entities": {"item": "masala chai"}}
+{"text": "chicken bhiya thoda sa kachha hai, karna nahi. naya zaroor bhejo", "intent": "exchange_item", "entities": {"item": "chicken bhiya"}}
+{"text": "pakodiyan bini aayi hain, naya set do", "intent": "exchange_item", "entities": {"item": "pakodiyan"}}
+{"text": "please naya meal bhejo, isse khaya nahi jayega", "intent": "exchange_item", "entities": {}}
+{"text": "first time order kiya tha but 50% off wala coupon apply nahi ho rha", "intent": "coupon_issue", "entities": {}}
+{"text": "are bhai, pehli dafa use kiya app aur discount pop out ho gaya", "intent": "coupon_issue", "entities": {}}
+{"text": "offer valid hai lekin cart me apply nahi ho raha kyon?", "intent": "coupon_issue", "entities": {}}
+{"text": "plz check karo, mera new user offer kahan hai?", "intent": "coupon_issue", "entities": {}}
+{"text": "coupon code galat likha hai kya? apply ho nahi rha", "intent": "coupon_issue", "entities": {}}
+{"text": "bhai min order value hai to phir bhi discount nahi aa rha", "intent": "coupon_issue", "entities": {}}
+{"text": "maine coupon select kiya but total nahi badal rha", "intent": "coupon_issue", "entities": {}}
+{"text": "aur yaar, pehla order hai to koi bhi offer work nahi karta", "intent": "coupon_issue", "entities": {}}
+{"text": "hallo, mere new customer coupon pe error aa raha hai", "intent": "coupon_issue", "entities": {}}
+{"text": "order confirm nahi ho raha jab tak coupon apply hota hai", "intent": "coupon_issue", "entities": {}}
+{"text": "koii solution batao, discount nahi dekh raha main", "intent": "coupon_issue", "entities": {}}
+{"text": "ye offer sirf ek baar hota hai na? baaki kya karu", "intent": "coupon_issue", "entities": {}}
+{"text": "app me offer dekh raha hoon lekin checkout me nahi aa raha", "intent": "coupon_issue", "entities": {}}
+{"text": "pehli baar laa raha hun to discount nahi mil rha? kya galat?", "intent": "coupon_issue", "entities": {}}
+{"text": "offer section me dikhta hai but payment page pe vanish ho jata hai", "intent": "coupon_issue", "entities": {}}
+{"text": "refund kab aayega", "intent": "refund_status", "entities": {}}
+{"text": "yaar paise wapis kab honge", "intent": "refund_status", "entities": {}}
+{"text": "3 din ho gaye ab kya karna hoga", "intent": "refund_status", "entities": {"time": "3 din"}}
+{"text": "mujhe refund confirm karo", "intent": "refund_status", "entities": {}}
+{"text": "refund ka message nahi aaya", "intent": "refund_status", "entities": {}}
+{"text": "paise account mein nahi aaye", "intent": "refund_status", "entities": {}}
+{"text": "refund wala update bhejo", "intent": "refund_status", "entities": {}}
+{"text": "order cancel hua par paise nahi aaye", "intent": "refund_status", "entities": {}}
+{"text": "refund ki koi awaaz nahi", "intent": "refund_status", "entities": {}}
+{"text": "paise kat gaye par order confirm nahi hua", "intent": "payment_failed", "entities": {}}
+{"text": "upi se payment hui hai lekin screen pe kuch nahi dikh raha, kya karein?", "intent": "payment_failed", "entities": {}}
+{"text": "account se 250 rupaye gaye, khaana nahi order hua", "intent": "payment_failed", "entities": {}}
+{"text": "plzz help, double charge hua hai meri bank account se", "intent": "payment_failed", "entities": {}}
+{"text": "payment se fail ho rahi hai baar baar, kya karein", "intent": "payment_failed", "entities": {}}
+{"text": "cart mein daal ke pay dabaya, phir se login karna pada aur order gayab", "intent": "payment_failed", "entities": {}}
+{"text": "payment hui par app crash ho gaya, order ki kya hui?", "intent": "payment_failed", "entities": {}}
+{"text": "mujhe dikh rahe hain pending payment, lekin rupaye bank se gaye hain", "intent": "payment_failed", "entities": {}}
+{"text": "ek baar aur pay karna padega kya? pehli baar ki abhi tak khabar nahi", "intent": "payment_failed", "entities": {}}
+{"text": "card pe transaction dikha hai, yahan order ki id nahi milegi?", "intent": "payment_failed", "entities": {}}
+{"text": "bhai yahan se paise katne ke baad order cancel hua kya?", "intent": "payment_failed", "entities": {}}
+{"text": "maine pay kiya tha, abhi bhi 'pay now' button dikh raha hai", "intent": "payment_failed", "entities": {}}
+{"text": "pehli transaction failed thi, doosri mein paise gaye par order nahi aaya", "intent": "payment_failed", "entities": {}}
+{"text": "ye size ekdum tight hai, refund karo please", "intent": "refund_request", "entities": {}}
+{"text": "mujhe paise wapas chahiye", "intent": "refund_request", "entities": {}}
+{"text": "colour bilkul alag tha jaise photo thi, mujhe paisa lana hai", "intent": "refund_request", "entities": {}}
+{"text": "material bahut kharab hai, refund do", "intent": "refund_request", "entities": {}}
+{"text": "ye kapde itne purane lag rehte hain, mujhe refund chahiye", "intent": "refund_request", "entities": {}}
+{"text": "galti se order hua tha, paise wapas karo", "intent": "refund_request", "entities": {}}
+{"text": "shoes ke saath box bhi kharab hai, refund karo", "intent": "refund_request", "entities": {}}
+{"text": "kya refund milega iski?", "intent": "refund_request", "entities": {}}
+{"text": "ye tshirt bahut badi hai, paisa wapas dena", "intent": "refund_request", "entities": {}}
+{"text": "full refund chahiye is gande kapde ka", "intent": "refund_request", "entities": {}}
+{"text": "mujhe sirf refund chahiye", "intent": "refund_request", "entities": {}}
+{"text": "order ki details galat thi, paise wapas karo", "intent": "refund_request", "entities": {}}
+{"text": "wireless earbuds ka order 2 ghanta ho gya he", "intent": "order_status", "entities": {"item": "wireless earbuds", "time": "2 ghanta"}}
+{"text": "bro phone charger kitne der se rkhwa hai", "intent": "order_status", "entities": {"item": "phone charger", "time": "kitne der"}}
+{"text": "mujhe headset abhi tk nahi mila", "intent": "order_status", "entities": {"item": "headset"}}
+{"text": "delivery boy bola aa rahe hai par abhi tk nhi aya", "intent": "order_status", "entities": {}}
+{"text": "smart watch order stuck hai pehle se", "intent": "order_status", "entities": {"item": "smart watch"}}
+{"text": "kaha hai mera speaker? itna time kyu lagega?", "intent": "order_status", "entities": {"item": "speaker", "time": "itna time"}}
+{"text": "laptop stand abhi tk nahi dikha", "intent": "order_status", "entities": {"item": "laptop stand"}}
+{"text": "bhai 5 ghante ho gye he order diya tha", "intent": "order_status", "entities": {"time": "5 ghante"}}
+{"text": "bluetooth speaker kitne minit me aayega?", "intent": "order_status", "entities": {"item": "bluetooth speaker", "time": "kitne minit"}}
+{"text": "mere order ki update bhejo pls", "intent": "order_status", "entities": {}}
+{"text": "mice aur keybroad ab tk nahi pancege?", "intent": "order_status", "entities": {"item": "mice"}}
+{"text": "charger ka order tha par abhi tk nahi aya", "intent": "order_status", "entities": {"item": "charger"}}
+{"text": "kitne der se wait kar rha hu kable ke liye", "intent": "order_status", "entities": {"item": "kable", "time": "kitne der"}}
+{"text": "smart bulb order diya tha ab tk nahi aya", "intent": "order_status", "entities": {"item": "smart bulb"}}
+{"text": "bhai kya hua abhi tk order nahi mila", "intent": "order_status", "entities": {}}
+{"text": "yaar meri face cream ki jagah koi andi cheez aayi hai", "intent": "wrong_item", "entities": {"item": "face cream", "received": "andi cheez"}}
+{"text": "lipstick ka color bilkul alag hai jo photo pe tha, ye kya baat hai", "intent": "wrong_item", "entities": {"item": "lipstick", "received": "color bilkul alag"}}
+{"text": "mujhe sharbat mila tha jo face wash order kiya tha", "intent": "wrong_item", "entities": {"item": "face wash", "received": "sharbat"}}
+{"text": "samosa hi bhej diye ho yaar", "intent": "wrong_item", "entities": {"item": "samosa", "received": "samosa hi"}}
+{"text": "cream ka dabba khol ke dekha to andar sabun tha", "intent": "wrong_item", "entities": {"item": "cream", "received": "sabun"}}
+{"text": "mujhe perfume nahi ya koi andi cheez aayi", "intent": "wrong_item", "entities": {"item": "perfume", "received": "andi cheez"}}
+{"text": "kya ye shampoo ki jagah koi powder aaya hai?", "intent": "wrong_item", "entities": {"item": "shampoo", "received": "powder"}}
+{"text": "lip balm nahi kya bhej diya hai ye", "intent": "wrong_item", "entities": {"item": "lip balm", "received": "kya bhej diya"}}
+{"text": "meri eye pencil ki jagah kya bheja hai ye", "intent": "wrong_item", "entities": {"item": "eye pencil", "received": "kya bheja"}}
+{"text": "ye to mere liye nahi hai, kuch aur aaya hai", "intent": "wrong_item", "entities": {"received": "kuch aur"}}
+{"text": "face pack nahi kya aaya hai ye", "intent": "wrong_item", "entities": {"item": "face pack", "received": "kya aaya"}}
+{"text": "sunflower oil hi aayi hai", "intent": "wrong_item", "entities": {"item": "sunflower oil", "received": "sunflower oil hi"}}
+{"text": "mera order check karo galat cheez bheji hai", "intent": "wrong_item", "entities": {"received": "galat cheez"}}
+{"text": "lip gloss nahi kya send diya hai", "intent": "wrong_item", "entities": {"item": "lip gloss", "received": "kya send"}}
+{"text": "kya ye koi andi cheez hai jo mila hai", "intent": "wrong_item", "entities": {"received": "andi cheez"}}
+{"text": "bhai meri thali aayi hai lekin usme laddu nahi the, sirf sabzi aur chai aa gayi", "intent": "missing_item", "entities": {"item": "laddu"}}
+{"text": "pehli baar se order kiya tha, box kholne pe paaye ki dip missing hai", "intent": "missing_item", "entities": {"item": "dip"}}
+{"text": "food aaya hai par kuru jhaag wala chutney pack nahi mila", "intent": "missing_item", "entities": {"item": "chutney pack"}}
+{"text": "order complete hua hai lekin serving plate pe extra naashta items nahi the", "intent": "missing_item", "entities": {"item": "naashta"}}
+{"text": "maine family pack order kiya tha, usme do buns kam nikle hain", "intent": "missing_item", "entities": {"item": "buns"}}
+{"text": "box pe likha tha 5 dishes, par andar sirf 4 mile hain", "intent": "missing_item", "entities": {"item": "dish"}}
+{"text": "dost ne bhi order kiya tha usse full mila, mujhe sirf half portion aa gayi", "intent": "missing_item", "entities": {"item": "portion"}}
+{"text": "sweet box aaya hai par usme barfi ki parchi todi hui nahi thi, bilkul gayab hai", "intent": "missing_item", "entities": {"item": "barfi"}}
+{"text": "maine extra masala maanga tha, wo wala chota sa pouch nahi mila", "intent": "missing_item", "entities": {"item": "masala"}}
+{"text": "bill ke hisaab se 3 roti thi, par plate pe sirf 2 rakhi gayi hain", "intent": "missing_item", "entities": {"item": "roti"}}
+{"text": "meri pizza aayi hai par khaane ke saath wali minjar nahi thi", "intent": "missing_item", "entities": {"item": "minjar"}}
+{"text": "box khola to dekhne ko gaya to saaf pata chala ki koi ek item drop ho gaya hai", "intent": "missing_item", "entities": {}}
+{"text": "mujhe laga sab ship ho gaya hai, par khaane ke saath wali tumbler nahi mili", "intent": "missing_item", "entities": {"item": "tumbler"}}
+{"text": "main confused hoon kyonki box pe likha hai 4 piece par andar 3 hi hain", "intent": "missing_item", "entities": {"item": "piece"}}
+{"text": "order mein khaane ke saath wali tissue papers ki pack bhi gayab hai", "intent": "missing_item", "entities": {"item": "tissue papers"}}
+{"text": "yaar bot mat bol koi real insaan lao", "intent": "talk_to_human", "entities": {}}
+{"text": "kya yaar inhe samajh ni ata? human chahiye", "intent": "talk_to_human", "entities": {}}
+{"text": "pls koi asli insaan se baat kara lo", "intent": "talk_to_human", "entities": {}}
+{"text": "mko apne order ka issue solve karna hai human chahiye", "intent": "talk_to_human", "entities": {}}
+{"text": "ye chat useles hai mujhe agent do", "intent": "talk_to_human", "entities": {}}
+{"text": "kuch samjhe hi nahi ho toh koi expert lao", "intent": "talk_to_human", "entities": {}}
+{"text": "ye automated reply mat bhejo mko solution chahiye", "intent": "talk_to_human", "entities": {}}
+{"text": "pls tell me how to talk to a real person", "intent": "talk_to_human", "entities": {}}
+{"text": "koi toh hai jo kaam kar sake yahan pe?", "intent": "talk_to_human", "entities": {}}
+{"text": "bhai address change karo abhi thoda galat nikla", "intent": "change_address", "entities": {}}
+{"text": "hall ticket me flat no galti se likh diya. naya de do", "intent": "change_address", "entities": {}}
+{"text": "yaar delivery hote hote mujhe lagta hai ki ghar chutal ke peeche nahi ho", "intent": "change_address", "entities": {}}
+{"text": "kya app se naya address dal sakte ho? kuch confuse hua main", "intent": "change_address", "entities": {}}
+{"text": "bas 2 min me pahuncega rider. address update karo please", "intent": "change_address", "entities": {}}
+{"text": "maine 204 likha hai but 240 me rehta hu. change karo", "intent": "change_address", "entities": {}}
+{"text": "bhai pata hai kya hua? main to abhi hostel me hi hu. apne ghar ka location bheja tha galti se. ab kya karu? order cancel mat karo bas address change karo please", "intent": "change_address", "entities": {}}
+{"text": "shortcut se nahi ja sakte. sahi gate batao dost ko", "intent": "change_address", "entities": {}}
+{"text": "address me building name miss hua hai. add karo color complex", "intent": "change_address", "entities": {}}
+{"text": "yaar mujhe nearby hi khaana chahiye. raasta badal do", "intent": "change_address", "entities": {}}
+{"text": "final location ye hai. pichli wali bhul jao", "intent": "change_address", "entities": {}}
+{"text": "gali ka naam galat likha tha. naya bhej do", "intent": "change_address", "entities": {}}
+{"text": "deadline se pehle to sudhar lo. late aa jayega to kya hoga", "intent": "change_address", "entities": {}}
+{"text": "mujhe apne dost ke ghar bhejna hai. wahi address use karo", "intent": "change_address", "entities": {}}
+{"text": "location pin sahi nahi hai. map pe dikh rha hai beech raaste me", "intent": "change_address", "entities": {}}
+{"text": "shirt ka size chota hai, return karna hai", "intent": "return_item", "entities": {"item": "shirt"}}
+{"text": "sneakers pehen nahi sakte, return process karo", "intent": "return_item", "entities": {"item": "sneakers"}}
+{"text": "kurta aaya hai pet par fit nahi ho raha, return karna padega", "intent": "return_item", "entities": {"item": "kurta"}}
+{"text": "juti ki color galat hai, maine kahi nahi likha tha red, return karo", "intent": "return_item", "entities": {"item": "juti"}}
+{"text": "kapde bahut mehange lage, abhi return kar raha", "intent": "return_item", "entities": {"item": "kapde"}}
+{"text": "heels mein podri nahi hai, return karna hai", "intent": "return_item", "entities": {"item": "heels"}}
+{"text": "tshirt ka fabric kharab hai, return karo pls", "intent": "return_item", "entities": {"item": "tshirt"}}
+{"text": "return karna hai kya kaam hai?", "intent": "return_item", "entities": {}}
+{"text": "shoes sirf ek din pehni ek bar, return karna chahta hun", "intent": "return_item", "entities": {"item": "shoes"}}
+{"text": "shirt pe stain hai aane se pehle, return karo", "intent": "return_item", "entities": {"item": "shirt"}}
+{"text": "kurta galat style ka hai, return karna hai", "intent": "return_item", "entities": {"item": "kurta"}}
+{"text": "sneakers ka size 9 tha 10 aaya hai, return karo", "intent": "return_item", "entities": {"item": "sneakers"}}
+{"text": "kapde dekh ke return karna padega", "intent": "return_item", "entities": {"item": "kapde"}}
+{"text": "juti abhi return karni hai", "intent": "return_item", "entities": {"item": "juti"}}
+{"text": "heel ka naak chutti ho gaya, return karna hai", "intent": "return_item", "entities": {"item": "heel"}}
+{"text": "packet utna garam tha ki plastic peegaya", "intent": "damaged_item", "entities": {"item": "packet"}}
+{"text": "bhai ye kya khana hai ghar pe jaayega nahi", "intent": "damaged_item", "entities": {"item": "khana"}}
+{"text": "roti thandi thandi milegi nahin na", "intent": "damaged_item", "entities": {"item": "roti"}}
+{"text": "ice cream pool ho ke aa gya hai", "intent": "damaged_item", "entities": {"item": "ice cream"}}
+{"text": "bhai khana gira hua tha box me itna ganda tha", "intent": "damaged_item", "entities": {"item": "khana"}}
+{"text": "chips andar se geeli hui thi", "intent": "damaged_item", "entities": {"item": "chips"}}
+{"text": "bhai subzi wali plate me se sirf masala nikla", "intent": "damaged_item", "entities": {"item": "subzi"}}
+{"text": "laddoo me se badbu aa rhi thi", "intent": "damaged_item", "entities": {"item": "laddoo"}}
+{"text": "milk packet phata hua tha", "intent": "damaged_item", "entities": {"item": "milk packet"}}
+{"text": "bhai ye kya tohfa hai itna ganda packing", "intent": "damaged_item", "entities": {"item": "tohfa"}}
+{"text": "paratha phate hue mile the", "intent": "damaged_item", "entities": {"item": "paratha"}}
+{"text": "ice cold chai garam nahi thi kya", "intent": "damaged_item", "entities": {"item": "chai"}}
+{"text": "bhai burger bread bhar ho ke aa gya", "intent": "damaged_item", "entities": {"item": "burger"}}
+{"text": "dahi nahi buttermilk ka saaf saaf nikla", "intent": "damaged_item", "entities": {"item": "dahi"}}
+{"text": "chocolate ubhar ke aa gya tha", "intent": "damaged_item", "entities": {"item": "chocolate"}}
+{"text": "refund request me kya status hai bhai", "intent": "refund_status", "entities": {}}
+{"text": "mujhe paise back nahi aaye abhi tak", "intent": "refund_status", "entities": {}}
+{"text": "kya refund process kitna time leta hai please batao", "intent": "refund_status", "entities": {}}
+{"text": "maine kal hi refund maanga tha, abhi tak koi update nahi", "intent": "refund_status", "entities": {"time": "kal"}}
+{"text": "refund kab aayega, main tension me hoon", "intent": "refund_status", "entities": {}}
+{"text": "order cancel ho chuka hai but paise nahi aaye", "intent": "refund_status", "entities": {}}
+{"text": "refund regarding last order ki kya update milegi", "intent": "refund_status", "entities": {}}
+{"text": "refund abhi tak nahi mila, kya galti hui hai", "intent": "refund_status", "entities": {}}
+{"text": "please confirm karo ki refund bank me aa raha hai", "intent": "refund_status", "entities": {}}
+{"text": "refund pending hai 2 din se, kya hua", "intent": "refund_status", "entities": {"time": "2 din se"}}
+{"text": "refund request submit ki thi, kya approve hua", "intent": "refund_status", "entities": {}}
+{"text": "kya refund aane me der ho rahi hai", "intent": "refund_status", "entities": {}}
+{"text": "maine refund liya tha, abhi tak nahi aaye", "intent": "refund_status", "entities": {}}
+{"text": "app kaam nahi kar rha hai, crash ho gya hai", "intent": "app_issue", "entities": {}}
+{"text": "bhai payment page pe ghoomta reh gaya", "intent": "app_issue", "entities": {}}
+{"text": "login karne pe error aa rha hai", "intent": "app_issue", "entities": {}}
+{"text": "mko khud profile banai thi, ab password reset nahi aa rha", "intent": "app_issue", "entities": {}}
+{"text": "search option me chiz nahi mil rhi", "intent": "app_issue", "entities": {}}
+{"text": "app install kiya hai par khulta nahi", "intent": "app_issue", "entities": {}}
+{"text": "bhai app bahut slow chalta hai", "intent": "app_issue", "entities": {}}
+{"text": "mko address save nahi ho rha", "intent": "app_issue", "entities": {}}
+{"text": "checkout pe jaate hi app band ho jata hai", "intent": "app_issue", "entities": {}}
+{"text": "new user bonus apply nahi ho rha app me", "intent": "app_issue", "entities": {}}
+{"text": "mko groceries add karte time quantity change nahi ho rhi", "intent": "app_issue", "entities": {}}
+{"text": "app me kya dikh raha hai samjh nahi aa rha", "intent": "app_issue", "entities": {}}
+{"text": "notification aa nahi rhi app pe", "intent": "app_issue", "entities": {}}
+{"text": "mko logout karne ke baad login hi nahi ho pa rha", "intent": "app_issue", "entities": {}}
+{"text": "app update kiya par phir bhi same problem hai", "intent": "app_issue", "entities": {}}
+{"text": "order cancel kar do plz", "intent": "cancel_order", "entities": {}}
+{"text": "mera order cancel krein na", "intent": "cancel_order", "entities": {}}
+{"text": "kaise cancel kru? btao", "intent": "cancel_order", "entities": {}}
+{"text": "cancel karo abhi, mko nahi chahiye", "intent": "cancel_order", "entities": {}}
+{"text": "size galat hai, cancel and refund chahiye", "intent": "cancel_order", "entities": {}}
+{"text": "order cancel kr dena please", "intent": "cancel_order", "entities": {}}
+{"text": "kya cancel ho skta hai?", "intent": "cancel_order", "entities": {}}
+{"text": "nahi chahiye, cancel karo", "intent": "cancel_order", "entities": {}}
+{"text": "ek second, order cancel kr do", "intent": "cancel_order", "entities": {}}
+{"text": "maine order kiya galti se, cancel karo", "intent": "cancel_order", "entities": {}}
+{"text": "delivery pehle aaye bina cancel karo na", "intent": "cancel_order", "entities": {}}
+{"text": "mko order cancel karna hai pls", "intent": "cancel_order", "entities": {}}
+{"text": "cancel confirmation bhej do", "intent": "cancel_order", "entities": {}}
+{"text": "kaise cancel karu step by step btao", "intent": "cancel_order", "entities": {}}
+{"text": "order cancel, warna complaint karunga", "intent": "cancel_order", "entities": {}}
+{"text": "wire dead hai, naya do", "intent": "exchange_item", "entities": {"item": "wire"}}
+{"text": "black chahiye tha red aaya, exchange karo", "intent": "exchange_item", "entities": {"item": "red"}}
+{"text": "bhai charger galat size ka aaya, sahi wala bhej do", "intent": "exchange_item", "entities": {"item": "charger"}}
+{"text": "headphones ka left side nahi chal raha, replacement do", "intent": "exchange_item", "entities": {"item": "headphones"}}
+{"text": "data cable kharab hai, naya chahiye", "intent": "exchange_item", "entities": {"item": "data cable"}}
+{"text": "yaar gadget ka button nahi dab raha, fix karo ya naya do", "intent": "exchange_item", "entities": {"item": "gadget"}}
+{"text": "LED light dim hai, theek wala do", "intent": "exchange_item", "entities": {"item": "LED light"}}
+{"text": "webcam ka stand toota hai, naya do", "intent": "exchange_item", "entities": {"item": "webcam"}}
+{"text": "mouse ka wheel slip ho raha hai, replace karo", "intent": "exchange_item", "entities": {"item": "mouse"}}
+{"text": "white mouse chahiye tha, black aaya. change karo", "intent": "exchange_item", "entities": {"item": "mouse"}}
+{"text": "speaker ka sound ek side se aa raha, naya do", "intent": "exchange_item", "entities": {"item": "speaker"}}
+{"text": "powerbank mein charge nahi ho raha, exchange karo", "intent": "exchange_item", "entities": {"item": "powerbank"}}
+{"text": "keypad ka R button stuck hai, naya bhejo", "intent": "exchange_item", "entities": {"item": "keypad"}}
+{"text": "bhai remote ka coding hai, sahi wala do", "intent": "exchange_item", "entities": {"item": "remote"}}
+{"text": "tab ka pen nahi aa raha, ek do", "intent": "exchange_item", "entities": {"item": "pen"}}
+{"text": "ye beauty coupon kyu reject hua", "intent": "coupon_issue", "entities": {}}
+{"text": "mko 500 off milega wo apply nahi ho raha", "intent": "coupon_issue", "entities": {}}
+{"text": "bhai ye offer invalid ka dikh raha hai kya galti h", "intent": "coupon_issue", "entities": {}}
+{"text": "mujhe ye discount nahi mil rha kya karu", "intent": "coupon_issue", "entities": {}}
+{"text": "lipstick pe ye coup nahi chal raha", "intent": "coupon_issue", "entities": {}}
+{"text": "ek aur baar apply kiya na yaar", "intent": "coupon_issue", "entities": {}}
+{"text": "ye promo code galat hai kya??", "intent": "coupon_issue", "entities": {}}
+{"text": "mko pichle order jaisa offer mil jaye", "intent": "coupon_issue", "entities": {}}
+{"text": "why is my code not working?", "intent": "coupon_issue", "entities": {}}
+{"text": "yaar ye 20% off kyu nahi aa raha", "intent": "coupon_issue", "entities": {}}
+{"text": "mujhe 1000 pe 200 off milega ka message aaya tha", "intent": "coupon_issue", "entities": {}}
+{"text": "ye new user discount kaha gayaa", "intent": "coupon_issue", "entities": {}}
+{"text": "coupon apply karte hi error dikh rha hai", "intent": "coupon_issue", "entities": {}}
+{"text": "mko ye offer apply karna hai pls help", "intent": "coupon_issue", "entities": {}}
+{"text": "agar ye code nahi chalega to kya karu", "intent": "coupon_issue", "entities": {}}
+{"text": "Hello, mere pehle order mein speaker ka box kholne par andar kya tha? Please connect with human agent.", "intent": "talk_to_human", "entities": {}}
+{"text": "yaha par sirf bot baat kar rha hai, mujhe kisi real person se baat karni hai", "intent": "talk_to_human", "entities": {}}
+{"text": "I am a new customer and got very confused with the delivery update for my earbuds, can a human help me?", "intent": "talk_to_human", "entities": {}}
+{"text": "mujhe kisi asli insaan se baat karni hai, please", "intent": "talk_to_human", "entities": {}}
+{"text": "Bhai, mere order ki details samajh nahi aa rahi hain, koi agent baat kare", "intent": "talk_to_human", "entities": {}}
+{"text": "yaar thoda help chahiye electronics ke baare mein, bot se kuch nahi milta", "intent": "talk_to_human", "entities": {}}
+{"text": "kya koi live agent available hai? mujhe doubt clear karna hai", "intent": "talk_to_human", "entities": {}}
+{"text": "I just placed my first order for a smart watch, need to speak to a real person for confirmation details", "intent": "talk_to_human", "entities": {}}
+{"text": "pls mujhe human se connect karo, itna wait kar liya", "intent": "talk_to_human", "entities": {}}
+{"text": "bhai koi staff member baat kare, app se kuch samajh nahi aa raha", "intent": "talk_to_human", "entities": {}}
+{"text": "can anyone from support team talk to me? it is urgent", "intent": "talk_to_human", "entities": {}}
+{"text": "mere liye thoda guidance chahiye first time user ko", "intent": "talk_to_human", "entities": {}}
+{"text": "please connect with a person, not this chatbot", "intent": "talk_to_human", "entities": {}}
+{"text": "mujhe kisi real employee se baat karni hai", "intent": "talk_to_human", "entities": {}}
+{"text": "hello, koi human agent available hai baat karne ke liye?", "intent": "talk_to_human", "entities": {}}
+{"text": "product photo se badi difference hai, refund chahiye", "intent": "refund_request", "entities": {}}
+{"text": "itna mehenga hein, aisa cheap quality, money wapas do", "intent": "refund_request", "entities": {}}
+{"text": "delivery wale ne drop karke chala gya, box toot gaya, refund karo", "intent": "refund_request", "entities": {}}
+{"text": "mujhe ye item nahi chahiye ab, full refund do please", "intent": "refund_request", "entities": {}}
+{"text": "size ya colour galat nahi, bas quality kharab hai, paisa wapas dena", "intent": "refund_request", "entities": {}}
+{"text": "bhai ye bottle khuli hui mili, kaise use karu, refund chahiye", "intent": "refund_request", "entities": {}}
+{"text": "order cancel kiya tha but amount cut hua, immediately refund karo", "intent": "refund_request", "entities": {}}
+{"text": "itni der ho gayi aur quality bhi bilkul nahi hai, money return karo", "intent": "refund_request", "entities": {}}
+{"text": "ye jute nahi, jeebe lag rahe hain, refund do please", "intent": "refund_request", "entities": {}}
+{"text": "package kholne par dhula hua hai, wapas bhejna hai, refund chahiye", "intent": "refund_request", "entities": {}}
+{"text": "bhai itna bada hole hai, use nahi hoga, money wapas do", "intent": "refund_request", "entities": {}}
+{"text": "phone se diya tha, ab delivery aa gayi, refund process karo", "intent": "refund_request", "entities": {}}
+{"text": "ye item totally useless hai, paisa waste, refund karo", "intent": "refund_request", "entities": {}}
+{"text": "kotl ban gaya, refund dena, thanks", "intent": "refund_request", "entities": {}}
+{"text": "quality bahut kharab hai, paisa wapas chahiye", "intent": "refund_request", "entities": {}}
+{"text": "upi se paisa cut hua but order confirm nahi ho rha", "intent": "payment_failed", "entities": {}}
+{"text": "bhai mera 500 rupaye double charge kiye hae", "intent": "payment_failed", "entities": {}}
+{"text": "card se payment fail hua but balance gaya hai", "intent": "payment_failed", "entities": {}}
+{"text": "payment successful dikh rha tha but order id nahi aaya", "intent": "payment_failed", "entities": {}}
+{"text": "plz check karo wallet se paisa nikla hai", "intent": "payment_failed", "entities": {}}
+{"text": "net banking se paisa gaya order kharid nahi paya", "intent": "payment_failed", "entities": {}}
+{"text": "upi verification ho rhi thi abhi tak paisa cut hua", "intent": "payment_failed", "entities": {}}
+{"text": "card limit cross hua but transaction success aaya hai", "intent": "payment_failed", "entities": {}}
+{"text": "paisa deta hai app hang ho gya order nahi bana", "intent": "payment_failed", "entities": {}}
+{"text": "wallet balance decrease hua but item nahi mila", "intent": "payment_failed", "entities": {}}
+{"text": "transaction id hai but order nahi dikha rha", "intent": "payment_failed", "entities": {}}
+{"text": "paisa double le liya hai pls fix karo", "intent": "payment_failed", "entities": {}}
+{"text": "pehli baar order kiya hai, abhi tak kisi ne pick up ki hi nahi hai, kitni der hogi?", "intent": "order_status", "entities": {}}
+{"text": "my groceries hangam se hain, delivery boy phone bhi utha nahi raha, kya hua?", "intent": "order_status", "entities": {}}
+{"text": "order 2 ghante pehle diya tha, abhi bhi 'packing' likha hai, jaldi lao pls", "intent": "order_status", "entities": {"time": "2 ghante"}}
+{"text": "ye grocery delivery app pehle ke jitna fast nahi hai na? meri dahi khatam hone wali hai", "intent": "order_status", "entities": {}}
+{"text": "arre kitna time lag jayega aaj, bahut tension ho rahi hai", "intent": "order_status", "entities": {}}
+{"text": "doodh aur roti ke liye order kiya tha, abhi tak bahar nikle hi nahi, mujhe dar lag rha hai", "intent": "order_status", "entities": {}}
+{"text": "delivery status update karo na, 30 minute se 'on the way' dikh rha hai", "intent": "order_status", "entities": {"time": "30 minute"}}
+{"text": "mera pehla order hai, kya main galti kar raha hoon? itna der kyu ho rhi hai", "intent": "order_status", "entities": {}}
+{"text": "groceries mangwaye the, abhi tak raasta dikh nahi paaya, kya karna hai maine", "intent": "order_status", "entities": {}}
+{"text": "bas thoda sa late ho jayega to maine khana banana band kiya tha, jaldi karo", "intent": "order_status", "entities": {}}
+{"text": "order id 123456 hai, kya ye stuck ho gyi kya?", "intent": "order_status", "entities": {"order_id": "123456"}}
+{"text": "mujhe pata hai ramzan hai par itna time kyu? 1 ghanta se vahi status hai", "intent": "order_status", "entities": {"time": "1 ghanta"}}
+{"text": "ek baar batao kitne minute mein aa jayega, main ghar pe hi hoon", "intent": "order_status", "entities": {}}
+{"text": "aaj ka order kab tak aayega, main soch rhi thi ke skip kar doon", "intent": "order_status", "entities": {}}
+{"text": "khana bas mila nahi, grocery bhi atki hai bahar, pls help", "intent": "order_status", "entities": {}}
+{"text": "namaste ji, maine face wash mangaya tha par box me shampoo mila hai", "intent": "wrong_item", "entities": {"item": "face wash", "received": "shampoo"}}
+{"text": "lipstick ki jagah kya ye powder chhupa hua tha darshak me?", "intent": "wrong_item", "entities": {"item": "lipstick", "received": "powder"}}
+{"text": "mera order aaya hai lekin andar kuch bhi kuch aur hi hai", "intent": "wrong_item", "entities": {}}
+{"text": "box pe likha hai serum lekin andar alag mark dikh rha hai", "intent": "wrong_item", "entities": {"item": "serum", "received": "alag mark"}}
+{"text": "mera naya order aaya hai lekin purana cheez dikh rahi hai darshak me", "intent": "wrong_item", "entities": {}}
+{"text": "phone ka charger hi nahi mila packet me", "intent": "missing_item", "entities": {"item": "charger"}}
+{"text": "bhai box me sirf device hai, earbuds kahan hai", "intent": "missing_item", "entities": {"item": "earbuds"}}
+{"text": "speaker ka remote missing hai aaj", "intent": "missing_item", "entities": {"item": "remote"}}
+{"text": "adapter nahi diya tha dost", "intent": "missing_item", "entities": {"item": "adapter"}}
+{"text": "usb cable bhool gaye kya? sirf phone aaya", "intent": "missing_item", "entities": {"item": "usb cable"}}
+{"text": "headphone ka ek side hi hai abhi", "intent": "missing_item", "entities": {"item": "headphone"}}
+{"text": "sim tray ka tool nahi hai box me", "intent": "missing_item", "entities": {"item": "tool"}}
+{"text": "charger ka plug tootha hua nahi par hi nahi hai", "intent": "missing_item", "entities": {"item": "charger"}}
+{"text": "bhai earphones ka cover nahi mila mujhe", "intent": "missing_item", "entities": {"item": "cover"}}
+{"text": "data cable ki jagah kuch aur dala hai?", "intent": "missing_item", "entities": {"item": "data cable"}}
+{"text": "phone ka box empty tha andar sirf paper tha", "intent": "missing_item", "entities": {"item": "phone"}}
+{"text": "bluetooth speaker ka cap hi missing hai", "intent": "missing_item", "entities": {"item": "cap"}}
+{"text": "wireless earbuds ka case nahi aaya", "intent": "missing_item", "entities": {"item": "case"}}
+{"text": "charger nahi tha isliye aaya message", "intent": "missing_item", "entities": {"item": "charger"}}
+{"text": "usb dongle nahi mila ise", "intent": "missing_item", "entities": {"item": "usb dongle"}}
+{"text": "yaar address change karo jaldi", "intent": "change_address", "entities": {}}
+{"text": "meri galti hai flat no galat likh diya, fix karo", "intent": "change_address", "entities": {}}
+{"text": "address update karna hai agent se baat karna hai", "intent": "change_address", "entities": {}}
+{"text": "wo building mein rehta hu nahi, yaar", "intent": "change_address", "entities": {}}
+{"text": "pls address change karo, old wala galat hai", "intent": "change_address", "entities": {}}
+{"text": "address edit option dikh nahi rha, batao kya karu", "intent": "change_address", "entities": {}}
+{"text": "bhai galat area select kar diya tha, change karo", "intent": "change_address", "entities": {}}
+{"text": "home items aa rahe the, address sahi karo pls", "intent": "change_address", "entities": {}}
+{"text": "address change karna hai abhi", "intent": "change_address", "entities": {}}
+{"text": "yaar maine collage ka address daal diya ghar ka chahiye", "intent": "change_address", "entities": {}}
+{"text": "address modify kar do na", "intent": "change_address", "entities": {}}
+{"text": "bhai address galat hai, delivery wale ghr aayenge to kya karunga", "intent": "change_address", "entities": {}}
+{"text": "address change karna hai kya possible hai", "intent": "change_address", "entities": {}}
+{"text": "wo number pe koi nahi hai, address change karo", "intent": "change_address", "entities": {}}
+{"text": "pls address update karo, jaldi karo", "intent": "change_address", "entities": {}}
+{"text": "return initiate karo", "intent": "return_item", "entities": {}}
+{"text": "meri kurta nahi chahiye", "intent": "return_item", "entities": {"item": "kurta"}}
+{"text": "saree return karna hai", "intent": "return_item", "entities": {"item": "saree"}}
+{"text": "fit nahi aaya, return process start karo", "intent": "return_item", "entities": {}}
+{"text": "shoes return karna hai", "intent": "return_item", "entities": {"item": "shoes"}}
+{"text": "yaar blazer return karna hai", "intent": "return_item", "entities": {"item": "blazer"}}
+{"text": "jeans return kiya jaye", "intent": "return_item", "entities": {"item": "jeans"}}
+{"text": "top ki quality kharab hai, return karna hai", "intent": "return_item", "entities": {"item": "top"}}
+{"text": "formal shoes return please", "intent": "return_item", "entities": {"item": "formal shoes"}}
+{"text": "is shirt ki return mangwao", "intent": "return_item", "entities": {"item": "shirt"}}
+{"text": "dress return karna hai, ruckus mat karna", "intent": "return_item", "entities": {"item": "dress"}}
+{"text": "heels return karna hai, fitting issue hai", "intent": "return_item", "entities": {"item": "heels"}}
+{"text": "trousers return process se karo", "intent": "return_item", "entities": {"item": "trousers"}}
+{"text": "tshirt return karna hai", "intent": "return_item", "entities": {"item": "tshirt"}}
+{"text": "jacket return karna hai", "intent": "return_item", "entities": {"item": "jacket"}}
