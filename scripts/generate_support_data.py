@@ -51,7 +51,7 @@ CATEGORIES = [
 
 
 # Too vague to be a useful entity value
-GENERIC = {"item", "order", "product", "saman", "time", "shop", "food"}
+GENERIC = {"item", "order", "product", "saman", "time", "shop"}
 
 
 def read_jsonl(path: Path) -> list[dict]:

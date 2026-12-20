@@ -1,0 +1,17 @@
+# Settings for scripts/finetune.py
+model: Qwen/Qwen3.5-2B
+output: models/qwen2b-lora-v2 # ignored by Git
+seed: 0
+
+epochs: 3                    # times it sees all the training messages
+learning_rate: 0.0002        # size of each adjustment
+warmup: 0.1                  # start gently for the first 10% of the steps
+weight_decay: 0.01           # keeps the add-on numbers small, against memorising
+batch_size: 4                # messages on the GPU at once
+accumulate: 4                # combine 4 batches per adjustment, so it acts like 16
+gradient_checkpointing: true # recalculates instead of storing; without it 6 GB overflows
+gpu_memory_cap: 0.8          # use at most 80% of the 6 GB
+
+lora_rank: 16                # size of the add-on pieces
+lora_alpha: 32               # how strongly they affect the model
+lora_dropout: 0.05           # randomly ignore a little, against memorising

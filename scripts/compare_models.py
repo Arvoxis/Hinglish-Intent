@@ -62,7 +62,7 @@ def few_shot_prompt(train) -> str:
     return "\n".join(lines) + "\n"
 
 
-@torch.inference_mode()
+@torch.no_grad()
 def answer_all(tokenizer, model, prompts: list[str], batch_size: int) -> list[str]:
     replies = []
     for start in range(0, len(prompts), batch_size):

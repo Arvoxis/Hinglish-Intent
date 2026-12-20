@@ -4,17 +4,19 @@ import json
 
 import pandas as pd
 from check_test_set import ENTITIES, INTENTS, TEST_FILE
-from sklearn.model_selection import train_test_split
 
 TRAIN_FILE = TEST_FILE.parent / "train.jsonl"
 
 
 def load_split() -> tuple[pd.DataFrame, pd.DataFrame]:
-    """Split the training data 90/10. The same messages land in each part every time."""
+    """Return the training and validation messages. The "split" column says which is which."""
     data = pd.read_json(TRAIN_FILE, lines=True)
-    return train_test_split(
-        data, test_size=0.1, random_state=0, stratify=data["intent"]
-    )
+    return data[data["split"] == "train"], data[data["split"] == "validation"]
+
+
+def to_prompt(text: str) -> str:
+    """What the fine-tuned model sees. Training and use must match exactly."""
+    return f"Read a customer message and give its intent and entities as JSON.\n\nMessage: {text}\nAnswer:"
 
 
 def to_answer(intent: str, entities: dict[str, str]) -> str:
