@@ -1,0 +1,41 @@
+verdict	line	intent	message	details
+	1	cancel_order	swiggy order OD42694 cancel karna hai kya process hai batao	order_id: OD42694, shop: swiggy
+	2	cancel_order	spice garden OD78500 cancel nahi ho rha	shop: spice garden, order_id: OD78500
+	3	cancel_order	#68675711 cancel kaise karein	order_id: #68675711
+	4	change_address	address change kar dijiye please for order id 87369321	order_id: 87369321
+	5	change_address	please change the address for 82920833, old one valid nahi	order_id: 82920833
+	6	change_address	bhai delivery address galat hai, change karna hai 57411 order	order_id: 57411
+	7	change_address	mujhe naya flat number dena chahiye ORD-82793 me, purana ghar chhod chuka hoon main	order_id: ORD-82793
+	8	damaged_item	city electronics se liya tha rs 383 ka wire cut tha	item: wire, amount: rs 383, shop: city electronics
+	9	damaged_item	Meesho se liya hua speaker band naal aaya hai	item: speaker, shop: Meesho
+	10	damaged_item	Pizza Hut ka order bag se gir ke phone ka glass phat gaya	item: phone ka glass, shop: Pizza Hut
+	11	damaged_item	Burger King ka 258 ka samosa tha andar se ganda	item: samosa, amount: 258, shop: Burger King
+	12	exchange_item	order id ORD-97367734 aur Burger King se liya tha, par maine beauty product socha tha, maine galti se ye order kiya, kya main kisi aur item se swap karwa sakta hu?	item: beauty product, order_id: ORD-97367734, shop: Burger King
+	13	exchange_item	meesho se aaya puri pack namak hua hai, naya chahiye	item: puri pack, received: namak, shop: meesho
+	14	exchange_item	spice garden se liya tha, par itni cheap quality nahi chahiye, mujhe better variant chahiye, exchange karo pls	shop: spice garden
+	15	exchange_item	Bigbasket se aaya dudh kharab hai, replace karo	item: dudh, shop: Bigbasket
+	16	missing_item	2249 ki skincare kit aayi par terry towel missing hai	item: skincare kit, amount: 2249
+	17	missing_item	bhai se Gupta Kirana se jo items maange the usme se 2 missing hai pack me	shop: Gupta Kirana
+	18	missing_item	Swiggy wala order aaya hai or face wash ki packet kahan hai?	item: face wash, shop: Swiggy
+	19	order_status	id 270228 ki chai kaha hai? jaldi lao	item: chai, order_id: 270228
+	20	order_status	fresh mart se ORD-27479, 40 min late hai, jaldi karo	time: 40 min, order_id: ORD-27479, shop: fresh mart
+	21	order_status	subway order 070570 aaj tak nahi aaya, kya yeh galat number hai	shop: subway, order_id: 070570
+	22	payment_failed	grocery ke liye 649 rupaye deduct huye hain ye dekho	amount: 649 rupaye
+	23	payment_failed	2549 ka payment hua hai lekin beauty order list mein nahi dikh raha	amount: 2549
+	24	payment_failed	Haldiram se ek cream le ke thi, paisa gaya lekin naya order nahi banta	item: cream, shop: Haldiram
+	25	payment_failed	rs 402 wali bill maar diya hai phone me, aage kya karo?	amount: rs 402
+	26	refund_request	1649 rupees wapas karo, khana nahi kha saka	item: khana, amount: 1649 rupees
+	27	refund_request	bhai pehli baar use kiya app, order id #03858356 ka item aaya hi nahi, 849 rs jaldi wapas karo	order_id: #03858356, amount: 849 rs
+	28	refund_request	bhai order id 70383 aur Biryani House ka khana baasa tha, full refund do	item: khana, order_id: 70383, shop: Biryani House
+	29	refund_status	1099 rupees ka refund pending hai	amount: 1099 rupees
+	30	refund_status	#12031 wala order cancel nahi hua lekin paisa le liya	order_id: #12031
+	31	refund_status	2 din se pending hai rs 599 wala paisa kba aayega	time: 2 din, amount: rs 599
+	32	return_item	Spice Garden se jo order kiya tha wo return karna hai, thodi bhi late service thi	shop: Spice Garden
+	33	return_item	OD771941 ka food return karna hai, koi problem hui thi delivery mein	item: food, order_id: OD771941
+	34	return_item	mcdonalds ke rs 599 ke order ko return karna hai, kya karu?	amount: rs 599, shop: mcdonalds
+	35	talk_to_human	yeh order id ORD-20779 hai, first time use kar raha hu app ka toh thoda confused hu. kya koi real person se baat kar sakte hain? bot samajh nahi rahi.	order_id: ORD-20779
+	36	talk_to_human	440578 yeh order number hai. please koi human operator do, main confused hu ki ab kya karna hai.	order_id: 440578
+	37	talk_to_human	mujhe order id 90636856 pe koi proper insaan milna hai. beauty products ki thodi der khaali pad rahi hai, tension badh raha hai bhai.	item: beauty products, order_id: 90636856
+	38	wrong_item	ORD-51506312 check karo, galat item pack kiya hai	order_id: ORD-51506312
+	39	wrong_item	annapurna sweets wale galti se kaju katli bhej diye hain	received: kaju katli, shop: annapurna sweets
+	40	wrong_item	annapurna sweets se order kiya tha, uska packet hi alag aaya hai	shop: annapurna sweets
