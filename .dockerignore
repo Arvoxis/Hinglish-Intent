@@ -1,0 +1,4 @@
+*
+!api/
+!scripts/support_data.py
+!scripts/check_test_set.py
