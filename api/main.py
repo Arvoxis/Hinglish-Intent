@@ -1,13 +1,15 @@
 """HTTP API for the Hinglish support model.
 
 Run from the project folder:  uvicorn api.main:app --port 8000
-Then open http://localhost:8000/docs to try it.
+Then open http://localhost:8000 for the demo page, or /docs for the API.
 """
 
 from contextlib import asynccontextmanager
+from pathlib import Path
 
 from fastapi import FastAPI
 from fastapi.concurrency import run_in_threadpool
+from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 
 predictor = None
@@ -39,6 +41,11 @@ class Prediction(BaseModel):
     entities: dict[str, str]
     valid: bool
     latency_ms: int
+
+
+@app.get("/", include_in_schema=False)
+def demo_page() -> FileResponse:
+    return FileResponse(Path(__file__).parent / "static" / "index.html")
 
 
 @app.get("/health")

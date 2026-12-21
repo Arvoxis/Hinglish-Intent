@@ -45,5 +45,11 @@ def test_rejects_bad_input(client, body):
     assert client.post("/predict", json=body).status_code == 422
 
 
+def test_demo_page(client):
+    response = client.get("/")
+    assert response.status_code == 200
+    assert "Hinglish Support Reader" in response.text
+
+
 def test_health(client):
     assert client.get("/health").json() == {"status": "ok", "model_loaded": True}

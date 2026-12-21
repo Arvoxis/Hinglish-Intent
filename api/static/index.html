@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hinglish Support Reader</title>
+<style>
+  :root {
+    --bg: #f6f5f2; --card: #ffffff; --text: #1d1d1b; --muted: #6b6a66; --line: #e4e2dc;
+    --accent: #c2410c; --accent-soft: #fff1e8; --chip: #f0eee8; --bad: #b91c1c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161614; --card: #1f1f1c; --text: #ecebe6; --muted: #9c9a93; --line: #33322e;
+      --accent: #fb923c; --accent-soft: #3a2415; --chip: #2a2926; --bad: #f87171;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 16px; }
+  h1 { font-size: 28px; margin: 0 0 4px; letter-spacing: -0.02em; }
+  .sub { color: var(--muted); margin: 0 0 28px; }
+  form { display: flex; gap: 8px; }
+  textarea { flex: 1; resize: vertical; min-height: 52px; padding: 12px 14px; font: inherit;
+             color: var(--text); background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+  textarea:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+  button { font: inherit; cursor: pointer; border-radius: 10px; }
+  .go { padding: 0 20px; border: 0; background: var(--accent); color: #fff; font-weight: 600; }
+  .go:disabled { opacity: 0.6; cursor: wait; }
+  .examples { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 28px; }
+  .examples button { padding: 4px 10px; font-size: 14px; color: var(--muted);
+                     background: transparent; border: 1px solid var(--line); }
+  .examples button:hover { color: var(--text); border-color: var(--muted); }
+  .result { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; margin-bottom: 12px; }
+  .msg { color: var(--muted); font-size: 14px; margin: 0 0 10px; overflow-wrap: anywhere; }
+  .intent { display: inline-block; font-weight: 700; padding: 2px 10px; border-radius: 6px;
+            background: var(--accent-soft); color: var(--accent); }
+  .meaning { color: var(--muted); margin-left: 8px; font-size: 14px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+  .chip { background: var(--chip); border-radius: 6px; padding: 2px 8px; font-size: 14px; }
+  .chip b { font-weight: 600; color: var(--muted); margin-right: 4px; }
+  .meta { color: var(--muted); font-size: 13px; margin-top: 12px; }
+  .error { color: var(--bad); }
+  footer { color: var(--muted); font-size: 13px; margin-top: 32px; }
+  footer a { color: inherit; }
+  @media (max-width: 480px) { form { flex-direction: column; } .go { padding: 12px; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Hinglish Support Reader</h1>
+  <p class="sub">Type a customer message the way people really text. A fine-tuned 2B model turns it into
+    what the customer wants and the details a support team needs.</p>
+
+  <form id="form">
+    <textarea id="text" maxlength="500" placeholder="bhai mera order 2 ghante se nahi aaya" required></textarea>
+    <button class="go" id="go">Read</button>
+  </form>
+  <div class="examples" id="examples"></div>
+  <div id="results"></div>
+
+  <footer>Runs on a laptop GPU. AI-generated training data; tested on real messages from people.
+    <a href="/docs">API docs</a></footer>
+</main>
+<script>
+const MEANING = {
+  order_status: "Where is my order?", cancel_order: "Cancel the order", change_address: "Change the address",
+  wrong_item: "Got the wrong item", damaged_item: "Item arrived damaged", missing_item: "Something is missing",
+  return_item: "Wants to return it", exchange_item: "Wants a replacement", refund_request: "Wants money back",
+  refund_status: "Waiting for a refund", payment_failed: "Paid but no order", coupon_issue: "Coupon not working",
+  app_issue: "App or website problem", talk_to_human: "Wants a real person",
+};
+const EXAMPLES = [
+  "fresh mart se ORD-27479, 40 min late hai",
+  "450 rs kat gaye par order nahi dikh raha",
+  "kurta manga tha salwar aa gayi",
+  "bhai koi insaan se baat karao",
+  "zomato wala coupon apply nahi ho rha",
+];
+const $ = (id) => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
+
+for (const example of EXAMPLES) {
+  const b = el("button", "", example);
+  b.type = "button";
+  b.onclick = () => { $("text").value = example; read(); };
+  $("examples").append(b);
+}
+
+async function read() {
+  const text = $("text").value.trim();
+  if (!text) return;
+  $("go").disabled = true; $("go").textContent = "Reading…";
+  const card = el("div", "result");
+  card.append(el("p", "msg", "“" + text + "”"));
+  try {
+    const response = await fetch("/predict", { method: "POST", headers: { "Content-Type": "application/json" },
+                                               body: JSON.stringify({ text }) });
+    if (!response.ok) throw new Error("The server said " + response.status);
+    const r = await response.json();
+    if (!r.valid) {
+      card.append(el("span", "error", "The model couldn't read this one."));
+    } else {
+      card.append(el("span", "intent", r.intent), el("span", "meaning", MEANING[r.intent] || ""));
+      const chips = el("div", "chips");
+      const found = Object.entries(r.entities);
+      for (const [name, value] of found) {
+        const chip = el("span", "chip"); chip.append(el("b", "", name.replace("_", " ")), value); chips.append(chip);
+      }
+      if (!found.length) chips.append(el("span", "meta", "No details mentioned"));
+      card.append(chips);
+    }
+    card.append(el("div", "meta", r.latency_ms + " ms"));
+  } catch (error) {
+    card.append(el("span", "error", "Couldn't reach the model. Is the server running? (" + error.message + ")"));
+  }
+  $("results").prepend(card);
+  $("go").disabled = false; $("go").textContent = "Read";
+  $("text").select();  // typing the next message replaces this one
+}
+
+$("form").onsubmit = (event) => { event.preventDefault(); read(); };
+$("text").onkeydown = (event) => { if (event.key === "Enter" && !event.shiftKey) { event.preventDefault(); read(); } };
+</script>
+</body>
+</html>
