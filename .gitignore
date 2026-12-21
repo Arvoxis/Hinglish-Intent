@@ -13,3 +13,6 @@ models/
 __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
+
+# Claude app settings
+.claude/
