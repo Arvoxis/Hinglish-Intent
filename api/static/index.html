@@ -84,13 +84,13 @@ const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls)
 for (const example of EXAMPLES) {
   const b = el("button", "", example);
   b.type = "button";
-  b.onclick = () => { $("text").value = example; read(); };
+  b.onclick = () => { if (!$("go").disabled) { $("text").value = example; read(); } };
   $("examples").append(b);
 }
 
 async function read() {
   const text = $("text").value.trim();
-  if (!text) return;
+  if (!text || $("go").disabled) return;  // one message at a time
   $("go").disabled = true; $("go").textContent = "Reading…";
   const card = el("div", "result");
   card.append(el("p", "msg", "“" + text + "”"));
