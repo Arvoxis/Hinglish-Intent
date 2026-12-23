@@ -53,7 +53,7 @@ def ask(url: str, key: str, model: str, prompt: str, effort: str) -> dict:
         "model": model,
         "messages": [{"role": "user", "content": prompt}],
         "reasoning_effort": effort,
-        "max_tokens": 2000,
+        "max_tokens": 8000,  # hidden thinking counts too; 2000 cut some answers off
     }
     for attempt in range(15):
         start = time.perf_counter()
@@ -71,7 +71,7 @@ def ask(url: str, key: str, model: str, prompt: str, effort: str) -> dict:
             break
         # wait 5s, 10s, 20s, 40s, then a minute each time, unless the service says how long
         wait = float(response.headers.get("retry-after", min(5 * 2**attempt, 60)))
-        if wait > 120:
+        if wait > 120 or "per day" in response.text:
             raise SystemExit("The limit is used up. Run the same command again later.")
         reason = "rate limit" if response.status_code == 429 else "service is busy"
         print(f"  {reason}, waiting {wait:.0f}s", flush=True)
