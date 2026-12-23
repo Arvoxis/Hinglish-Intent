@@ -28,3 +28,17 @@
 {"id": 28, "writer": "w5", "text": "Mujhe refund chahiye, khana thanda deliver hua hai", "intent": "refund_request", "entities": {"item": "khana"}}
 {"id": 29, "writer": "w5", "text": "Ek hafta ho gaya hai aur ab tak refund nahi mila", "intent": "refund_status", "entities": {"time": "Ek hafta"}}
 {"id": 30, "writer": "w5", "text": "Kisi aur ka order mere paas aa gaya hai", "intent": "wrong_item", "entities": {}}
+{"id": 31, "writer": "w1", "text": "kitna time aur lagega khana aane mei?", "intent": "order_status", "entities": {"item": "khana"}}
+{"id": 32, "writer": "w1", "text": "abey jaldi karo yaar bhook lag rhi hai", "intent": "order_status", "entities": {}}
+{"id": 33, "writer": "w1", "text": "mera order no 102 ab tak nhi aaya hai", "intent": "order_status", "entities": {"order_id": "102"}}
+{"id": 34, "writer": "w1", "text": "kal delivery dhika rha tha, abhi 2 din hogaye hai kidhar hai", "intent": "order_status", "entities": {"time": "2 din"}}
+{"id": 35, "writer": "w1", "text": "delivery 24th ko tha, aaj 26th ho gaya hai kab ayega?", "intent": "order_status", "entities": {"time": "24th"}}
+{"id": 36, "writer": "w1", "text": "ye tumara aap nahi chal rha hai kuch issue hai", "intent": "app_issue", "entities": {}}
+{"id": 37, "writer": "w1", "text": "mujhe order no 20223490 return karna hai, wrong size delivered", "intent": "return_item", "entities": {"order_id": "20223490"}}
+{"id": 38, "writer": "w1", "text": "maine ek phone mangaya tha apple ka but ye charge nhi ho rha hai, exchange ho sakta hai?", "intent": "exchange_item", "entities": {"item": "phone"}}
+{"id": 39, "writer": "w1", "text": "mujhe ek doubt hai, koi manager se baat ho sakti hai?", "intent": "talk_to_human", "entities": {}}
+{"id": 40, "writer": "w1", "text": "mai cart ke bahar nhi ja pa rha hu, udhar hi app stuck hai", "intent": "app_issue", "entities": {}}
+{"id": 41, "writer": "w1", "text": "aapke website mei checkout ka option show nhi ho rha hai", "intent": "app_issue", "entities": {}}
+{"id": 42, "writer": "w1", "text": "maine raja store se apple mangaye but vo sab kharab nikle", "intent": "damaged_item", "entities": {"item": "apple", "shop": "raja store"}}
+{"id": 43, "writer": "w1", "text": "aapke fast service se kharab item aaya hai, return karo", "intent": "return_item", "entities": {}}
+{"id": 44, "writer": "w1", "text": "kitne din mei refund ka paise ayega? refund id 129939", "intent": "refund_status", "entities": {}}
