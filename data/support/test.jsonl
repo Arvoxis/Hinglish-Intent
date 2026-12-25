@@ -1,60 +1,60 @@
-{"id": 1, "writer": "w1", "text": "mera khaana ab tak nhi aaya, ek ghanta late hai", "intent": "order_status", "entities": {"item": "khaana", "time": "ek ghanta"}}
-{"id": 2, "writer": "w1", "text": "wrong order hogaya hai, i want to cancel it.", "intent": "cancel_order", "entities": {}}
-{"id": 3, "writer": "w1", "text": "maine jo order kiya tha vo aaya hi nhi, ek dusra item aagaya hai", "intent": "wrong_item", "entities": {}}
-{"id": 4, "writer": "w1", "text": "maine ek glass order kiya tha, vo toota hua hai", "intent": "damaged_item", "entities": {"item": "glass"}}
-{"id": 5, "writer": "w1", "text": "mera refund ab tak nhi aaya hai, 2 din pehle apply kiya tha", "intent": "refund_status", "entities": {"time": "2 din pehle"}}
-{"id": 6, "writer": "w1", "text": "maine red color shirt order kiya tha mko blue aaya hai, isko return karna hai", "intent": "return_item", "entities": {"item": "red color shirt", "received": "blue"}}
-{"id": 7, "writer": "w1", "text": "maine xy shop se chips order kiya tha 1 ghante pehle, ab tak nhi aaya hai kitna time?", "intent": "order_status", "entities": {"item": "chips", "shop": "xy shop", "time": "1 ghante pehle"}}
-{"id": 8, "writer": "w1", "text": "mera khaana aane mei kitna time hai?", "intent": "order_status", "entities": {"item": "khaana"}}
-{"id": 9, "writer": "w1", "text": "order cancel kaise karte hai? galti se hogaya hai", "intent": "cancel_order", "entities": {}}
-{"id": 10, "writer": "w1", "text": "aapke website mei kuch bug hai, main dilivery nhi dhek pa rha hu", "intent": "app_issue", "entities": {}}
-{"id": 11, "writer": "w2", "text": "Maine total 3 bottles mangayi thi but mujhe 2 hi mili hai toh iska complaint register karo", "intent": "missing_item", "entities": {"item": "bottles"}}
-{"id": 12, "writer": "w2", "text": "Maine order kiya tha uske paise cut hue hai bank se but order place nhi hui hai toh pls dekho and update karo", "intent": "payment_failed", "entities": {}}
-{"id": 13, "writer": "w2", "text": "main jo order kiya tha vo mere naye address ke badle purane address pe gyahai toh vo pls agar ho paaye toh naye address bhej dijiye", "intent": "change_address", "entities": {}}
-{"id": 14, "writer": "w2", "text": "Maine ek phone cover mangaya tha vo pura tuta hua aya hai toh agar aap isko replace kar do yaa fir refund kar do pls", "intent": "exchange_item", "entities": {"item": "phone cover"}}
-{"id": 15, "writer": "w2", "text": "Maine jo order kiya tha uska 2 din se tracking same hi chal rha hai and update nhi hai toh pls tracking update kar doo", "intent": "order_status", "entities": {"time": "2 din"}}
-{"id": 16, "writer": "w3", "text": "Maine teen saman mangvya tha , unme se 2 he saman aya hai", "intent": "missing_item", "entities": {}}
-{"id": 17, "writer": "w3", "text": "Mere account se paise toh deduct hogye lekin mera order place nhi hua", "intent": "payment_failed", "entities": {}}
-{"id": 18, "writer": "w3", "text": "Mera order jo maine place kiya voh mere purane ghar ke address pe jaarha hai", "intent": "change_address", "entities": {}}
-{"id": 19, "writer": "w3", "text": "maine jo phone cover mnavaya tha voh tuta hua /cracked aaya hai", "intent": "damaged_item", "entities": {"item": "phone cover"}}
-{"id": 20, "writer": "w3", "text": "kalse tracking move nhi hua hai jaha pe tha kal vahi pe hai aaj bhi", "intent": "order_status", "entities": {"time": "kalse"}}
-{"id": 21, "writer": "w4", "text": "Maine 3 chize order ki thi par usmese sirf 2 hi recieve hui hai so plz look into it and deliver the missing order or initiate refund.", "intent": "missing_item", "entities": {}}
-{"id": 22, "writer": "w4", "text": "Maine apne order ke liye pay kiyaa par app mai meri order placed nhi dikhaa rhi please meri order placed krdo", "intent": "payment_failed", "entities": {}}
-{"id": 23, "writer": "w4", "text": "Maine naye address pe khaana order kiya tha par puraane address dikhaa rha app pe. If possible address change kro.", "intent": "change_address", "entities": {"item": "khaana"}}
-{"id": 24, "writer": "w4", "text": "Maine ek phone cover order kiya thaa par uski quality ekdum hi kharaab thi I want to return the product and refund chahiye.", "intent": "return_item", "entities": {"item": "phone cover"}}
-{"id": 25, "writer": "w4", "text": "Maine kal order placed kiyaa thaa abhi tak order ship nhi huaa. Track krne par bhi koi update nhi hai. Please jaraa dekhiye", "intent": "order_status", "entities": {"time": "kal"}}
-{"id": 26, "writer": "w5", "text": "Mera discount code kaam nahi kar raha hai", "intent": "coupon_issue", "entities": {}}
-{"id": 27, "writer": "w5", "text": "Bot repeat ho raha hai, insaan se baat karna hai mujhe", "intent": "talk_to_human", "entities": {}}
-{"id": 28, "writer": "w5", "text": "Mujhe refund chahiye, khana thanda deliver hua hai", "intent": "refund_request", "entities": {"item": "khana"}}
-{"id": 29, "writer": "w5", "text": "Ek hafta ho gaya hai aur ab tak refund nahi mila", "intent": "refund_status", "entities": {"time": "Ek hafta"}}
-{"id": 30, "writer": "w5", "text": "Kisi aur ka order mere paas aa gaya hai", "intent": "wrong_item", "entities": {}}
-{"id": 31, "writer": "w1", "text": "kitna time aur lagega khana aane mei?", "intent": "order_status", "entities": {"item": "khana"}}
-{"id": 32, "writer": "w1", "text": "abey jaldi karo yaar bhook lag rhi hai", "intent": "order_status", "entities": {}}
-{"id": 33, "writer": "w1", "text": "mera order no 102 ab tak nhi aaya hai", "intent": "order_status", "entities": {"order_id": "102"}}
-{"id": 34, "writer": "w1", "text": "kal delivery dhika rha tha, abhi 2 din hogaye hai kidhar hai", "intent": "order_status", "entities": {"time": "2 din"}}
-{"id": 35, "writer": "w1", "text": "delivery 24th ko tha, aaj 26th ho gaya hai kab ayega?", "intent": "order_status", "entities": {"time": "24th"}}
-{"id": 36, "writer": "w1", "text": "ye tumara aap nahi chal rha hai kuch issue hai", "intent": "app_issue", "entities": {}}
-{"id": 37, "writer": "w1", "text": "mujhe order no 20223490 return karna hai, wrong size delivered", "intent": "return_item", "entities": {"order_id": "20223490"}}
-{"id": 38, "writer": "w1", "text": "maine ek phone mangaya tha apple ka but ye charge nhi ho rha hai, exchange ho sakta hai?", "intent": "exchange_item", "entities": {"item": "phone"}}
-{"id": 39, "writer": "w1", "text": "mujhe ek doubt hai, koi manager se baat ho sakti hai?", "intent": "talk_to_human", "entities": {}}
-{"id": 40, "writer": "w1", "text": "mai cart ke bahar nhi ja pa rha hu, udhar hi app stuck hai", "intent": "app_issue", "entities": {}}
-{"id": 41, "writer": "w1", "text": "aapke website mei checkout ka option show nhi ho rha hai", "intent": "app_issue", "entities": {}}
-{"id": 42, "writer": "w1", "text": "maine raja store se apple mangaye but vo sab kharab nikle", "intent": "damaged_item", "entities": {"item": "apple", "shop": "raja store"}}
-{"id": 43, "writer": "w1", "text": "aapke fast service se kharab item aaya hai, return karo", "intent": "return_item", "entities": {}}
-{"id": 44, "writer": "w1", "text": "kitne din mei refund ka paise ayega? refund id 129939", "intent": "refund_status", "entities": {}}
-{"id": 45, "writer": "w7", "text": "Mera order 7 din se deliver nahi hua", "intent": "order_status", "entities": {"time": "7 din"}}
-{"id": 46, "writer": "w7", "text": "15 min hogaye par khana nahi aaya abhi tak", "intent": "order_status", "entities": {"item": "khana", "time": "15 min"}}
-{"id": 47, "writer": "w7", "text": "Mereko mera paisa refund chahiye", "intent": "refund_request", "entities": {}}
-{"id": 48, "writer": "w7", "text": "Mujhe product exchange karna hai", "intent": "exchange_item", "entities": {}}
-{"id": 49, "writer": "w7", "text": "Product ki quality bohot kharab hai", "intent": "damaged_item", "entities": {}}
-{"id": 50, "writer": "w7", "text": "Apke customer care me koi phone nahi utha raha", "intent": "talk_to_human", "entities": {}}
-{"id": 51, "writer": "w7", "text": "Mujhe sirf ye Wale product ka refund chahiye", "intent": "refund_request", "entities": {}}
-{"id": 52, "writer": "w7", "text": "Itna thanda kyu hai ye", "intent": "damaged_item", "entities": {}}
-{"id": 53, "writer": "w8", "text": "Hi, mera order delivered dikha raha hai. Lekin order mere ghar pe nahi mila hai.", "intent": "order_status", "entities": {}}
-{"id": 54, "writer": "w8", "text": "Maine return ke liye request raise kiya tha, lekin abhi tak return pickup initiate nahi hua hai.", "intent": "return_item", "entities": {}}
-{"id": 55, "writer": "w8", "text": "Mera khana abhi tak nahi aaya hai. Delivery time 35 mins tha abhi 50 mins se upar ho gaya hai. Bad service from restaurant.", "intent": "order_status", "entities": {"item": "khana", "time": "50 mins"}}
-{"id": 56, "writer": "w8", "text": "Mera coupon add ho gaya hai. Par balance dikha nahi raha hai.", "intent": "coupon_issue", "entities": {}}
-{"id": 57, "writer": "w8", "text": "Product return policy ke anusar maine product return kiya. Lekin, vendor return accept nahi ker raha hai", "intent": "return_item", "entities": {}}
-{"id": 58, "writer": "w1", "text": "abey aur kitna time hai yaar, breakfast jaldi bhejoo", "intent": "order_status", "entities": {"item": "breakfast"}}
-{"id": 59, "writer": "w1", "text": "maine ek usb adaptor order kiya tha vo ab tak nhi aaya hai", "intent": "order_status", "entities": {"item": "usb adaptor"}}
-{"id": 60, "writer": "w1", "text": "phone order kiya tha but sath mei charger nahi hai", "intent": "missing_item", "entities": {"item": "phone"}}
+{"id": 1, "writer": "w1", "text": "mera khaana ab tak nhi aaya, ek ghanta late hai", "intent": "order_status", "entities": {"item": "khaana", "time": "ek ghanta"}, "role": "dev"}
+{"id": 2, "writer": "w1", "text": "wrong order hogaya hai, i want to cancel it.", "intent": "cancel_order", "entities": {}, "role": "dev"}
+{"id": 3, "writer": "w1", "text": "maine jo order kiya tha vo aaya hi nhi, ek dusra item aagaya hai", "intent": "wrong_item", "entities": {}, "role": "dev"}
+{"id": 4, "writer": "w1", "text": "maine ek glass order kiya tha, vo toota hua hai", "intent": "damaged_item", "entities": {"item": "glass"}, "role": "style"}
+{"id": 5, "writer": "w1", "text": "mera refund ab tak nhi aaya hai, 2 din pehle apply kiya tha", "intent": "refund_status", "entities": {"time": "2 din pehle"}, "role": "style"}
+{"id": 6, "writer": "w1", "text": "maine red color shirt order kiya tha mko blue aaya hai, isko return karna hai", "intent": "return_item", "entities": {"item": "red color shirt", "received": "blue"}, "role": "style"}
+{"id": 7, "writer": "w1", "text": "maine xy shop se chips order kiya tha 1 ghante pehle, ab tak nhi aaya hai kitna time?", "intent": "order_status", "entities": {"item": "chips", "shop": "xy shop", "time": "1 ghante pehle"}, "role": "dev"}
+{"id": 8, "writer": "w1", "text": "mera khaana aane mei kitna time hai?", "intent": "order_status", "entities": {"item": "khaana"}, "role": "style"}
+{"id": 9, "writer": "w1", "text": "order cancel kaise karte hai? galti se hogaya hai", "intent": "cancel_order", "entities": {}, "role": "style"}
+{"id": 10, "writer": "w1", "text": "aapke website mei kuch bug hai, main dilivery nhi dhek pa rha hu", "intent": "app_issue", "entities": {}, "role": "style"}
+{"id": 11, "writer": "w2", "text": "Maine total 3 bottles mangayi thi but mujhe 2 hi mili hai toh iska complaint register karo", "intent": "missing_item", "entities": {"item": "bottles"}, "role": "style"}
+{"id": 12, "writer": "w2", "text": "Maine order kiya tha uske paise cut hue hai bank se but order place nhi hui hai toh pls dekho and update karo", "intent": "payment_failed", "entities": {}, "role": "dev"}
+{"id": 13, "writer": "w2", "text": "main jo order kiya tha vo mere naye address ke badle purane address pe gyahai toh vo pls agar ho paaye toh naye address bhej dijiye", "intent": "change_address", "entities": {}, "role": "dev"}
+{"id": 14, "writer": "w2", "text": "Maine ek phone cover mangaya tha vo pura tuta hua aya hai toh agar aap isko replace kar do yaa fir refund kar do pls", "intent": "exchange_item", "entities": {"item": "phone cover"}, "role": "style"}
+{"id": 15, "writer": "w2", "text": "Maine jo order kiya tha uska 2 din se tracking same hi chal rha hai and update nhi hai toh pls tracking update kar doo", "intent": "order_status", "entities": {"time": "2 din"}, "role": "dev"}
+{"id": 16, "writer": "w3", "text": "Maine teen saman mangvya tha , unme se 2 he saman aya hai", "intent": "missing_item", "entities": {}, "role": "style"}
+{"id": 17, "writer": "w3", "text": "Mere account se paise toh deduct hogye lekin mera order place nhi hua", "intent": "payment_failed", "entities": {}, "role": "style"}
+{"id": 18, "writer": "w3", "text": "Mera order jo maine place kiya voh mere purane ghar ke address pe jaarha hai", "intent": "change_address", "entities": {}, "role": "dev"}
+{"id": 19, "writer": "w3", "text": "maine jo phone cover mnavaya tha voh tuta hua /cracked aaya hai", "intent": "damaged_item", "entities": {"item": "phone cover"}, "role": "dev"}
+{"id": 20, "writer": "w3", "text": "kalse tracking move nhi hua hai jaha pe tha kal vahi pe hai aaj bhi", "intent": "order_status", "entities": {"time": "kalse"}, "role": "style"}
+{"id": 21, "writer": "w4", "text": "Maine 3 chize order ki thi par usmese sirf 2 hi recieve hui hai so plz look into it and deliver the missing order or initiate refund.", "intent": "missing_item", "entities": {}, "role": "dev"}
+{"id": 22, "writer": "w4", "text": "Maine apne order ke liye pay kiyaa par app mai meri order placed nhi dikhaa rhi please meri order placed krdo", "intent": "payment_failed", "entities": {}, "role": "style"}
+{"id": 23, "writer": "w4", "text": "Maine naye address pe khaana order kiya tha par puraane address dikhaa rha app pe. If possible address change kro.", "intent": "change_address", "entities": {"item": "khaana"}, "role": "dev"}
+{"id": 24, "writer": "w4", "text": "Maine ek phone cover order kiya thaa par uski quality ekdum hi kharaab thi I want to return the product and refund chahiye.", "intent": "return_item", "entities": {"item": "phone cover"}, "role": "dev"}
+{"id": 25, "writer": "w4", "text": "Maine kal order placed kiyaa thaa abhi tak order ship nhi huaa. Track krne par bhi koi update nhi hai. Please jaraa dekhiye", "intent": "order_status", "entities": {"time": "kal"}, "role": "style"}
+{"id": 26, "writer": "w5", "text": "Mera discount code kaam nahi kar raha hai", "intent": "coupon_issue", "entities": {}, "role": "style"}
+{"id": 27, "writer": "w5", "text": "Bot repeat ho raha hai, insaan se baat karna hai mujhe", "intent": "talk_to_human", "entities": {}, "role": "style"}
+{"id": 28, "writer": "w5", "text": "Mujhe refund chahiye, khana thanda deliver hua hai", "intent": "refund_request", "entities": {"item": "khana"}, "role": "style"}
+{"id": 29, "writer": "w5", "text": "Ek hafta ho gaya hai aur ab tak refund nahi mila", "intent": "refund_status", "entities": {"time": "Ek hafta"}, "role": "dev"}
+{"id": 30, "writer": "w5", "text": "Kisi aur ka order mere paas aa gaya hai", "intent": "wrong_item", "entities": {}, "role": "dev"}
+{"id": 31, "writer": "w1", "text": "kitna time aur lagega khana aane mei?", "intent": "order_status", "entities": {"item": "khana"}, "role": "style"}
+{"id": 32, "writer": "w1", "text": "abey jaldi karo yaar bhook lag rhi hai", "intent": "order_status", "entities": {}, "role": "style"}
+{"id": 33, "writer": "w1", "text": "mera order no 102 ab tak nhi aaya hai", "intent": "order_status", "entities": {"order_id": "102"}, "role": "style"}
+{"id": 34, "writer": "w1", "text": "kal delivery dhika rha tha, abhi 2 din hogaye hai kidhar hai", "intent": "order_status", "entities": {"time": "2 din"}, "role": "style"}
+{"id": 35, "writer": "w1", "text": "delivery 24th ko tha, aaj 26th ho gaya hai kab ayega?", "intent": "order_status", "entities": {"time": "24th"}, "role": "dev"}
+{"id": 36, "writer": "w1", "text": "ye tumara aap nahi chal rha hai kuch issue hai", "intent": "app_issue", "entities": {}, "role": "style"}
+{"id": 37, "writer": "w1", "text": "mujhe order no 20223490 return karna hai, wrong size delivered", "intent": "return_item", "entities": {"order_id": "20223490"}, "role": "dev"}
+{"id": 38, "writer": "w1", "text": "maine ek phone mangaya tha apple ka but ye charge nhi ho rha hai, exchange ho sakta hai?", "intent": "exchange_item", "entities": {"item": "phone"}, "role": "dev"}
+{"id": 39, "writer": "w1", "text": "mujhe ek doubt hai, koi manager se baat ho sakti hai?", "intent": "talk_to_human", "entities": {}, "role": "dev"}
+{"id": 40, "writer": "w1", "text": "mai cart ke bahar nhi ja pa rha hu, udhar hi app stuck hai", "intent": "app_issue", "entities": {}, "role": "style"}
+{"id": 41, "writer": "w1", "text": "aapke website mei checkout ka option show nhi ho rha hai", "intent": "app_issue", "entities": {}, "role": "dev"}
+{"id": 42, "writer": "w1", "text": "maine raja store se apple mangaye but vo sab kharab nikle", "intent": "damaged_item", "entities": {"item": "apple", "shop": "raja store"}, "role": "dev"}
+{"id": 43, "writer": "w1", "text": "aapke fast service se kharab item aaya hai, return karo", "intent": "return_item", "entities": {}, "role": "style"}
+{"id": 44, "writer": "w1", "text": "kitne din mei refund ka paise ayega? refund id 129939", "intent": "refund_status", "entities": {}, "role": "style"}
+{"id": 45, "writer": "w7", "text": "Mera order 7 din se deliver nahi hua", "intent": "order_status", "entities": {"time": "7 din"}, "role": "style"}
+{"id": 46, "writer": "w7", "text": "15 min hogaye par khana nahi aaya abhi tak", "intent": "order_status", "entities": {"item": "khana", "time": "15 min"}, "role": "dev"}
+{"id": 47, "writer": "w7", "text": "Mereko mera paisa refund chahiye", "intent": "refund_request", "entities": {}, "role": "style"}
+{"id": 48, "writer": "w7", "text": "Mujhe product exchange karna hai", "intent": "exchange_item", "entities": {}, "role": "dev"}
+{"id": 49, "writer": "w7", "text": "Product ki quality bohot kharab hai", "intent": "damaged_item", "entities": {}, "role": "style"}
+{"id": 50, "writer": "w7", "text": "Apke customer care me koi phone nahi utha raha", "intent": "talk_to_human", "entities": {}, "role": "style"}
+{"id": 51, "writer": "w7", "text": "Mujhe sirf ye Wale product ka refund chahiye", "intent": "refund_request", "entities": {}, "role": "dev"}
+{"id": 52, "writer": "w7", "text": "Itna thanda kyu hai ye", "intent": "damaged_item", "entities": {}, "role": "dev"}
+{"id": 53, "writer": "w8", "text": "Hi, mera order delivered dikha raha hai. Lekin order mere ghar pe nahi mila hai.", "intent": "order_status", "entities": {}, "role": "dev"}
+{"id": 54, "writer": "w8", "text": "Maine return ke liye request raise kiya tha, lekin abhi tak return pickup initiate nahi hua hai.", "intent": "return_item", "entities": {}, "role": "dev"}
+{"id": 55, "writer": "w8", "text": "Mera khana abhi tak nahi aaya hai. Delivery time 35 mins tha abhi 50 mins se upar ho gaya hai. Bad service from restaurant.", "intent": "order_status", "entities": {"item": "khana", "time": "50 mins"}, "role": "style"}
+{"id": 56, "writer": "w8", "text": "Mera coupon add ho gaya hai. Par balance dikha nahi raha hai.", "intent": "coupon_issue", "entities": {}, "role": "style"}
+{"id": 57, "writer": "w8", "text": "Product return policy ke anusar maine product return kiya. Lekin, vendor return accept nahi ker raha hai", "intent": "return_item", "entities": {}, "role": "dev"}
+{"id": 58, "writer": "w1", "text": "abey aur kitna time hai yaar, breakfast jaldi bhejoo", "intent": "order_status", "entities": {"item": "breakfast"}, "role": "dev"}
+{"id": 59, "writer": "w1", "text": "maine ek usb adaptor order kiya tha vo ab tak nhi aaya hai", "intent": "order_status", "entities": {"item": "usb adaptor"}, "role": "dev"}
+{"id": 60, "writer": "w1", "text": "phone order kiya tha but sath mei charger nahi hai", "intent": "missing_item", "entities": {"item": "phone"}, "role": "dev"}

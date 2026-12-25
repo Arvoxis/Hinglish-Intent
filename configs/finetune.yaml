@@ -1,6 +1,6 @@
 # Settings for scripts/finetune.py
 model: Qwen/Qwen3.5-2B
-output: models/qwen2b-lora-v3 # ignored by Git
+output: models/qwen2b-lora-v4 # ignored by Git
 seed: 0
 
 epochs: 3                    # times it sees all the training messages

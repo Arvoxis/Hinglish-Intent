@@ -85,6 +85,7 @@ def writer_prompt(
     intent: str, definitions: dict[str, str], examples: list[dict], n: int
 ) -> str:
     same = [e["text"] for e in examples if e["intent"] == intent]
+    same = random.sample(same, min(3, len(same)))
     other = [e["text"] for e in examples if e["intent"] != intent]
     chosen = same + random.sample(other, 5)
     random.shuffle(chosen)

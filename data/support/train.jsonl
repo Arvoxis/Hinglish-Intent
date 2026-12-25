@@ -185,7 +185,7 @@
 {"text": "ji, 2nd item ka koi nishan nahi hai", "intent": "missing_item", "entities": {}, "split": "train"}
 {"text": "shoe ka cover tha usme, wo nahi mila", "intent": "missing_item", "entities": {"item": "shoe"}, "split": "train"}
 {"text": "pehli baar use kiya ye app, order 2 ghante pehle kiya tha par abhi tak nahi aaya, kitni der hogi?", "intent": "order_status", "entities": {"time": "2 ghante"}, "split": "train"}
-{"text": "mera grocery order kidhar hai? location pe stuck dikh raha hai", "intent": "order_status", "entities": {}, "split": "train"}
+{"text": "mera grocery order kidhar hai? location pe stuck dikh raha hai", "intent": "order_status", "entities": {"item": "grocery"}, "split": "train"}
 {"text": "bhia, milk aur bread kitne time me aayega? ghar pe khatam ho gaya", "intent": "order_status", "entities": {"item": "milk"}, "split": "train"}
 {"text": "order confirm hua tha par status update nahi ho raha, kuch bataye", "intent": "order_status", "entities": {}, "split": "train"}
 {"text": "sharma ji ke ghar ka order late hai, kya hua?", "intent": "order_status", "entities": {}, "split": "train"}
@@ -370,7 +370,7 @@
 {"text": "money cut ho gya but order process nahi hua", "intent": "payment_failed", "entities": {}, "split": "train"}
 {"text": "upi se 200 rs kat gaye, order id nahi mil rahi", "intent": "payment_failed", "entities": {"amount": "200 rs"}, "split": "train"}
 {"text": "mera card pe double charge ho gaya kya kare", "intent": "payment_failed", "entities": {}, "split": "train"}
-{"text": "grocery order kiya tha, payment successful dikha but order list mein nahi hai", "intent": "payment_failed", "entities": {}, "split": "train"}
+{"text": "grocery order kiya tha, payment successful dikha but order list mein nahi hai", "intent": "payment_failed", "entities": {"item": "grocery"}, "split": "train"}
 {"text": "bhai payment fail hua lekin pin request aa rahi thi", "intent": "payment_failed", "entities": {}, "split": "train"}
 {"text": "netbanking se paisa kuta but app crash ho gya", "intent": "payment_failed", "entities": {}, "split": "train"}
 {"text": "kya mujhe dobara pay karna padega?", "intent": "payment_failed", "entities": {}, "split": "train"}
@@ -430,8 +430,8 @@
 {"text": "kya koi human yahi hai?", "intent": "talk_to_human", "entities": {}, "split": "train"}
 {"text": "plz koi support person dein", "intent": "talk_to_human", "entities": {}, "split": "train"}
 {"text": "chat se kuch nahi hoga yaar", "intent": "talk_to_human", "entities": {}, "split": "train"}
-{"text": "maine shoes order kiye the, ab kya karna hai", "intent": "talk_to_human", "entities": {}, "split": "train"}
-{"text": "mera khana kha gaya, ab kya hoga", "intent": "talk_to_human", "entities": {}, "split": "validation"}
+{"text": "maine shoes order kiye the, ab kya karna hai", "intent": "talk_to_human", "entities": {"item": "shoes"}, "split": "train"}
+{"text": "mera khana kha gaya, ab kya hoga", "intent": "talk_to_human", "entities": {"item": "khana"}, "split": "validation"}
 {"text": "code likhne wale mat bhejo", "intent": "talk_to_human", "entities": {}, "split": "train"}
 {"text": "jaldi se koi bolne wali person de", "intent": "talk_to_human", "entities": {}, "split": "train"}
 {"text": "yaar tu chod de, live support lao", "intent": "talk_to_human", "entities": {}, "split": "train"}
@@ -549,12 +549,12 @@
 {"text": "facial kit order kiya par paisa cut ho gya order nahi bana", "intent": "payment_failed", "entities": {}, "split": "train"}
 {"text": "upi se payment hua par order confirm nahi hona", "intent": "payment_failed", "entities": {}, "split": "train"}
 {"text": "refill karne pe balance kama gya hai ab kya karu", "intent": "payment_failed", "entities": {}, "split": "train"}
-{"text": "lipstick ke liye card use kiya transaction fail hua lekin bank ne paisa liya", "intent": "payment_failed", "entities": {}, "split": "train"}
+{"text": "lipstick ke liye card use kiya transaction fail hua lekin bank ne paisa liya", "intent": "payment_failed", "entities": {"item": "lipstick"}, "split": "train"}
 {"text": "paise double cut huye hain ek hi payment me", "intent": "payment_failed", "entities": {}, "split": "train"}
-{"text": "cream order kiya tha cash on delivery pe but paisa phir bhi kama gya", "intent": "payment_failed", "entities": {}, "split": "train"}
+{"text": "cream order kiya tha cash on delivery pe but paisa phir bhi kama gya", "intent": "payment_failed", "entities": {"item": "cream"}, "split": "train"}
 {"text": "payment screen pe jam gya ab order list me dikhai nahi de raha", "intent": "payment_failed", "entities": {}, "split": "train"}
 {"text": "balance se pay kiya par order cancel ho gya automatically", "intent": "payment_failed", "entities": {}, "split": "train"}
-{"text": "shampoo ke sath face wash liya tha total 500 ka lekin 1000 ka debit dikha hai", "intent": "payment_failed", "entities": {"amount": "500"}, "split": "train"}
+{"text": "shampoo ke sath face wash liya tha total 500 ka lekin 1000 ka debit dikha hai", "intent": "payment_failed", "entities": {"item": "shampoo", "amount": "500"}, "split": "train"}
 {"text": "otp aaya par login nahi hua isliye payment complete nahi hua", "intent": "payment_failed", "entities": {}, "split": "train"}
 {"text": "card details sahi thi par payment reject ho gya ab kaise sambhalu", "intent": "payment_failed", "entities": {}, "split": "train"}
 {"text": "money cut hua par order id nahi mil raha", "intent": "payment_failed", "entities": {}, "split": "train"}
@@ -742,7 +742,7 @@
 {"text": "landmark kya likhe? address thoda confuse ho rha hai mujhe", "intent": "change_address", "entities": {}, "split": "train"}
 {"text": "paise kat gaye but order confirm nahi hua", "intent": "payment_failed", "entities": {}, "split": "train"}
 {"text": "upi se payment fail hua, double charge hua hai pls check", "intent": "payment_failed", "entities": {}, "split": "train"}
-{"text": "grocery order nahi ban raha, balance kyu kam dikh raha hai?", "intent": "payment_failed", "entities": {}, "split": "train"}
+{"text": "grocery order nahi ban raha, balance kyu kam dikh raha hai?", "intent": "payment_failed", "entities": {"item": "grocery"}, "split": "train"}
 {"text": "card pe amount cut, order screen pe error aa raha hai", "intent": "payment_failed", "entities": {}, "split": "validation"}
 {"text": "payment successfully show hua but order history mein empty hai", "intent": "payment_failed", "entities": {}, "split": "train"}
 {"text": "2x times paise nikaal gaye bank se, kya hua?", "intent": "payment_failed", "entities": {}, "split": "train"}
@@ -762,25 +762,25 @@
 {"text": "koi real person se baat karni hai pls", "intent": "talk_to_human", "entities": {}, "split": "train"}
 {"text": "koi insaan jo samjhe meri baat karo", "intent": "talk_to_human", "entities": {}, "split": "train"}
 {"text": "bhai order 2 ghante ho gaye abhi tk nahi aaya", "intent": "order_status", "entities": {"time": "2 ghante"}, "split": "train"}
-{"text": "my food is still pending, please update me", "intent": "order_status", "entities": {}, "split": "train"}
+{"text": "my food is still pending, please update me", "intent": "order_status", "entities": {"item": "food"}, "split": "train"}
 {"text": "kya hua order ka status stuck hai", "intent": "order_status", "entities": {}, "split": "train"}
-{"text": "plz tell me when will my food reach, i am hungry", "intent": "order_status", "entities": {}, "split": "train"}
+{"text": "plz tell me when will my food reach, i am hungry", "intent": "order_status", "entities": {"item": "food"}, "split": "train"}
 {"text": "delivery boy ne call kiya tha but abhi tk nahi aaya", "intent": "order_status", "entities": {}, "split": "train"}
 {"text": "bhai jaldi karo, meal thand ho gayi", "intent": "order_status", "entities": {}, "split": "train"}
 {"text": "where is my zomato order?? moving nahi hai", "intent": "order_status", "entities": {}, "split": "train"}
 {"text": "estimated time pehle 30 min tha ab 1 hr, kya logic hai", "intent": "order_status", "entities": {"time": "30 min"}, "split": "train"}
 {"text": "order track karo, bahut late ho rha hai", "intent": "order_status", "entities": {}, "split": "train"}
-{"text": "food pack ho chuka hai but rider nahi nikla", "intent": "order_status", "entities": {}, "split": "train"}
+{"text": "food pack ho chuka hai but rider nahi nikla", "intent": "order_status", "entities": {"item": "food"}, "split": "train"}
 {"text": "please expedite my delivery, urgent meeting hai", "intent": "order_status", "entities": {}, "split": "train"}
 {"text": "kya problem hai aaj delivery mein itna delay", "intent": "order_status", "entities": {}, "split": "train"}
 {"text": "order 10 min pehle dispatch hua tha, abhi tk nahi milega kya", "intent": "order_status", "entities": {"time": "10 min"}, "split": "train"}
-{"text": "my lunch is late, please check the rider location", "intent": "order_status", "entities": {}, "split": "train"}
+{"text": "my lunch is late, please check the rider location", "intent": "order_status", "entities": {"item": "lunch"}, "split": "train"}
 {"text": "koi update do, bas ek number banana hai", "intent": "order_status", "entities": {}, "split": "train"}
 {"text": "ye biryani kharab hai, return kar do", "intent": "return_item", "entities": {"item": "biryani"}, "split": "train"}
 {"text": "chutiya delivery man ne ghar pe chhod diya, maine order kiya tha lekin ab nahi chahiye, return process shuru karo", "intent": "return_item", "entities": {}, "split": "train"}
 {"text": "masala zyada tha, kha nahi sakte. item wapas bhejna hai", "intent": "return_item", "entities": {"item": "masala"}, "split": "train"}
 {"text": "plzz return karo, gale mein atka", "intent": "return_item", "entities": {}, "split": "train"}
-{"text": "mujhe ye food nahi chahiye ab, return karo please", "intent": "return_item", "entities": {}, "split": "train"}
+{"text": "mujhe ye food nahi chahiye ab, return karo please", "intent": "return_item", "entities": {"item": "food"}, "split": "train"}
 {"text": "cold aaya tha, kya karu? return karna hai", "intent": "return_item", "entities": {}, "split": "train"}
 {"text": "tiffin pehle se banaya hua lag raha hai, fresh nahi. wapas bhej do", "intent": "return_item", "entities": {"item": "tiffin"}, "split": "train"}
 {"text": "bhai khaana soya hua hai, return kar do ab", "intent": "return_item", "entities": {"item": "khaana"}, "split": "train"}
@@ -1331,7 +1331,7 @@
 {"text": "coupon apply karte hi error dikh rha hai", "intent": "coupon_issue", "entities": {}, "split": "train"}
 {"text": "mko ye offer apply karna hai pls help", "intent": "coupon_issue", "entities": {}, "split": "train"}
 {"text": "agar ye code nahi chalega to kya karu", "intent": "coupon_issue", "entities": {}, "split": "train"}
-{"text": "Hello, mere pehle order mein speaker ka box kholne par andar kya tha? Please connect with human agent.", "intent": "talk_to_human", "entities": {}, "split": "train"}
+{"text": "Hello, mere pehle order mein speaker ka box kholne par andar kya tha? Please connect with human agent.", "intent": "talk_to_human", "entities": {"item": "speaker"}, "split": "train"}
 {"text": "yaha par sirf bot baat kar rha hai, mujhe kisi real person se baat karni hai", "intent": "talk_to_human", "entities": {}, "split": "train"}
 {"text": "I am a new customer and got very confused with the delivery update for my earbuds, can a human help me?", "intent": "talk_to_human", "entities": {"item": "earbuds"}, "split": "train"}
 {"text": "mujhe kisi asli insaan se baat karni hai, please", "intent": "talk_to_human", "entities": {}, "split": "train"}
@@ -1496,7 +1496,7 @@
 {"text": "rs 875 ka order aaya par ek important piece missing tha", "intent": "missing_item", "entities": {"amount": "rs 875"}, "source": "details", "split": "train"}
 {"text": "Amazon se order id OD60557168 liya tha, abhi tak nahi aaya kya hua", "intent": "order_status", "entities": {"order_id": "OD60557168", "shop": "Amazon"}, "source": "details", "split": "train"}
 {"text": "Pizza Hut se order kiya tha, plate toot ke aayi hai bhai", "intent": "damaged_item", "entities": {"item": "plate", "shop": "Pizza Hut"}, "source": "details", "split": "train"}
-{"text": "1399 rupaye ka grocery aaya sab kacha hai", "intent": "damaged_item", "entities": {"amount": "1399 rupaye"}, "source": "details", "split": "train"}
+{"text": "1399 rupaye ka grocery aaya sab kacha hai", "intent": "damaged_item", "entities": {"item": "grocery", "amount": "1399 rupaye"}, "source": "details", "split": "train"}
 {"text": "#73141 wala khana kha liya tha, ab bhi return karna possible hai kya", "intent": "return_item", "entities": {"item": "khana", "order_id": "#73141"}, "source": "details", "split": "train"}
 {"text": "Blinkit se tod aaya hai jo maine order kiya tha wahi nahi tha", "intent": "wrong_item", "entities": {"shop": "Blinkit"}, "source": "details", "split": "train"}
 {"text": "₹499 wala ghar ka saman return karna chahunga", "intent": "return_item", "entities": {"item": "ghar ka saman", "amount": "₹499"}, "source": "details", "split": "train"}
@@ -1625,7 +1625,7 @@
 {"text": "Pizza Hut ka order bag se gir ke phone ka glass phat gaya", "intent": "damaged_item", "entities": {"item": "phone ka glass", "shop": "Pizza Hut"}, "source": "details", "split": "validation"}
 {"text": "#12031 wala order cancel nahi hua lekin paisa le liya", "intent": "refund_status", "entities": {"order_id": "#12031"}, "source": "details", "split": "validation"}
 {"text": "2 din se pending hai rs 599 wala paisa kba aayega", "intent": "refund_status", "entities": {"time": "2 din", "amount": "rs 599"}, "source": "details", "split": "validation"}
-{"text": "grocery ke liye 649 rupaye deduct huye hain ye dekho", "intent": "payment_failed", "entities": {"amount": "649 rupaye"}, "source": "details", "split": "validation"}
+{"text": "grocery ke liye 649 rupaye deduct huye hain ye dekho", "intent": "payment_failed", "entities": {"item": "grocery", "amount": "649 rupaye"}, "source": "details", "split": "validation"}
 {"text": "2549 ka payment hua hai lekin beauty order list mein nahi dikh raha", "intent": "payment_failed", "entities": {"amount": "2549"}, "source": "details", "split": "validation"}
 {"text": "mcdonalds ke rs 599 ke order ko return karna hai, kya karu?", "intent": "return_item", "entities": {"amount": "rs 599", "shop": "mcdonalds"}, "source": "details", "split": "validation"}
 {"text": "sir #90649 ka address change karna hai", "intent": "change_address", "entities": {"order_id": "#90649"}, "source": "details", "split": "train"}
@@ -1645,3 +1645,711 @@
 {"text": "bhai order id 70383 aur Biryani House ka khana baasa tha, full refund do", "intent": "refund_request", "entities": {"item": "khana", "order_id": "70383", "shop": "Biryani House"}, "source": "details", "split": "validation"}
 {"text": "subway order 070570 aaj tak nahi aaya, kya yeh galat number hai", "intent": "order_status", "entities": {"shop": "subway", "order_id": "070570"}, "source": "details", "split": "validation"}
 {"text": "mujhe naya flat number dena chahiye ORD-82793 me, purana ghar chhod chuka hoon main", "intent": "change_address", "entities": {"order_id": "ORD-82793"}, "source": "details", "split": "validation"}
+{"text": "sharma store mein use kiya coupon but bill same hi aaya hai", "intent": "coupon_issue", "entities": {"shop": "sharma store"}, "source": "v4", "split": "train"}
+{"text": "white bedsheet pink me aaya, swap karo", "intent": "exchange_item", "entities": {"item": "white bedsheet", "received": "pink"}, "source": "v4", "split": "train"}
+{"text": "Spice Garden wale item ka 913 rupees ka box phat gaya", "intent": "damaged_item", "entities": {"shop": "Spice Garden", "amount": "913 rupees"}, "source": "v4", "split": "train"}
+{"text": "2149 rupaye ka tshirt pack me tha aur wo ekdum crumpled tha", "intent": "damaged_item", "entities": {"amount": "2149 rupaye", "item": "tshirt"}, "source": "v4", "split": "train"}
+{"text": "20% off code reject ho jata hai checkout pe, kya karna hai?", "intent": "coupon_issue", "entities": {}, "source": "v4", "split": "train"}
+{"text": "nykaa se mangaya tha, nahi milta toh please replace karo", "intent": "exchange_item", "entities": {"shop": "nykaa"}, "source": "v4", "split": "train"}
+{"text": "dominos ki site pe 5 mins se load nahi ho rhi", "intent": "app_issue", "entities": {"shop": "dominos", "time": "5 mins"}, "source": "v4", "split": "train"}
+{"text": "ek hafta se amazon pe payment page load nahi hota", "intent": "app_issue", "entities": {"time": "ek hafta", "shop": "amazon"}, "source": "v4", "split": "train"}
+{"text": "₹561 ke refund ki khabar nahi, ek hafta pehle apply kiya tha maine", "intent": "refund_status", "entities": {"amount": "₹561", "time": "ek hafta pehle"}, "source": "v4", "split": "train"}
+{"text": "item nahi chahiye, wapas bhej do", "intent": "return_item", "entities": {}, "source": "v4", "split": "train"}
+{"text": "main first time use kar rahi hoon, cancel kaise kare?", "intent": "cancel_order", "entities": {}, "source": "v4", "split": "train"}
+{"text": "Balaji Medical se liya tha, deliver status hai par kya baat hai", "intent": "order_status", "entities": {"shop": "Balaji Medical"}, "source": "v4", "split": "train"}
+{"text": "zomato par ande order kiye the order number 271396 par earphones mile", "intent": "wrong_item", "entities": {"item": "ande", "received": "earphones", "shop": "zomato", "order_id": "271396"}, "source": "v4", "split": "train"}
+{"text": "Mera paisa abhi hi wapas karo jaldi se. Bahut der ho gayi.", "intent": "refund_request", "entities": {}, "source": "v4", "split": "train"}
+{"text": "khana kharidne mein transaction fail hova hai", "intent": "payment_failed", "entities": {"item": "khana"}, "source": "v4", "split": "train"}
+{"text": "amazon pe order OD53191314 bahut late ho raha hai", "intent": "order_status", "entities": {"order_id": "OD53191314", "shop": "amazon"}, "source": "v4", "split": "train"}
+{"text": "pehle order cancel karo phir refund do", "intent": "cancel_order", "entities": {}, "source": "v4", "split": "train"}
+{"text": "size bada chahiye, exchange karo", "intent": "exchange_item", "entities": {}, "source": "v4", "split": "train"}
+{"text": "usb cable ki zaroorat nahi, cancel karo", "intent": "cancel_order", "entities": {"item": "usb cable"}, "source": "v4", "split": "train"}
+{"text": "I have been discussing with chat bot for 30 minute, give me human pls", "intent": "talk_to_human", "entities": {"time": "30 minute"}, "source": "v4", "split": "train"}
+{"text": "bottle order ka address change karo, naya flat no batao", "intent": "change_address", "entities": {"item": "bottle"}, "source": "v4", "split": "train"}
+{"text": "chai wala order ka address change karna hai", "intent": "change_address", "entities": {"item": "chai"}, "source": "v4", "split": "train"}
+{"text": "toy car_order number OD145 for new loc", "intent": "change_address", "entities": {"item": "toy car", "order_id": "OD145"}, "source": "v4", "split": "train"}
+{"text": "tamatar ki bag galat jagah ja rahi hai, address change karo abhi", "intent": "change_address", "entities": {"item": "tamatar"}, "source": "v4", "split": "train"}
+{"text": "fresh mart wala order cancel", "intent": "cancel_order", "entities": {"shop": "fresh mart"}, "source": "v4", "split": "train"}
+{"text": "order kaha hai bolte ho aana chahiye tha", "intent": "order_status", "entities": {}, "source": "v4", "split": "train"}
+{"text": "do hafte se wait kar raha hu tshirt ka refund ke liye", "intent": "refund_status", "entities": {"time": "do hafte", "item": "tshirt"}, "source": "v4", "split": "train"}
+{"text": "monday ko toy car ka 2949 rs refund nahi aaya", "intent": "refund_status", "entities": {"time": "monday", "item": "toy car", "amount": "2949 rs"}, "source": "v4", "split": "train"}
+{"text": "sirf 4 mins hua hai, phir bhi insaan se baat karni hai", "intent": "talk_to_human", "entities": {"time": "4 mins"}, "source": "v4", "split": "train"}
+{"text": "ek hafta pehle order kiya tha, ab cancel karna chahta hoon, kya hoga?", "intent": "cancel_order", "entities": {"time": "ek hafta pehle"}, "source": "v4", "split": "train"}
+{"text": "order number ORD-6659 ka cancel option nahi mil raha", "intent": "cancel_order", "entities": {"order_id": "ORD-6659"}, "source": "v4", "split": "train"}
+{"text": "status deliver hai par khatam hi nahin aaya", "intent": "order_status", "entities": {}, "source": "v4", "split": "train"}
+{"text": "paisa gayab ho gaya kya karu", "intent": "payment_failed", "entities": {}, "source": "v4", "split": "train"}
+{"text": "Gupta Kirana se cancel karna hai", "intent": "cancel_order", "entities": {"shop": "Gupta Kirana"}, "source": "v4", "split": "train"}
+{"text": "burger king ke sabzi ke 899 rupees double cut hue", "intent": "payment_failed", "entities": {"shop": "burger king", "item": "sabzi", "amount": "899 rupees"}, "source": "v4", "split": "train"}
+{"text": "tiffin ka cover crack aa gaya 722 rs me", "intent": "damaged_item", "entities": {"item": "tiffin", "amount": "722 rs"}, "source": "v4", "split": "train"}
+{"text": "charger chahiye tha, cricket bat mila, return karo", "intent": "return_item", "entities": {"item": "charger", "received": "cricket bat"}, "source": "v4", "split": "train"}
+{"text": "ek ghanta se wait kar raha hoon, order no OD489 ke liye insaan chahiye", "intent": "talk_to_human", "entities": {"time": "ek ghanta", "order_id": "OD489"}, "source": "v4", "split": "train"}
+{"text": "kal raat se swiggy ki app mein search bar blank reh rha hai", "intent": "app_issue", "entities": {"shop": "swiggy", "time": "kal"}, "source": "v4", "split": "train"}
+{"text": "zepto se sabzi mangayi thi order no ORD-177292. Thodi quantity kam thi.", "intent": "missing_item", "entities": {"item": "sabzi", "shop": "zepto", "order_id": "ORD-177292"}, "source": "v4", "split": "train"}
+{"text": "tiffin wala order cancel karo, paise wapas karo", "intent": "cancel_order", "entities": {"item": "tiffin"}, "source": "v4", "split": "train"}
+{"text": "sunscreen ki jagah kurti aya. isko return karke sahi bhejo.", "intent": "exchange_item", "entities": {"item": "sunscreen", "received": "kurti"}, "source": "v4", "split": "validation"}
+{"text": "I want full refund please", "intent": "refund_request", "entities": {}, "source": "v4", "split": "train"}
+{"text": "476 ka total the. Ek choti si cheez missing the box mein.", "intent": "missing_item", "entities": {"amount": "476"}, "source": "v4", "split": "train"}
+{"text": "Biryani House ka order, discount reflect nahi ho raha", "intent": "coupon_issue", "entities": {"shop": "Biryani House"}, "source": "v4", "split": "train"}
+{"text": "pink saree mangwayi thi Nykaa par white aayi hai", "intent": "wrong_item", "entities": {"item": "pink saree", "received": "white", "shop": "Nykaa"}, "source": "v4", "split": "train"}
+{"text": "Namaste, mere 5143 order me roll khaane ka refund ₹2649 abhi tak nahi aaya", "intent": "refund_status", "entities": {"amount": "₹2649", "order_id": "5143", "item": "roll"}, "source": "v4", "split": "train"}
+{"text": "sunscreen ab tak nahi mila, jaldi karo", "intent": "order_status", "entities": {"item": "sunscreen"}, "source": "v4", "split": "validation"}
+{"text": "bhagwan aadha ghanta ho gya hai order 68529 kaha hai fr", "intent": "order_status", "entities": {"time": "aadha ghanta", "order_id": "68529"}, "source": "v4", "split": "train"}
+{"text": "flipkart se watch aaya hai par screen toduka hai", "intent": "damaged_item", "entities": {"shop": "flipkart", "item": "watch"}, "source": "v4", "split": "train"}
+{"text": "refund karo 5682 ke liye", "intent": "refund_request", "entities": {"order_id": "5682"}, "source": "v4", "split": "train"}
+{"text": "tiffin ke liye order id ORD-36486639 delivered mark hua hai par ghar aaya nahi", "intent": "order_status", "entities": {"item": "tiffin", "order_id": "ORD-36486639"}, "source": "v4", "split": "validation"}
+{"text": "parso payment fail hui par paise nikal gaye", "intent": "payment_failed", "entities": {"time": "parso"}, "source": "v4", "split": "validation"}
+{"text": "order 648 return karo", "intent": "return_item", "entities": {"order_id": "648"}, "source": "v4", "split": "train"}
+{"text": "Ye watch galat hai, isko return karo", "intent": "return_item", "entities": {"item": "watch"}, "source": "v4", "split": "train"}
+{"text": "₹2499 ka refund kahan gaya hai?", "intent": "refund_status", "entities": {"amount": "₹2499"}, "source": "v4", "split": "train"}
+{"text": "order no OD652 kal 15 ghante pehle delivered ho chuka tha par saman nahi aaya", "intent": "order_status", "entities": {"time": "15 ghante", "order_id": "OD652"}, "source": "v4", "split": "train"}
+{"text": "fresh mart se refund chahiye", "intent": "refund_request", "entities": {"shop": "fresh mart"}, "source": "v4", "split": "train"}
+{"text": "meesho se joote liye the, size thoda chhota laga, ek size bada joote chahiye pls", "intent": "exchange_item", "entities": {"item": "joote", "shop": "meesho"}, "source": "v4", "split": "train"}
+{"text": "city electronics se likha hua tha par ye toh kharab hai", "intent": "damaged_item", "entities": {"shop": "city electronics"}, "source": "v4", "split": "train"}
+{"text": "krishna general store ka shirt phat chuka hai", "intent": "damaged_item", "entities": {"shop": "krishna general store", "item": "shirt"}, "source": "v4", "split": "train"}
+{"text": "6 din pehle se intzar hai refund ka", "intent": "refund_status", "entities": {"time": "6 din pehle"}, "source": "v4", "split": "train"}
+{"text": "order no OD7228 ka saman return karo bhai", "intent": "return_item", "entities": {"order_id": "OD7228"}, "source": "v4", "split": "validation"}
+{"text": "order id 281537 refund chahiye 220 rupaye", "intent": "refund_request", "entities": {"order_id": "281537", "amount": "220 rupaye"}, "source": "v4", "split": "train"}
+{"text": "Bot band karo, mujhe kisi insaan se baat karni hai", "intent": "talk_to_human", "entities": {}, "source": "v4", "split": "train"}
+{"text": "app crash ho rha hai", "intent": "app_issue", "entities": {}, "source": "v4", "split": "train"}
+{"text": "order place karte waqt offer lagna chahiye tha par nahi laga", "intent": "coupon_issue", "entities": {}, "source": "v4", "split": "train"}
+{"text": "kya mere refund ke liye aur documents chahiye?", "intent": "refund_status", "entities": {}, "source": "v4", "split": "train"}
+{"text": "daily needs shop se aaya hai ye, packet phata hua hai", "intent": "damaged_item", "entities": {"shop": "daily needs shop"}, "source": "v4", "split": "validation"}
+{"text": "aaj subah nykaa site par image load nahi ho rhi", "intent": "app_issue", "entities": {"shop": "nykaa", "time": "aaj subah"}, "source": "v4", "split": "train"}
+{"text": "ek cheez kam hai", "intent": "missing_item", "entities": {}, "source": "v4", "split": "train"}
+{"text": "green tiffin mangaya tha but box me laal wali bag aayi hai, plz replace karo", "intent": "exchange_item", "entities": {"item": "green tiffin", "received": "laal"}, "source": "v4", "split": "train"}
+{"text": "haldiram ke page par button press karne par kuch nahi hota", "intent": "app_issue", "entities": {"shop": "haldiram"}, "source": "v4", "split": "train"}
+{"text": "kurti order #635 ke liye naya address do, bahut late ho rahi hai", "intent": "change_address", "entities": {"item": "kurti", "order_id": "#635"}, "source": "v4", "split": "train"}
+{"text": "ye item kharab hai", "intent": "damaged_item", "entities": {}, "source": "v4", "split": "train"}
+{"text": "i ordered food but got mouse, please replace or refund", "intent": "exchange_item", "entities": {"item": "food", "received": "mouse"}, "source": "v4", "split": "train"}
+{"text": "yaar ek asli insaan se baat karni hai mujhe", "intent": "talk_to_human", "entities": {}, "source": "v4", "split": "train"}
+{"text": "bhai galat item aaya hai, kya karu?", "intent": "wrong_item", "entities": {}, "source": "v4", "split": "train"}
+{"text": "Punjabi Dhaba ka monsoon offer apply kiya toh error aa jata hai", "intent": "coupon_issue", "entities": {"shop": "Punjabi Dhaba"}, "source": "v4", "split": "train"}
+{"text": "ye cheez kaam nahi kar rahi, return karo.", "intent": "return_item", "entities": {}, "source": "v4", "split": "train"}
+{"text": "4 din se myntra app ka update pending hai", "intent": "app_issue", "entities": {"time": "4 din", "shop": "myntra"}, "source": "v4", "split": "train"}
+{"text": "cheez pasand nahi aayi, return karo.", "intent": "return_item", "entities": {}, "source": "v4", "split": "train"}
+{"text": "i ordered ande but got khana, please replace or refund", "intent": "exchange_item", "entities": {"item": "ande", "received": "khana"}, "source": "v4", "split": "train"}
+{"text": "order number 513 deliver mark hua hai warna?", "intent": "order_status", "entities": {"order_id": "513"}, "source": "v4", "split": "train"}
+{"text": "ajio se dosa order kiya th parso, return karo", "intent": "return_item", "entities": {"item": "dosa", "time": "parso", "shop": "ajio"}, "source": "v4", "split": "train"}
+{"text": "mcdonalds ka page ek ghanta se open nahi ho", "intent": "app_issue", "entities": {"time": "ek ghanta", "shop": "mcdonalds"}, "source": "v4", "split": "train"}
+{"text": "kal aaya tha, size gila hai, return karo", "intent": "return_item", "entities": {"time": "kal"}, "source": "v4", "split": "train"}
+{"text": "blinkit se power bank late ho rha hai", "intent": "order_status", "entities": {"shop": "blinkit", "item": "power bank"}, "source": "v4", "split": "train"}
+{"text": "Paise kab aa jayenge refund me?", "intent": "refund_status", "entities": {}, "source": "v4", "split": "train"}
+{"text": "Krishna General Store me shipping free ka option grey out hai", "intent": "coupon_issue", "entities": {"shop": "Krishna General Store"}, "source": "v4", "split": "train"}
+{"text": "haldiram ki cheez galat aa gayi hai", "intent": "wrong_item", "entities": {"shop": "haldiram"}, "source": "v4", "split": "train"}
+{"text": "bot se baat karna mat karo", "intent": "talk_to_human", "entities": {}, "source": "v4", "split": "train"}
+{"text": "Refund cashback kab account me aayega?", "intent": "refund_status", "entities": {}, "source": "v4", "split": "train"}
+{"text": "order id 9314 ka refund status check kar sakte ho?", "intent": "refund_status", "entities": {"order_id": "9314"}, "source": "v4", "split": "train"}
+{"text": "punjabi dhaba se order number 451323 hua tha. 50 rupaye ki cheez nahi rakhi thi.", "intent": "missing_item", "entities": {"amount": "50 rupaye", "shop": "punjabi dhaba", "order_id": "451323"}, "source": "v4", "split": "train"}
+{"text": "dinner order 552 ka address change karo, wahan koi nahi hai", "intent": "change_address", "entities": {"order_id": "552", "item": "dinner"}, "source": "v4", "split": "train"}
+{"text": "order no OD48999 ka delivery address galat hai thik karo", "intent": "change_address", "entities": {"order_id": "OD48999"}, "source": "v4", "split": "train"}
+{"text": "order id ORD-6371 cancel karo, tamatar galat hai, paise wapas karo", "intent": "cancel_order", "entities": {"order_id": "ORD-6371", "item": "tamatar"}, "source": "v4", "split": "train"}
+{"text": "haldiram cake is spoiled, send new one else refund", "intent": "exchange_item", "entities": {"item": "cake", "shop": "haldiram"}, "source": "v4", "split": "train"}
+{"text": "shoes ke liye address change karna hai, kya karu", "intent": "change_address", "entities": {"item": "shoes"}, "source": "v4", "split": "train"}
+{"text": "cart clear karte hi app band ho ja rhi hai", "intent": "app_issue", "entities": {}, "source": "v4", "split": "train"}
+{"text": "dominos se cricket bat chahiye tha, pizza mila", "intent": "wrong_item", "entities": {"item": "cricket bat", "received": "pizza", "shop": "dominos"}, "source": "v4", "split": "train"}
+{"text": "refund krdo", "intent": "refund_request", "entities": {}, "source": "v4", "split": "validation"}
+{"text": "delivery address change kro order ORD-1349", "intent": "change_address", "entities": {"order_id": "ORD-1349"}, "source": "v4", "split": "validation"}
+{"text": "subah thali ke liye pay kiya par popup aata raha", "intent": "payment_failed", "entities": {"time": "subah", "item": "thali"}, "source": "v4", "split": "train"}
+{"text": "#52198957 ke baare mein koi real person baat kare", "intent": "talk_to_human", "entities": {"order_id": "#52198957"}, "source": "v4", "split": "train"}
+{"text": "OD549414 me colour galat aya. switch karo.", "intent": "exchange_item", "entities": {"order_id": "OD549414"}, "source": "v4", "split": "train"}
+{"text": "913 rupaye wala cheez aaya hai kharab hua hua", "intent": "damaged_item", "entities": {"amount": "913 rupaye"}, "source": "v4", "split": "train"}
+{"text": "amazon se pink tshirt mangi thi, black aya. replace karo bhai.", "intent": "exchange_item", "entities": {"shop": "amazon", "item": "pink tshirt", "received": "black"}, "source": "v4", "split": "train"}
+{"text": "bigbasket wala chalta hua order kaha", "intent": "order_status", "entities": {"shop": "bigbasket"}, "source": "v4", "split": "train"}
+{"text": "order #345 ki lipstick return approved nahi ho raha seller side se, kya issue hai?", "intent": "return_item", "entities": {"order_id": "#345", "item": "lipstick"}, "source": "v4", "split": "train"}
+{"text": "do ghante se stick hua hoon, order number 142849 me human help chahiye", "intent": "talk_to_human", "entities": {"order_id": "142849", "time": "do ghante"}, "source": "v4", "split": "train"}
+{"text": "do ghante se app freeze", "intent": "app_issue", "entities": {"time": "do ghante"}, "source": "v4", "split": "train"}
+{"text": "food ke liye aaj subah payment kardi par bill nahi bana", "intent": "payment_failed", "entities": {"item": "food", "time": "aaj subah"}, "source": "v4", "split": "train"}
+{"text": "aaj subah punjabi dhaba se mangaya tha abhi tak nahi mila", "intent": "order_status", "entities": {"time": "aaj subah", "shop": "punjabi dhaba"}, "source": "v4", "split": "validation"}
+{"text": "monday ko jo order tha wo cancel karo, paise wapas chahiye", "intent": "cancel_order", "entities": {"time": "monday"}, "source": "v4", "split": "validation"}
+{"text": "refund status check karo please", "intent": "refund_status", "entities": {}, "source": "v4", "split": "train"}
+{"text": "Order number ORD-444245 fruits ke liye refund chahiye.", "intent": "refund_request", "entities": {"order_id": "ORD-444245", "item": "fruits"}, "source": "v4", "split": "train"}
+{"text": "15 min se phone hai, koi utha nahi raha", "intent": "talk_to_human", "entities": {"time": "15 min"}, "source": "v4", "split": "train"}
+{"text": "10 min se Daily Needs Shop ki app slow hai", "intent": "app_issue", "entities": {"time": "10 min", "shop": "Daily Needs Shop"}, "source": "v4", "split": "validation"}
+{"text": "fruits order kiya tha, food aaya hai", "intent": "wrong_item", "entities": {"item": "fruits", "received": "food"}, "source": "v4", "split": "train"}
+{"text": "doodh order ka refund rs 416 nahi mila abhi tak", "intent": "refund_status", "entities": {"item": "doodh", "amount": "rs 416"}, "source": "v4", "split": "train"}
+{"text": "item is not good, please replace or refund", "intent": "exchange_item", "entities": {}, "source": "v4", "split": "validation"}
+{"text": "kaala bedsheet mangaya tha par blue aa gayi, replace kar do please", "intent": "exchange_item", "entities": {"item": "kaala bedsheet", "received": "blue"}, "source": "v4", "split": "train"}
+{"text": "895 rupaye dinner ke liye refund do", "intent": "refund_request", "entities": {"amount": "895 rupaye", "item": "dinner"}, "source": "v4", "split": "train"}
+{"text": "parso se hi problem chal rahi hai, koi asla insaan se baat karo", "intent": "talk_to_human", "entities": {"time": "parso"}, "source": "v4", "split": "train"}
+{"text": "UPI se kar diya tha lekin jayda koi detail nahi", "intent": "payment_failed", "entities": {}, "source": "v4", "split": "train"}
+{"text": "breakfast items ka refund pending hai kya?", "intent": "refund_status", "entities": {"item": "breakfast"}, "source": "v4", "split": "train"}
+{"text": "sabzi kahan hai ab bhi nahi mila", "intent": "order_status", "entities": {"item": "sabzi"}, "source": "v4", "split": "train"}
+{"text": "subah se Kapoor Shoes ka page load nahi ho raha hai please check karo", "intent": "app_issue", "entities": {"time": "subah", "shop": "Kapoor Shoes"}, "source": "v4", "split": "train"}
+{"text": "order number OD252458 ka address shift karna hai", "intent": "change_address", "entities": {"order_id": "OD252458"}, "source": "v4", "split": "train"}
+{"text": "shoes ka address change karo order no OD32986", "intent": "change_address", "entities": {"item": "shoes", "order_id": "OD32986"}, "source": "v4", "split": "validation"}
+{"text": "nykaa se liya shampoo, return karna hai.", "intent": "return_item", "entities": {"shop": "nykaa", "item": "shampoo"}, "source": "v4", "split": "train"}
+{"text": "10 minute se burger king ka page load nahi ho rha", "intent": "app_issue", "entities": {"time": "10 minute", "shop": "burger king"}, "source": "v4", "split": "train"}
+{"text": "wishlist mei chezein add hote hi gayab ho jati hain", "intent": "app_issue", "entities": {}, "source": "v4", "split": "train"}
+{"text": "749 rupees wala item nahi chahiye, refund do", "intent": "refund_request", "entities": {"amount": "749 rupees"}, "source": "v4", "split": "train"}
+{"text": "bigbasket pe 15 days se payment issue aa raha hai", "intent": "payment_failed", "entities": {"shop": "bigbasket", "time": "15 days"}, "source": "v4", "split": "train"}
+{"text": "Customer care is not picking up subah, I want human help for order id ORD-151", "intent": "talk_to_human", "entities": {"time": "subah", "order_id": "ORD-151"}, "source": "v4", "split": "train"}
+{"text": "order 7611 books are damaged, please replace or refund", "intent": "exchange_item", "entities": {"order_id": "7611", "item": "books"}, "source": "v4", "split": "train"}
+{"text": "Krishna General Store ki search me result na aa raha", "intent": "app_issue", "entities": {"shop": "Krishna General Store"}, "source": "v4", "split": "train"}
+{"text": "order 554 me power bank ka item chala gaya, address fix karo", "intent": "change_address", "entities": {"order_id": "554", "item": "power bank"}, "source": "v4", "split": "train"}
+{"text": "spice garden ka order form dedh ghanta se submit nahi ho", "intent": "app_issue", "entities": {"time": "dedh ghanta", "shop": "spice garden"}, "source": "v4", "split": "validation"}
+{"text": "burger king ka code galat type kiya tha par sahi se bhi work nahi", "intent": "coupon_issue", "entities": {"shop": "burger king"}, "source": "v4", "split": "train"}
+{"text": "zomato pe 899 rs ka facewash mila hua thanda aur watery tha", "intent": "damaged_item", "entities": {"item": "facewash", "amount": "899 rs", "shop": "zomato"}, "source": "v4", "split": "train"}
+{"text": "order 632 ke baare me kisi se baat kar sakte ho?", "intent": "talk_to_human", "entities": {"order_id": "632"}, "source": "v4", "split": "train"}
+{"text": "meesho pe image dekhne ka option chala gya kya", "intent": "app_issue", "entities": {"shop": "meesho"}, "source": "v4", "split": "train"}
+{"text": "royal bakery ka saman 45 min se ruk hai kidhar hai", "intent": "order_status", "entities": {"shop": "royal bakery", "time": "45 min"}, "source": "v4", "split": "train"}
+{"text": "laal saree order ki thi lekin blue chali aayi, annapurna sweets se kya hua", "intent": "wrong_item", "entities": {"item": "laal saree", "received": "blue", "shop": "annapurna sweets"}, "source": "v4", "split": "train"}
+{"text": "2849 rupees wale pizza ka refund chahiye", "intent": "refund_request", "entities": {"amount": "2849 rupees", "item": "pizza"}, "source": "v4", "split": "train"}
+{"text": "mere purane ghar pe mat bhejo please", "intent": "change_address", "entities": {}, "source": "v4", "split": "train"}
+{"text": "order 64251788 bottle chahiye thi laptop bag mil gayi", "intent": "wrong_item", "entities": {"order_id": "64251788", "item": "bottle", "received": "laptop bag"}, "source": "v4", "split": "train"}
+{"text": "daily needs shop ki app crash ho gya hai", "intent": "app_issue", "entities": {"shop": "daily needs shop"}, "source": "v4", "split": "train"}
+{"text": "watch ki jagah dosa aa gaya? order id 257 pe return karo please, itna nonsense nahi karna", "intent": "return_item", "entities": {"item": "watch", "received": "dosa", "order_id": "257"}, "source": "v4", "split": "validation"}
+{"text": "96426393 ke baare mein 20 min se baich raha hoon, insaan bhejo", "intent": "talk_to_human", "entities": {"time": "20 min", "order_id": "96426393"}, "source": "v4", "split": "train"}
+{"text": "item bad hai, return process karo.", "intent": "return_item", "entities": {}, "source": "v4", "split": "train"}
+{"text": "earphones 682 rupaye ke the, bilkul kharab nikle", "intent": "damaged_item", "entities": {"item": "earphones", "amount": "682 rupaye"}, "source": "v4", "split": "train"}
+{"text": "phone cover color galat hai, naya bhejo", "intent": "exchange_item", "entities": {"item": "phone cover"}, "source": "v4", "split": "train"}
+{"text": "monday ko aaya tha, return karna hai.", "intent": "return_item", "entities": {"time": "monday"}, "source": "v4", "split": "train"}
+{"text": "ande ke powder ke liye cancel karna hai", "intent": "cancel_order", "entities": {"item": "ande"}, "source": "v4", "split": "train"}
+{"text": "keyboard box mein tha par cd nahi", "intent": "missing_item", "entities": {"item": "keyboard"}, "source": "v4", "split": "train"}
+{"text": "toy car ₹1649 refund kal se pending hai bhai", "intent": "refund_status", "entities": {"amount": "₹1649", "item": "toy car", "time": "kal"}, "source": "v4", "split": "train"}
+{"text": "Please stop bot, I want to speak to a real person", "intent": "talk_to_human", "entities": {}, "source": "v4", "split": "train"}
+{"text": "order id OD464 ka rs 2199 refund karein", "intent": "refund_request", "entities": {"order_id": "OD464", "amount": "rs 2199"}, "source": "v4", "split": "train"}
+{"text": "order number 1211 ke liye refund do", "intent": "refund_request", "entities": {"order_id": "1211"}, "source": "v4", "split": "train"}
+{"text": "ek hafta se order kaha hai", "intent": "order_status", "entities": {"time": "ek hafta"}, "source": "v4", "split": "train"}
+{"text": "Royal Bakery ki category khulte hi app band ho jata", "intent": "app_issue", "entities": {"shop": "Royal Bakery"}, "source": "v4", "split": "train"}
+{"text": "breakfast wale order me location chalna ki nahi hui thi, update karo", "intent": "change_address", "entities": {"item": "breakfast"}, "source": "v4", "split": "train"}
+{"text": "delivery bhai kha hai?", "intent": "order_status", "entities": {}, "source": "v4", "split": "train"}
+{"text": "1899 rupees wale dudh order no 337193 ka paisa wapas do", "intent": "refund_request", "entities": {"amount": "1899 rupees", "item": "dudh", "order_id": "337193"}, "source": "v4", "split": "train"}
+{"text": "bigbasket pe mko koi offer dikha nahi raha naye customer ko", "intent": "coupon_issue", "entities": {"shop": "bigbasket"}, "source": "v4", "split": "train"}
+{"text": "item kharab hai, please replace karo warna refund chahiye", "intent": "exchange_item", "entities": {}, "source": "v4", "split": "train"}
+{"text": "rs 2249 ka refund do jaldi", "intent": "refund_request", "entities": {"amount": "rs 2249"}, "source": "v4", "split": "train"}
+{"text": "momos thanda hai, naye do", "intent": "exchange_item", "entities": {"item": "momos"}, "source": "v4", "split": "train"}
+{"text": "kapoor shoes ka flat 50 off code reject ho gaya hain", "intent": "coupon_issue", "entities": {"shop": "kapoor shoes"}, "source": "v4", "split": "train"}
+{"text": "biryani ke liye 15 min se payment page hang ho raha hai paise kat rahe hain order nahi bana", "intent": "payment_failed", "entities": {"item": "biryani", "time": "15 min"}, "source": "v4", "split": "train"}
+{"text": "abhi tak ₹365 na miliya", "intent": "refund_status", "entities": {"amount": "₹365"}, "source": "v4", "split": "train"}
+{"text": "4 days se mere ghar par payment confirm nahi hua", "intent": "payment_failed", "entities": {"time": "4 days"}, "source": "v4", "split": "train"}
+{"text": "Maine phone order kiya tha par earphones aaya hai, isko return karna hai", "intent": "return_item", "entities": {"item": "phone", "received": "earphones"}, "source": "v4", "split": "train"}
+{"text": "2499 rupaye wala facewash ka dabba toduka hai", "intent": "damaged_item", "entities": {"amount": "2499 rupaye", "item": "facewash"}, "source": "v4", "split": "train"}
+{"text": "biryani 422 rs ka packet phat chuka tha andar", "intent": "damaged_item", "entities": {"item": "biryani", "amount": "422 rs"}, "source": "v4", "split": "train"}
+{"text": "maine kapoor shoes se order kiya tha 2349 rupaye cut hue par order place nahi hua hai", "intent": "payment_failed", "entities": {"shop": "kapoor shoes", "amount": "2349 rupaye"}, "source": "v4", "split": "validation"}
+{"text": "status delivered dikha raha hai par ghar tak kuch nahi pahuncha, kya hua?", "intent": "order_status", "entities": {}, "source": "v4", "split": "train"}
+{"text": "kal raat a one shop pe login pura nahi hua", "intent": "app_issue", "entities": {"time": "kal raat", "shop": "a one shop"}, "source": "v4", "split": "train"}
+{"text": "order no 18895961 me power bank aana chahiye, address galat tha, fix karo", "intent": "change_address", "entities": {"order_id": "18895961", "item": "power bank"}, "source": "v4", "split": "train"}
+{"text": "bottle ke order pe paisa kat gaya lekin kuch nahi mil raha", "intent": "payment_failed", "entities": {"item": "bottle"}, "source": "v4", "split": "train"}
+{"text": "30 minute se blinkit ka map freeze hai", "intent": "app_issue", "entities": {"time": "30 minute", "shop": "blinkit"}, "source": "v4", "split": "train"}
+{"text": "cricket bat bhej rahe ho? address change karna hai", "intent": "change_address", "entities": {"item": "cricket bat"}, "source": "v4", "split": "train"}
+{"text": "kal raat ki khaana order 776 aaj bhi nahi aaya, kya hua?", "intent": "order_status", "entities": {"time": "kal raat", "item": "khaana", "order_id": "776"}, "source": "v4", "split": "train"}
+{"text": "mcdonalds ke coupon apply nahi ho rha kya issue hai?", "intent": "coupon_issue", "entities": {"shop": "mcdonalds"}, "source": "v4", "split": "train"}
+{"text": "order number 162 kaha hai bol", "intent": "order_status", "entities": {"order_id": "162"}, "source": "v4", "split": "train"}
+{"text": "bedsheet order id #211 ka address theek karo, urgent hai", "intent": "change_address", "entities": {"item": "bedsheet", "order_id": "#211"}, "source": "v4", "split": "train"}
+{"text": "Sharma Store me 50% off offer show nahi kar rha please check karo", "intent": "coupon_issue", "entities": {"shop": "Sharma Store"}, "source": "v4", "split": "train"}
+{"text": "Zepto se 45 hours se pending hai mera payment", "intent": "payment_failed", "entities": {"shop": "Zepto", "time": "45 hours"}, "source": "v4", "split": "train"}
+{"text": "tiffin bahut der ho rahi, address theek karo", "intent": "change_address", "entities": {"item": "tiffin"}, "source": "v4", "split": "train"}
+{"text": "thali aayi par kuch nahi mila", "intent": "missing_item", "entities": {"item": "thali"}, "source": "v4", "split": "train"}
+{"text": "Mujhe ye cheez nahi chahiye, kya aap ek naya item bhej denge?", "intent": "exchange_item", "entities": {}, "source": "v4", "split": "train"}
+{"text": "blinkit app 5 din se install hi nahi ho rhi", "intent": "app_issue", "entities": {"shop": "blinkit", "time": "5 din"}, "source": "v4", "split": "train"}
+{"text": "ek hafta pehle order 872263 ka refund pending hai", "intent": "refund_status", "entities": {"time": "ek hafta pehle", "order_id": "872263"}, "source": "v4", "split": "train"}
+{"text": "momos ki jagah atta mile tha, order no ORD-37418729", "intent": "wrong_item", "entities": {"item": "momos", "received": "atta", "order_id": "ORD-37418729"}, "source": "v4", "split": "train"}
+{"text": "sharma store se #588 order kiya tha par galat saman aaya hai", "intent": "wrong_item", "entities": {"shop": "sharma store", "order_id": "#588"}, "source": "v4", "split": "train"}
+{"text": "subah se search bar kaam nahi kar rha", "intent": "app_issue", "entities": {"time": "subah"}, "source": "v4", "split": "validation"}
+{"text": "Myntra pe dedh ghanta se payment loading screen pe hai", "intent": "payment_failed", "entities": {"time": "dedh ghanta", "shop": "Myntra"}, "source": "v4", "split": "train"}
+{"text": "food items ke saath beauty product chala gaya, cancel karo", "intent": "cancel_order", "entities": {"item": "food"}, "source": "v4", "split": "train"}
+{"text": "aadha ghanta se wait kar raha hoon, order number 275231 ke liye insaan chahiye", "intent": "talk_to_human", "entities": {"time": "aadha ghanta", "order_id": "275231"}, "source": "v4", "split": "train"}
+{"text": "Mera ₹2949 wala refund kyun nahi aa raha?", "intent": "refund_status", "entities": {"amount": "₹2949"}, "source": "v4", "split": "train"}
+{"text": "Mujhe kisi asli person se baat karni hai", "intent": "talk_to_human", "entities": {}, "source": "v4", "split": "train"}
+{"text": "biryani order kiya par paisa kat gaya", "intent": "payment_failed", "entities": {"item": "biryani"}, "source": "v4", "split": "train"}
+{"text": "daily needs shop pe 20 minute se login error aa rha", "intent": "app_issue", "entities": {"time": "20 minute", "shop": "daily needs shop"}, "source": "v4", "split": "train"}
+{"text": "ek ghanta se spice garden ka cart blank hai refresh bhi nahi ho rha", "intent": "app_issue", "entities": {"time": "ek ghanta", "shop": "spice garden"}, "source": "v4", "split": "train"}
+{"text": "Style Point ka diya gaya naya user coupon invalid dikh raha hai", "intent": "coupon_issue", "entities": {"shop": "Style Point"}, "source": "v4", "split": "train"}
+{"text": "please mujhe kisi real insaan se connect karo", "intent": "talk_to_human", "entities": {}, "source": "v4", "split": "train"}
+{"text": "20 mins se payment screen pe atka hua hu", "intent": "payment_failed", "entities": {"time": "20 mins"}, "source": "v4", "split": "train"}
+{"text": "kal subah se app crash ho rha hai", "intent": "app_issue", "entities": {"time": "kal"}, "source": "v4", "split": "train"}
+{"text": "chai mangi thi, watch aa gayi hai", "intent": "wrong_item", "entities": {"item": "chai", "received": "watch"}, "source": "v4", "split": "train"}
+{"text": "5 din ho gaye 588 rupaye nahi aaye order no 83225", "intent": "refund_status", "entities": {"time": "5 din", "amount": "588 rupaye", "order_id": "83225"}, "source": "v4", "split": "train"}
+{"text": "royal bakery pe coupon lagaya, par amount mein farak nahi aaya", "intent": "coupon_issue", "entities": {"shop": "royal bakery"}, "source": "v4", "split": "validation"}
+{"text": "toy car ke 516 rupees Krishna General Store se kat gaye", "intent": "payment_failed", "entities": {"amount": "516 rupees", "shop": "Krishna General Store", "item": "toy car"}, "source": "v4", "split": "train"}
+{"text": "order 54743 fruits ke 877 ka refund karo", "intent": "refund_request", "entities": {"amount": "877", "item": "fruits", "order_id": "54743"}, "source": "v4", "split": "train"}
+{"text": "parso order 584 ka paisa wapas nahi aaya", "intent": "refund_status", "entities": {"time": "parso", "order_id": "584"}, "source": "v4", "split": "validation"}
+{"text": "OD226 ka paisa wapas chahiye", "intent": "refund_request", "entities": {"order_id": "OD226"}, "source": "v4", "split": "train"}
+{"text": "annapurna sweets ka festival offer balance me dikh nahi rha", "intent": "coupon_issue", "entities": {"shop": "annapurna sweets"}, "source": "v4", "split": "train"}
+{"text": "order 57164544 me flat no galti se 402 chahiye 412 kar do", "intent": "change_address", "entities": {"order_id": "57164544"}, "source": "v4", "split": "train"}
+{"text": "parso ki application tha, kya cancel ho payega?", "intent": "cancel_order", "entities": {"time": "parso"}, "source": "v4", "split": "train"}
+{"text": "zepto se 1749 rupees refund karo", "intent": "refund_request", "entities": {"amount": "1749 rupees", "shop": "zepto"}, "source": "v4", "split": "train"}
+{"text": "order id OD289 me watch ke liye address change karo", "intent": "change_address", "entities": {"order_id": "OD289", "item": "watch"}, "source": "v4", "split": "train"}
+{"text": "order no ORD-825926 me kuch missing hai", "intent": "missing_item", "entities": {"order_id": "ORD-825926"}, "source": "v4", "split": "train"}
+{"text": "Kapoor Shoes se order 596271 sabzi chahiye thi earphones mile", "intent": "wrong_item", "entities": {"order_id": "596271", "item": "sabzi", "received": "earphones", "shop": "Kapoor Shoes"}, "source": "v4", "split": "train"}
+{"text": "mera refund kahan hai batao", "intent": "refund_status", "entities": {}, "source": "v4", "split": "train"}
+{"text": "Spice Garden se chips mangwaye the par shirt mile hain", "intent": "wrong_item", "entities": {"item": "chips", "received": "shirt", "shop": "Spice Garden"}, "source": "v4", "split": "train"}
+{"text": "kal ki delivery abhi tak nahi aayi", "intent": "order_status", "entities": {"time": "kal"}, "source": "v4", "split": "train"}
+{"text": "aaj subah payment hui par order confirm nahi hua hai", "intent": "payment_failed", "entities": {"time": "aaj subah"}, "source": "v4", "split": "train"}
+{"text": "ek ghanta se yahi loop chal raha hai, order no ORD-39817683 ke liye human chahiye", "intent": "talk_to_human", "entities": {"order_id": "ORD-39817683", "time": "ek ghanta"}, "source": "v4", "split": "validation"}
+{"text": "zomato se laptop bag liya tha 1199 rupaye, bahut jhaga hua hai", "intent": "damaged_item", "entities": {"item": "laptop bag", "shop": "zomato", "amount": "1199 rupaye"}, "source": "v4", "split": "train"}
+{"text": "Krishna General Store se ande ka order cancel karo, refund dena", "intent": "cancel_order", "entities": {"shop": "Krishna General Store", "item": "ande"}, "source": "v4", "split": "train"}
+{"text": "plz cancel karo aur paise wapas karo", "intent": "cancel_order", "entities": {}, "source": "v4", "split": "train"}
+{"text": "order 265925 aadha ghanta se late hai", "intent": "order_status", "entities": {"order_id": "265925", "time": "aadha ghanta"}, "source": "v4", "split": "train"}
+{"text": "power bank ka order hua tha, delivery address update karo", "intent": "change_address", "entities": {"item": "power bank"}, "source": "v4", "split": "train"}
+{"text": "Zomato pe chappal order kiya tha, bedsheet aaya hai", "intent": "wrong_item", "entities": {"shop": "Zomato", "item": "chappal", "received": "bedsheet"}, "source": "v4", "split": "train"}
+{"text": "6 days se wait kar raha hu rs 2949", "intent": "refund_status", "entities": {"time": "6 days", "amount": "rs 2949"}, "source": "v4", "split": "validation"}
+{"text": "checkout button ghoomta hai par aage nahi badhta", "intent": "app_issue", "entities": {}, "source": "v4", "split": "train"}
+{"text": "₹2949 ki lipstick ke liye payment karo to error aaya but balance minus ho chuka hai", "intent": "payment_failed", "entities": {"amount": "₹2949", "item": "lipstick"}, "source": "v4", "split": "train"}
+{"text": "maine chai order ki thi par lunch aa gaya hai", "intent": "wrong_item", "entities": {"item": "chai", "received": "lunch"}, "source": "v4", "split": "train"}
+{"text": "Amazon par 500 off nahi dikh raha", "intent": "coupon_issue", "entities": {"shop": "Amazon"}, "source": "v4", "split": "train"}
+{"text": "aadha ghanta se payment page reload ho raha hai order complete nahi ho raha", "intent": "payment_failed", "entities": {"time": "aadha ghanta"}, "source": "v4", "split": "train"}
+{"text": "biryani order kiya par wallet se paise gaye", "intent": "payment_failed", "entities": {"item": "biryani"}, "source": "v4", "split": "train"}
+{"text": "ek hafta se wait kar raha hoon spice garden ka return approve karo", "intent": "return_item", "entities": {"time": "ek hafta", "shop": "spice garden"}, "source": "v4", "split": "train"}
+{"text": "amazon se bottle 1349 rs ki li, muh khol hi nahi raha", "intent": "damaged_item", "entities": {"shop": "amazon", "amount": "1349 rs", "item": "bottle"}, "source": "v4", "split": "train"}
+{"text": "ajio ki cart blank aa rhi", "intent": "app_issue", "entities": {"shop": "ajio"}, "source": "v4", "split": "train"}
+{"text": "order no OD32135145 address update karna hai yaar", "intent": "change_address", "entities": {"order_id": "OD32135145"}, "source": "v4", "split": "train"}
+{"text": "mixer ka color galat hai, order number OD47197792 me replace karo", "intent": "exchange_item", "entities": {"item": "mixer", "order_id": "OD47197792"}, "source": "v4", "split": "train"}
+{"text": "balaji medical se tshirt lat me hai kya", "intent": "order_status", "entities": {"shop": "balaji medical", "item": "tshirt"}, "source": "v4", "split": "train"}
+{"text": "swiggy ka free delivery wala offer kaam kiya nahi abhi", "intent": "coupon_issue", "entities": {"shop": "swiggy"}, "source": "v4", "split": "train"}
+{"text": "ek hafta ho chuka hai login page khul nahi rha", "intent": "app_issue", "entities": {"time": "ek hafta"}, "source": "v4", "split": "train"}
+{"text": "delivery address edit karna hai kya karu", "intent": "change_address", "entities": {}, "source": "v4", "split": "train"}
+{"text": "6891 status delivered hai par kapoor shoes se sabzi abhi tak nahi mili", "intent": "order_status", "entities": {"order_id": "6891", "item": "sabzi", "shop": "kapoor shoes"}, "source": "v4", "split": "train"}
+{"text": "box kholne par ek cheez missing hai, kya karu?", "intent": "missing_item", "entities": {}, "source": "v4", "split": "train"}
+{"text": "white mouse chahiye tha, black aa gayi. please replace karo", "intent": "exchange_item", "entities": {"item": "white mouse", "received": "black"}, "source": "v4", "split": "train"}
+{"text": "A One Shop ka order galti se hua tha, cancel karo", "intent": "cancel_order", "entities": {"shop": "A One Shop"}, "source": "v4", "split": "train"}
+{"text": "maine 3113 order kiya tha, please ek real human se connect karo", "intent": "talk_to_human", "entities": {"order_id": "3113"}, "source": "v4", "split": "validation"}
+{"text": "mcdonalds se order kiya tha but coupon apply nahi ho raha, kya karu?", "intent": "coupon_issue", "entities": {"shop": "mcdonalds"}, "source": "v4", "split": "train"}
+{"text": "Amazon par 831 number ka order cancel karne ke liye kya karna hai?", "intent": "cancel_order", "entities": {"shop": "Amazon", "order_id": "831"}, "source": "v4", "split": "train"}
+{"text": "khana mangaya tha par address galat liya hai, sahi karna hai", "intent": "change_address", "entities": {"item": "khana"}, "source": "v4", "split": "train"}
+{"text": "maine 30 days tak wait kiya, ab insaan se baat karouna hai", "intent": "talk_to_human", "entities": {"time": "30 days"}, "source": "v4", "split": "train"}
+{"text": "ajio pe deliver diya hai ye, kahan hai meri cheez?", "intent": "order_status", "entities": {"shop": "ajio"}, "source": "v4", "split": "train"}
+{"text": "city electronics ki sale ka offer jaldi se lagao please", "intent": "coupon_issue", "entities": {"shop": "city electronics"}, "source": "v4", "split": "train"}
+{"text": "gupta kirana ke order form mein 4 min se same error aa raha hai", "intent": "app_issue", "entities": {"shop": "gupta kirana", "time": "4 min"}, "source": "v4", "split": "train"}
+{"text": "burger king ke rs 530 10 min pehle kat gaye", "intent": "payment_failed", "entities": {"time": "10 min", "shop": "burger king", "amount": "rs 530"}, "source": "v4", "split": "train"}
+{"text": "monday ka order cancel karo", "intent": "cancel_order", "entities": {"time": "monday"}, "source": "v4", "split": "train"}
+{"text": "keyboard ka order tha, delivery person ko naye address bhejo", "intent": "change_address", "entities": {"item": "keyboard"}, "source": "v4", "split": "train"}
+{"text": "keyboard dabar khali pad gaya hai", "intent": "missing_item", "entities": {"item": "keyboard"}, "source": "v4", "split": "validation"}
+{"text": "annapurna sweets se saman adha hai", "intent": "missing_item", "entities": {"shop": "annapurna sweets"}, "source": "v4", "split": "train"}
+{"text": "6 din se wait karo raha hoon, pehle order cancel karo phir refund karo", "intent": "cancel_order", "entities": {"time": "6 din"}, "source": "v4", "split": "validation"}
+{"text": "Kya koi insaan hai? order #744 ka kaam dekho", "intent": "talk_to_human", "entities": {"order_id": "#744"}, "source": "v4", "split": "train"}
+{"text": "phone case wala sachet khola to andar ka powder ekdum gaadha hua tha", "intent": "damaged_item", "entities": {"item": "phone"}, "source": "v4", "split": "train"}
+{"text": "ek hafta pehle dudh ka refund maanga tha", "intent": "refund_status", "entities": {"item": "dudh", "time": "ek hafta pehle"}, "source": "v4", "split": "train"}
+{"text": "ye cheez toot hui hai", "intent": "damaged_item", "entities": {}, "source": "v4", "split": "train"}
+{"text": "phone pe address ghol gaya, order number 54168741 me change karo", "intent": "change_address", "entities": {"item": "phone", "order_id": "54168741"}, "source": "v4", "split": "train"}
+{"text": "swiggy pe dinner cancel karna hai", "intent": "cancel_order", "entities": {"item": "dinner", "shop": "swiggy"}, "source": "v4", "split": "train"}
+{"text": "Lagta hai refund process slow hai aapka", "intent": "refund_status", "entities": {}, "source": "v4", "split": "train"}
+{"text": "order number #3862 deliver tha abhi bhi nahi mila", "intent": "order_status", "entities": {"order_id": "#3862"}, "source": "v4", "split": "train"}
+{"text": "laptop bag order no #294934, ye galat hai, cancel karo", "intent": "cancel_order", "entities": {"item": "laptop bag", "order_id": "#294934"}, "source": "v4", "split": "train"}
+{"text": "dominos ka birthday coupon nahi mil raha account me, kya hua?", "intent": "coupon_issue", "entities": {"shop": "dominos"}, "source": "v4", "split": "train"}
+{"text": "page white reh gya hai", "intent": "app_issue", "entities": {}, "source": "v4", "split": "train"}
+{"text": "aadha ghanta se Sharma Store ka page blank dikha rha hai", "intent": "app_issue", "entities": {"shop": "Sharma Store", "time": "aadha ghanta"}, "source": "v4", "split": "train"}
+{"text": "burger king me flat discount apply nahi ho raha checkout pe", "intent": "coupon_issue", "entities": {"shop": "burger king"}, "source": "v4", "split": "train"}
+{"text": "rs 588 ka paise kab", "intent": "refund_status", "entities": {"amount": "rs 588"}, "source": "v4", "split": "train"}
+{"text": "Bhai maine earphones order kiye the par delivery ke packet me bread aya hai, pls replace kar do", "intent": "exchange_item", "entities": {"item": "earphones", "received": "bread"}, "source": "v4", "split": "train"}
+{"text": "bhai app crash ho gya tha just 4 min pehle jab maine Annapurna Sweets select kiya tha", "intent": "app_issue", "entities": {"shop": "Annapurna Sweets", "time": "4 min"}, "source": "v4", "split": "train"}
+{"text": "balaji medical se order number 8532 cancel karo abhi", "intent": "cancel_order", "entities": {"shop": "balaji medical", "order_id": "8532"}, "source": "v4", "split": "train"}
+{"text": "monday ka order no #782 cancel karna hai, please help karo", "intent": "cancel_order", "entities": {"time": "monday", "order_id": "#782"}, "source": "v4", "split": "train"}
+{"text": "burger king se cake mangaya tha abhi tak nahi aaya", "intent": "order_status", "entities": {"shop": "burger king", "item": "cake"}, "source": "v4", "split": "train"}
+{"text": "zomato pe aaj subah se logout issue tha", "intent": "app_issue", "entities": {"time": "aaj subah", "shop": "zomato"}, "source": "v4", "split": "train"}
+{"text": "return karo please", "intent": "return_item", "entities": {}, "source": "v4", "split": "train"}
+{"text": "mcdonalds ke liye naya coupon chahiye purana expire ho gya tha", "intent": "coupon_issue", "entities": {"shop": "mcdonalds"}, "source": "v4", "split": "train"}
+{"text": "isko wapas karna hai", "intent": "return_item", "entities": {}, "source": "v4", "split": "train"}
+{"text": "order 389 cancel karna hai, galti se diya tha", "intent": "cancel_order", "entities": {"order_id": "389"}, "source": "v4", "split": "train"}
+{"text": "6 minute se Annapurna Sweets ki site hang hai", "intent": "app_issue", "entities": {"time": "6 minute", "shop": "Annapurna Sweets"}, "source": "v4", "split": "train"}
+{"text": "Order id OD483 check karo, ek cheez ki kami hai delivery mein.", "intent": "missing_item", "entities": {"order_id": "OD483"}, "source": "v4", "split": "train"}
+{"text": "ek hafta ho gaya lamp ke liye, cancel karo", "intent": "cancel_order", "entities": {"time": "ek hafta", "item": "lamp"}, "source": "v4", "split": "train"}
+{"text": "refund chahiye, phone cover toot gaya", "intent": "refund_request", "entities": {"item": "phone cover"}, "source": "v4", "split": "train"}
+{"text": "nykaa app pe coupon add kiya hai par amount same hi hai", "intent": "coupon_issue", "entities": {"shop": "nykaa"}, "source": "v4", "split": "train"}
+{"text": "power bank wale order 579 ka refund check karo", "intent": "refund_status", "entities": {"item": "power bank", "order_id": "579"}, "source": "v4", "split": "train"}
+{"text": "meesho se blue shirt chahiye thi, pink aaya hai", "intent": "wrong_item", "entities": {"item": "blue shirt", "received": "pink", "shop": "meesho"}, "source": "v4", "split": "train"}
+{"text": "dominos se 1049 rs refund karo ORD-769948", "intent": "refund_request", "entities": {"amount": "1049 rs", "order_id": "ORD-769948", "shop": "dominos"}, "source": "v4", "split": "train"}
+{"text": "aaj subah se notification bhi aa rha nahi", "intent": "app_issue", "entities": {"time": "aaj subah"}, "source": "v4", "split": "train"}
+{"text": "coupon lagaya par paisa nahi kata", "intent": "coupon_issue", "entities": {}, "source": "v4", "split": "train"}
+{"text": "photo load nahi ho rhi", "intent": "app_issue", "entities": {}, "source": "v4", "split": "train"}
+{"text": "10 tareekh ki pizza order cancel karni hai pls", "intent": "cancel_order", "entities": {"time": "10 tareekh", "item": "pizza"}, "source": "v4", "split": "train"}
+{"text": "yaar flat number galat tha, theek kar do", "intent": "change_address", "entities": {}, "source": "v4", "split": "train"}
+{"text": "kaala tshirt liya tha lekin black aa gaya hai bhai. order 2427 me exchange karo", "intent": "exchange_item", "entities": {"item": "kaala tshirt", "received": "black", "order_id": "2427"}, "source": "v4", "split": "train"}
+{"text": "refund apply kiya tha pizza ke liye ₹999 but abhi tak paise nahi aaye", "intent": "refund_status", "entities": {"item": "pizza", "amount": "₹999"}, "source": "v4", "split": "train"}
+{"text": "please replace the item in OD82132 or refund the amount", "intent": "exchange_item", "entities": {"order_id": "OD82132"}, "source": "v4", "split": "train"}
+{"text": "address to sahi nahi tha ab change karo", "intent": "change_address", "entities": {}, "source": "v4", "split": "train"}
+{"text": "meesho se mixer liya par payment fail hua", "intent": "payment_failed", "entities": {"shop": "meesho", "item": "mixer"}, "source": "v4", "split": "train"}
+{"text": "tiffin ka order no ORD-912 me building no badalna hai", "intent": "change_address", "entities": {"item": "tiffin", "order_id": "ORD-912"}, "source": "v4", "split": "train"}
+{"text": "5 din ho gaye, 2599 ka refund pending hai", "intent": "refund_status", "entities": {"time": "5 din", "amount": "2599"}, "source": "v4", "split": "train"}
+{"text": "Total ₹2549 ka order the. Ek cheez ki kami hai bag mein.", "intent": "missing_item", "entities": {"amount": "₹2549"}, "source": "v4", "split": "train"}
+{"text": "annapurna sweets se galat saman deliver hua", "intent": "wrong_item", "entities": {"shop": "annapurna sweets"}, "source": "v4", "split": "train"}
+{"text": "chips ke liye double charge ho gaya hai pls check karo", "intent": "payment_failed", "entities": {"item": "chips"}, "source": "v4", "split": "train"}
+{"text": "meri first order wali coupon bilkul kaam nahi kar rahi hai", "intent": "coupon_issue", "entities": {}, "source": "v4", "split": "train"}
+{"text": "bhai dominos se food order kiya tha, galat item aaya hai. naya bhejo", "intent": "exchange_item", "entities": {"item": "food", "shop": "dominos"}, "source": "v4", "split": "train"}
+{"text": "meheen kiya tha, please order no ORD-2988 cancel kar dijiye", "intent": "cancel_order", "entities": {"order_id": "ORD-2988"}, "source": "v4", "split": "train"}
+{"text": "nykaa ki first order offer aur balance dono dikha nahi raha hai", "intent": "coupon_issue", "entities": {"shop": "nykaa"}, "source": "v4", "split": "train"}
+{"text": "order OD83494966 me swiggy se item galat aaya, naya chahiye", "intent": "exchange_item", "entities": {"order_id": "OD83494966", "shop": "swiggy"}, "source": "v4", "split": "validation"}
+{"text": "parso ki galti ho gayi, order cancel karna hai", "intent": "cancel_order", "entities": {"time": "parso"}, "source": "v4", "split": "train"}
+{"text": "roll ka paratha alag se bhejna chahiye tha, nahi mila", "intent": "missing_item", "entities": {"item": "roll"}, "source": "v4", "split": "validation"}
+{"text": "blinkit par order kiya tha par kuch aur mila", "intent": "wrong_item", "entities": {"shop": "blinkit"}, "source": "v4", "split": "validation"}
+{"text": "Mera item galat aaya hai, main isko return karna chahta hoon", "intent": "return_item", "entities": {}, "source": "v4", "split": "train"}
+{"text": "ek ghanta se app dead hai", "intent": "app_issue", "entities": {"time": "ek ghanta"}, "source": "v4", "split": "validation"}
+{"text": "ande ki jagah jeans aaya hai, rayeek item dijiye warna paisa wapis", "intent": "exchange_item", "entities": {"item": "ande", "received": "jeans"}, "source": "v4", "split": "train"}
+{"text": "order cancel karo pehle, phir sirf paise wapas karo", "intent": "cancel_order", "entities": {}, "source": "v4", "split": "train"}
+{"text": "Item ka size thik nahi hai, kya main colour change karwa sakta hoon? Please help", "intent": "exchange_item", "entities": {}, "source": "v4", "split": "train"}
+{"text": "packaging me bhi nahi tha, seedha tootke aaya", "intent": "damaged_item", "entities": {}, "source": "v4", "split": "train"}
+{"text": "coupon ki expiry hone se pehle use kiya par discount nahi mila", "intent": "coupon_issue", "entities": {}, "source": "v4", "split": "train"}
+{"text": "refund ka status check karo", "intent": "refund_status", "entities": {}, "source": "v4", "split": "train"}
+{"text": "5 ghante se ring kar raha hu order number #589", "intent": "talk_to_human", "entities": {"time": "5 ghante", "order_id": "#589"}, "source": "v4", "split": "train"}
+{"text": "chappal ka strap toot gaya hai 290 rs ka", "intent": "damaged_item", "entities": {"item": "chappal", "amount": "290 rs"}, "source": "v4", "split": "train"}
+{"text": "saman galat hai, return karo", "intent": "return_item", "entities": {}, "source": "v4", "split": "train"}
+{"text": "jacket kha hai?", "intent": "order_status", "entities": {"item": "jacket"}, "source": "v4", "split": "train"}
+{"text": "swiggy se fruits liya tha, ab cancel karna hai", "intent": "cancel_order", "entities": {"shop": "swiggy", "item": "fruits"}, "source": "v4", "split": "train"}
+{"text": "red power bank tha par white aaya, myntra order 468", "intent": "wrong_item", "entities": {"item": "red power bank", "received": "white", "shop": "myntra", "order_id": "468"}, "source": "v4", "split": "train"}
+{"text": "1799 rs ka refund abhi tak nahi aaya", "intent": "refund_status", "entities": {"amount": "1799 rs"}, "source": "v4", "split": "train"}
+{"text": "order number #6448 ke liye bot mat bhejo, agent chahiye", "intent": "talk_to_human", "entities": {"order_id": "#6448"}, "source": "v4", "split": "train"}
+{"text": "meesho par track karne ka link dead hai", "intent": "app_issue", "entities": {"shop": "meesho"}, "source": "v4", "split": "train"}
+{"text": "joote rs 91 ke the, ye kharab nikle", "intent": "damaged_item", "entities": {"item": "joote", "amount": "rs 91"}, "source": "v4", "split": "train"}
+{"text": "roll ka butter nahi mila", "intent": "missing_item", "entities": {"item": "roll"}, "source": "v4", "split": "train"}
+{"text": "order id 39947125 pe paise wapas karo", "intent": "refund_request", "entities": {"order_id": "39947125"}, "source": "v4", "split": "train"}
+{"text": "Refund karo please. Jaldi karo.", "intent": "refund_request", "entities": {}, "source": "v4", "split": "train"}
+{"text": "order id 4784 phone cover ka refund kab milega?", "intent": "refund_status", "entities": {"order_id": "4784", "item": "phone cover"}, "source": "v4", "split": "train"}
+{"text": "818 rupees kab aa rahe hain", "intent": "refund_status", "entities": {"amount": "818 rupees"}, "source": "v4", "split": "train"}
+{"text": "biryani house ki category open nahi ho rhi", "intent": "app_issue", "entities": {"shop": "biryani house"}, "source": "v4", "split": "train"}
+{"text": "Connect me with human support for order no 343815, bot is useless", "intent": "talk_to_human", "entities": {"order_id": "343815"}, "source": "v4", "split": "train"}
+{"text": "do hafte se return pickup ka intezar kar raha hoon", "intent": "return_item", "entities": {"time": "do hafte"}, "source": "v4", "split": "train"}
+{"text": "a one shop ka checkout button dead hai", "intent": "app_issue", "entities": {"shop": "a one shop"}, "source": "v4", "split": "train"}
+{"text": "myntra OD8941 me 2 item kam aaye", "intent": "missing_item", "entities": {"shop": "myntra", "order_id": "OD8941"}, "source": "v4", "split": "train"}
+{"text": "phone cover ki jagah mixer aa gaya, replace karo", "intent": "exchange_item", "entities": {"item": "phone cover", "received": "mixer"}, "source": "v4", "split": "train"}
+{"text": "monday ko apply kiya tha, paise kab ayenge?", "intent": "refund_status", "entities": {"time": "monday"}, "source": "v4", "split": "validation"}
+{"text": "biryani khaana nahi chahiye, cancel karo", "intent": "cancel_order", "entities": {"item": "biryani"}, "source": "v4", "split": "train"}
+{"text": "city electronics se liya tha, galat cheez bhej di", "intent": "wrong_item", "entities": {"shop": "city electronics"}, "source": "v4", "split": "train"}
+{"text": "4913 order laal cricket bat thi green avayi", "intent": "wrong_item", "entities": {"item": "laal cricket bat", "received": "green", "order_id": "4913"}, "source": "v4", "split": "train"}
+{"text": "ek hafta pehle ki order abhi tak cancel nahi hui, kaise kare?", "intent": "cancel_order", "entities": {"time": "ek hafta pehle"}, "source": "v4", "split": "validation"}
+{"text": "roll ka item galat hai, please change karo", "intent": "exchange_item", "entities": {"item": "roll"}, "source": "v4", "split": "train"}
+{"text": "annapurna sweets ka special offer sirf ek dafa kaam kiya hai ab nahi", "intent": "coupon_issue", "entities": {"shop": "annapurna sweets"}, "source": "v4", "split": "train"}
+{"text": "ye khaana ekdum stale tha kha ke pet kharab ho gya", "intent": "damaged_item", "entities": {"item": "khaana"}, "source": "v4", "split": "train"}
+{"text": "krishna general store se lipstick aya, shade galat hai. dusra bhejo.", "intent": "exchange_item", "entities": {"shop": "krishna general store", "item": "lipstick"}, "source": "v4", "split": "train"}
+{"text": "Delivery mein kuch kami thi. Bataiye ab kya karna chahiye?", "intent": "missing_item", "entities": {}, "source": "v4", "split": "train"}
+{"text": "order cancel karo aur jo paise gaye hain wapas karo", "intent": "cancel_order", "entities": {}, "source": "v4", "split": "train"}
+{"text": "tshirt ke liye debit hua par app crash ho gya", "intent": "payment_failed", "entities": {"item": "tshirt"}, "source": "v4", "split": "train"}
+{"text": "order no ORD-4882 me 248 rs extra cut hue, wapas karo.", "intent": "refund_request", "entities": {"amount": "248 rs", "order_id": "ORD-4882"}, "source": "v4", "split": "train"}
+{"text": "order number OD497 bedsheet kaha tha", "intent": "order_status", "entities": {"order_id": "OD497", "item": "bedsheet"}, "source": "v4", "split": "train"}
+{"text": "zomato ki app mein login button dabane par koi response nahi aa rha", "intent": "app_issue", "entities": {"shop": "zomato"}, "source": "v4", "split": "train"}
+{"text": "Kya koi asli insaan hai ya sab bot hai", "intent": "talk_to_human", "entities": {}, "source": "v4", "split": "train"}
+{"text": "doodh spice garden se adhoora mila hai", "intent": "missing_item", "entities": {"item": "doodh", "shop": "spice garden"}, "source": "v4", "split": "train"}
+{"text": "order number 915 me 538 ka saman adha", "intent": "missing_item", "entities": {"order_id": "915", "amount": "538"}, "source": "v4", "split": "train"}
+{"text": "subah se ghoom rahe ho abhi tak nahi aaya", "intent": "order_status", "entities": {"time": "subah"}, "source": "v4", "split": "train"}
+{"text": "#262 order mai 1349 worth saman kami thi", "intent": "missing_item", "entities": {"amount": "1349", "order_id": "#262"}, "source": "v4", "split": "validation"}
+{"text": "order no 596864 address theek karo plz", "intent": "change_address", "entities": {"order_id": "596864"}, "source": "v4", "split": "train"}
+{"text": "coupon not applicable aa rha hai kya karu ab", "intent": "coupon_issue", "entities": {}, "source": "v4", "split": "train"}
+{"text": "pehli baar use kiya app toh itna wait karna padega refund ke liye?", "intent": "refund_status", "entities": {}, "source": "v4", "split": "train"}
+{"text": "Punjabi Dhaba se order kiya, coupon lagaya par discount nahi dik raha", "intent": "coupon_issue", "entities": {"shop": "Punjabi Dhaba"}, "source": "v4", "split": "train"}
+{"text": "amazon par coupon hai par price same dikha rha", "intent": "coupon_issue", "entities": {"shop": "amazon"}, "source": "v4", "split": "validation"}
+{"text": "Meesho par jo bhi aaya hai wo order wala nahi hai", "intent": "wrong_item", "entities": {"shop": "Meesho"}, "source": "v4", "split": "train"}
+{"text": "haldiram se aaya hua ek kharab pada hai", "intent": "damaged_item", "entities": {"shop": "haldiram"}, "source": "v4", "split": "train"}
+{"text": "earphones ka return reject kar diya shop ne, kya karun?", "intent": "return_item", "entities": {"item": "earphones"}, "source": "v4", "split": "train"}
+{"text": "ek ghanta se late hai ekdum", "intent": "order_status", "entities": {"time": "ek ghanta"}, "source": "v4", "split": "train"}
+{"text": "saree itni mehngi thi aur deliver nahi hui bhai", "intent": "order_status", "entities": {"item": "saree"}, "source": "v4", "split": "train"}
+{"text": "order kidhar hai? jaldi bhejo", "intent": "order_status", "entities": {}, "source": "v4", "split": "train"}
+{"text": "order number OD43246575 me alag cheez hai box me", "intent": "wrong_item", "entities": {"order_id": "OD43246575"}, "source": "v4", "split": "train"}
+{"text": "First time likha tha, abhi samajh nahi aa raha kaise replace request karni hai, batayein pls", "intent": "exchange_item", "entities": {}, "source": "v4", "split": "train"}
+{"text": "order ORD-98315 mouse cancel karo", "intent": "cancel_order", "entities": {"order_id": "ORD-98315", "item": "mouse"}, "source": "v4", "split": "train"}
+{"text": "mera return pickup abhi tak nahi hua, kya hua?", "intent": "return_item", "entities": {}, "source": "v4", "split": "train"}
+{"text": "kal refund apply kiya tha, 292 rupaye kab aayenge?", "intent": "refund_status", "entities": {"time": "kal", "amount": "292 rupaye"}, "source": "v4", "split": "train"}
+{"text": "mixer ki payment dual deduction ho gayi hai account se both ke paise kat gaye", "intent": "payment_failed", "entities": {"item": "mixer"}, "source": "v4", "split": "train"}
+{"text": "bhai flipkart pe grocery order me coupon apply nahi ho rha, help karo", "intent": "coupon_issue", "entities": {"shop": "flipkart"}, "source": "v4", "split": "train"}
+{"text": "sharma store me discount code enter kiya par error aa raha hai", "intent": "coupon_issue", "entities": {"shop": "sharma store"}, "source": "v4", "split": "train"}
+{"text": "2949 rupaye shoes order no 97444819 refund karo", "intent": "refund_request", "entities": {"amount": "2949 rupaye", "order_id": "97444819", "item": "shoes"}, "source": "v4", "split": "train"}
+{"text": "order id OD32899896 me daily needs shop se blue earphones maange the par pink aa gaye. naya bhejo", "intent": "exchange_item", "entities": {"order_id": "OD32899896", "shop": "daily needs shop", "item": "blue earphones", "received": "pink"}, "source": "v4", "split": "train"}
+{"text": "pink bottle white me aaya, naya bhejo", "intent": "exchange_item", "entities": {"item": "pink bottle", "received": "white"}, "source": "v4", "split": "train"}
+{"text": "lunch kharab tha, nayla dijiye warna paisa wapis", "intent": "exchange_item", "entities": {"item": "lunch"}, "source": "v4", "split": "train"}
+{"text": "parso Balaji Medical ke page pe crash ho gya app", "intent": "app_issue", "entities": {"time": "parso", "shop": "Balaji Medical"}, "source": "v4", "split": "train"}
+{"text": "food 915 rupaye ka refund chahiye", "intent": "refund_request", "entities": {"item": "food", "amount": "915 rupaye"}, "source": "v4", "split": "train"}
+{"text": "insaan se baat karni hai order no #176", "intent": "talk_to_human", "entities": {"order_id": "#176"}, "source": "v4", "split": "train"}
+{"text": "bhai galat cheez bhej di aapne", "intent": "wrong_item", "entities": {}, "source": "v4", "split": "train"}
+{"text": "phone cover ki payment hui lekin checkout fail ho gya", "intent": "payment_failed", "entities": {"item": "phone cover"}, "source": "v4", "split": "train"}
+{"text": "ande ke liye paise gaye Sharma Store se order nahi dikha", "intent": "payment_failed", "entities": {"item": "ande", "shop": "Sharma Store"}, "source": "v4", "split": "train"}
+{"text": "order id OD568 me bedsheet ka address change karo", "intent": "change_address", "entities": {"order_id": "OD568", "item": "bedsheet"}, "source": "v4", "split": "train"}
+{"text": "zepto app pe discount nahi hai, coupon sahi tha", "intent": "coupon_issue", "entities": {"shop": "zepto"}, "source": "v4", "split": "train"}
+{"text": "zomato se aaya sunscreen ki bottle phat gayi", "intent": "damaged_item", "entities": {"item": "sunscreen", "shop": "zomato"}, "source": "v4", "split": "train"}
+{"text": "10 tareekh ko order id 61783 ka refund nahi aaya", "intent": "refund_status", "entities": {"time": "10 tareekh", "order_id": "61783"}, "source": "v4", "split": "train"}
+{"text": "Order number OD9322 hai, punjabi dhaba se liya tha. Paisa wapas karo.", "intent": "refund_request", "entities": {"order_id": "OD9322", "shop": "punjabi dhaba"}, "source": "v4", "split": "train"}
+{"text": "delivery wale ko naya rasta batana padega", "intent": "change_address", "entities": {}, "source": "v4", "split": "train"}
+{"text": "I tried calling kal raat but no one answered, please give me a live person", "intent": "talk_to_human", "entities": {"time": "kal raat"}, "source": "v4", "split": "train"}
+{"text": "Order no 468 wala cheez return karni hai", "intent": "return_item", "entities": {"order_id": "468"}, "source": "v4", "split": "train"}
+{"text": "power bank quality kharab nikli, return karne ka option disabled hai, fix karo", "intent": "return_item", "entities": {"item": "power bank"}, "source": "v4", "split": "train"}
+{"text": "Paisa wapas karo. Bahut frustration ho raha hai.", "intent": "refund_request", "entities": {}, "source": "v4", "split": "train"}
+{"text": "mereko refund de do punjabi dhaba se liya tha", "intent": "refund_request", "entities": {"shop": "punjabi dhaba"}, "source": "v4", "split": "train"}
+{"text": "Style Point pe ek hafta se login issue", "intent": "app_issue", "entities": {"shop": "Style Point", "time": "ek hafta"}, "source": "v4", "split": "train"}
+{"text": "5 din ho gaye order ORD-6745 aana nahi chala", "intent": "order_status", "entities": {"time": "5 din", "order_id": "ORD-6745"}, "source": "v4", "split": "train"}
+{"text": "ye cheez kharab hai, kya karu?", "intent": "damaged_item", "entities": {}, "source": "v4", "split": "validation"}
+{"text": "thali wala order aa raha hai, gate se nahi andar tak jaana hoga address badlo", "intent": "change_address", "entities": {"item": "thali"}, "source": "v4", "split": "train"}
+{"text": "order no ORD-238166 ka address change karo, please", "intent": "change_address", "entities": {"order_id": "ORD-238166"}, "source": "v4", "split": "train"}
+{"text": "order id 28114 20 hours se pendil hi, koi real person se milega?", "intent": "talk_to_human", "entities": {"order_id": "28114", "time": "20 hours"}, "source": "v4", "split": "train"}
+{"text": "order cancel karo pehle, phir paise wapas karo, mera order no #897 hai", "intent": "cancel_order", "entities": {"order_id": "#897"}, "source": "v4", "split": "validation"}
+{"text": "order id ORD-985171 chips ke liye address update karna hai", "intent": "change_address", "entities": {"order_id": "ORD-985171", "item": "chips"}, "source": "v4", "split": "train"}
+{"text": "Please mujhe kisi human se connect karo", "intent": "talk_to_human", "entities": {}, "source": "v4", "split": "train"}
+{"text": "a one shop se OD36452 mein kuch aur hi mila", "intent": "wrong_item", "entities": {"order_id": "OD36452", "shop": "a one shop"}, "source": "v4", "split": "train"}
+{"text": "refund chahiye 1499 rs", "intent": "refund_request", "entities": {"amount": "1499 rs"}, "source": "v4", "split": "train"}
+{"text": "refund chahiye plz", "intent": "refund_request", "entities": {}, "source": "v4", "split": "train"}
+{"text": "koi real person se baat karna hai ab", "intent": "talk_to_human", "entities": {}, "source": "v4", "split": "train"}
+{"text": "Sharma Store se liya tha, cancel karo na", "intent": "cancel_order", "entities": {"shop": "Sharma Store"}, "source": "v4", "split": "train"}
+{"text": "sirf 4 minute lat me order kaha hai", "intent": "order_status", "entities": {"time": "4 minute"}, "source": "v4", "split": "train"}
+{"text": "zepto wale aadha ghanta se aa rahe hai", "intent": "order_status", "entities": {"shop": "zepto", "time": "aadha ghanta"}, "source": "v4", "split": "train"}
+{"text": "6 din ho gaye or order number 11785 khaana ka refund nahi aaya", "intent": "refund_status", "entities": {"time": "6 din", "order_id": "11785", "item": "khaana"}, "source": "v4", "split": "train"}
+{"text": "tiffin order kiya tha, cake aya. replace karo pls.", "intent": "exchange_item", "entities": {"item": "tiffin", "received": "cake"}, "source": "v4", "split": "train"}
+{"text": "255 order number hai, maine pink lamp maanga tha par red aa gaya meesho se", "intent": "wrong_item", "entities": {"order_id": "255", "item": "pink lamp", "received": "red", "shop": "meesho"}, "source": "v4", "split": "train"}
+{"text": "bigbasket se refund chahiye", "intent": "refund_request", "entities": {"shop": "bigbasket"}, "source": "v4", "split": "train"}
+{"text": "am first time using this, order no 433 for khana cancel karna hai please", "intent": "cancel_order", "entities": {"order_id": "433", "item": "khana"}, "source": "v4", "split": "train"}
+{"text": "annapurna sweets order 5197 me wrongly item mila", "intent": "wrong_item", "entities": {"shop": "annapurna sweets", "order_id": "5197"}, "source": "v4", "split": "validation"}
+{"text": "Gupta Kirana se rs 1599 deduct hue lekin meri list khali hai kya karun", "intent": "payment_failed", "entities": {"shop": "Gupta Kirana", "amount": "rs 1599"}, "source": "v4", "split": "train"}
+{"text": "paisa return karo", "intent": "refund_request", "entities": {}, "source": "v4", "split": "train"}
+{"text": "biryani house se kuch aur hi cheez aayi hai", "intent": "wrong_item", "entities": {"shop": "biryani house"}, "source": "v4", "split": "train"}
+{"text": "Style Point se cancel karo please", "intent": "cancel_order", "entities": {"shop": "Style Point"}, "source": "v4", "split": "train"}
+{"text": "size 40 chahiye tha, 42 bhej diya. change karo.", "intent": "exchange_item", "entities": {}, "source": "v4", "split": "train"}
+{"text": "kaala phone chahiye tha, laal aa gaya", "intent": "wrong_item", "entities": {"item": "kaala phone", "received": "laal"}, "source": "v4", "split": "train"}
+{"text": "Ajio se usb cable 10 din pehle liya tha, cancel karo", "intent": "cancel_order", "entities": {"time": "10 din pehle", "item": "usb cable", "shop": "Ajio"}, "source": "v4", "split": "train"}
+{"text": "myntra pe galti se order hua tha, cancel karna hai", "intent": "cancel_order", "entities": {"shop": "myntra"}, "source": "v4", "split": "train"}
+{"text": "Burger King ka deal sirf first order pe chalta hai na? kya done?", "intent": "coupon_issue", "entities": {"shop": "Burger King"}, "source": "v4", "split": "train"}
+{"text": "subah order kiya tha order no OD2552, agent se baat karni hai", "intent": "talk_to_human", "entities": {"time": "subah", "order_id": "OD2552"}, "source": "v4", "split": "train"}
+{"text": "biryani house ka welcome coupon add karne ke baad bhi amount same hai", "intent": "coupon_issue", "entities": {"shop": "biryani house"}, "source": "v4", "split": "train"}
+{"text": "Card se baar baar try kiya par koi baat nahi bani", "intent": "payment_failed", "entities": {}, "source": "v4", "split": "train"}
+{"text": "facewash wale order ka address theek karo", "intent": "change_address", "entities": {"item": "facewash"}, "source": "v4", "split": "train"}
+{"text": "mobile world store se liya tha, cancel karo abhi", "intent": "cancel_order", "entities": {"shop": "mobile world store"}, "source": "v4", "split": "train"}
+{"text": "394875 order cancel karo, burger king ka tha", "intent": "cancel_order", "entities": {"order_id": "394875", "shop": "burger king"}, "source": "v4", "split": "train"}
+{"text": "annapurna sweets se pink toy car order 438... sorry order id ORD-27657 tha, lekin green aaya hai, replace karo", "intent": "exchange_item", "entities": {"shop": "annapurna sweets", "order_id": "ORD-27657", "item": "pink toy car", "received": "green"}, "source": "v4", "split": "train"}
+{"text": "order no 984483 me ekdum galat cheez bheji hai", "intent": "wrong_item", "entities": {"order_id": "984483"}, "source": "v4", "split": "train"}
+{"text": "power bank ka refund ab tak pending hai", "intent": "refund_status", "entities": {"item": "power bank"}, "source": "v4", "split": "train"}
+{"text": "khaana rs 609 ka thanda tha aur gande the", "intent": "damaged_item", "entities": {"amount": "rs 609", "item": "khaana"}, "source": "v4", "split": "validation"}
+{"text": "order no 97255 deliver shown hai par kaise?", "intent": "order_status", "entities": {"order_id": "97255"}, "source": "v4", "split": "train"}
+{"text": "order number 773168 me destination change karo please", "intent": "change_address", "entities": {"order_id": "773168"}, "source": "v4", "split": "train"}
+{"text": "Order number #641371 se city electronics wala item galat aaya, return process karo", "intent": "return_item", "entities": {"order_id": "#641371", "shop": "city electronics"}, "source": "v4", "split": "train"}
+{"text": "30 ghante se sharma store ki site dead hai kya", "intent": "app_issue", "entities": {"time": "30 ghante", "shop": "sharma store"}, "source": "v4", "split": "train"}
+{"text": "15 days ho gaye, paisa abhi tak nahi mila", "intent": "refund_status", "entities": {"time": "15 days"}, "source": "v4", "split": "train"}
+{"text": "lunch ke 444 rs deduct hue but app freeze ho gaya tha to order confirm nahi hua please check karo", "intent": "payment_failed", "entities": {"amount": "444 rs", "item": "lunch"}, "source": "v4", "split": "train"}
+{"text": "facewash order 5536 me 6 minute se latmat ho rahi hai delivery", "intent": "order_status", "entities": {"time": "6 minute", "item": "facewash", "order_id": "5536"}, "source": "v4", "split": "train"}
+{"text": "refund still not credited 1249 when will it come", "intent": "refund_status", "entities": {"amount": "1249"}, "source": "v4", "split": "train"}
+{"text": "order id 129 me size chhota aya. bada size bhejo.", "intent": "exchange_item", "entities": {"order_id": "129"}, "source": "v4", "split": "train"}
+{"text": "order place hua nahi par paisa cut ho gaya", "intent": "payment_failed", "entities": {}, "source": "v4", "split": "train"}
+{"text": "kal raat se customer care se baat karni hai", "intent": "talk_to_human", "entities": {"time": "kal raat"}, "source": "v4", "split": "train"}
+{"text": "books wale order ka address change kar do plz", "intent": "change_address", "entities": {"item": "books"}, "source": "v4", "split": "train"}
+{"text": "order ORD-67197 mei blue earphones mangaye the ye green aa gaye", "intent": "wrong_item", "entities": {"item": "blue earphones", "received": "green", "order_id": "ORD-67197"}, "source": "v4", "split": "train"}
+{"text": "Royal Bakery se bread aaya tha lekin taste kharab tha, kya main doosra bread le sakta hoon?", "intent": "exchange_item", "entities": {"shop": "Royal Bakery", "item": "bread"}, "source": "v4", "split": "train"}
+{"text": "phone cover box khali tha andar kuch nahi tha", "intent": "missing_item", "entities": {"item": "phone cover"}, "source": "v4", "split": "train"}
+{"text": "punjabi dhaba ka tiffin leak kar raha tha 1699", "intent": "damaged_item", "entities": {"shop": "punjabi dhaba", "item": "tiffin", "amount": "1699"}, "source": "v4", "split": "train"}
+{"text": "Flipkart order OD65641154 mei red shoes ka order tha black aa gaye", "intent": "wrong_item", "entities": {"item": "red shoes", "received": "black", "shop": "Flipkart", "order_id": "OD65641154"}, "source": "v4", "split": "train"}
+{"text": "galat cheez bhej di hai aapne", "intent": "wrong_item", "entities": {}, "source": "v4", "split": "train"}
+{"text": "swiggy se white shoes mangaye the, black aaye, order number 12661278, replace karo ya refund do", "intent": "exchange_item", "entities": {"shop": "swiggy", "item": "white shoes", "received": "black", "order_id": "12661278"}, "source": "v4", "split": "train"}
+{"text": "ek hafta pehle Biryani House se order #619366 kiya tha, return karo.", "intent": "return_item", "entities": {"time": "ek hafta pehle", "order_id": "#619366", "shop": "Biryani House"}, "source": "v4", "split": "train"}
+{"text": "cricket bat ke liye naya address likha hai", "intent": "change_address", "entities": {"item": "cricket bat"}, "source": "v4", "split": "train"}
+{"text": "royal bakery wale order 58136 bahut der se aa nahi raha hai kya hua", "intent": "order_status", "entities": {"shop": "royal bakery", "order_id": "58136"}, "source": "v4", "split": "train"}
+{"text": "15 minute se delivered show kar raha hai daily needs shop ka order", "intent": "order_status", "entities": {"time": "15 minute", "shop": "daily needs shop"}, "source": "v4", "split": "train"}
+{"text": "bhai order no ORD-54577 me tshirt ka delivery address galat hai", "intent": "change_address", "entities": {"item": "tshirt", "order_id": "ORD-54577"}, "source": "v4", "split": "train"}
+{"text": "bag pe sirf ek hi cheez thi", "intent": "missing_item", "entities": {}, "source": "v4", "split": "train"}
+{"text": "yaar order 831992 ka address change karo jaldi", "intent": "change_address", "entities": {"order_id": "831992"}, "source": "v4", "split": "train"}
+{"text": "813 shirt ka address thoda aage badh gaya, change karo", "intent": "change_address", "entities": {"order_id": "813", "item": "shirt"}, "source": "v4", "split": "train"}
+{"text": "power bank dead aaya hai rs 1749 ka", "intent": "damaged_item", "entities": {"amount": "rs 1749", "item": "power bank"}, "source": "v4", "split": "train"}
+{"text": "OD647 me 2949 rs refund chahiye", "intent": "refund_request", "entities": {"order_id": "OD647", "amount": "2949 rs"}, "source": "v4", "split": "train"}
+{"text": "bill dikhao, coupon ka benefit nahi hai", "intent": "coupon_issue", "entities": {}, "source": "v4", "split": "train"}
+{"text": "order no OD355 me shampoo ka address galat tha, fix karo", "intent": "change_address", "entities": {"order_id": "OD355", "item": "shampoo"}, "source": "v4", "split": "train"}
+{"text": "product photo se totally different lag rha hai", "intent": "wrong_item", "entities": {}, "source": "v4", "split": "train"}
+{"text": "order id ORD-577976, mixer ki jagah bottle aaya, replace karo ya refund do", "intent": "exchange_item", "entities": {"order_id": "ORD-577976", "item": "mixer", "received": "bottle"}, "source": "v4", "split": "train"}
+{"text": "refund ke liye 30 din itna time kyu lagta hai?", "intent": "refund_status", "entities": {"time": "30 din"}, "source": "v4", "split": "train"}
+{"text": "burger king 1799 rupees refund karo", "intent": "refund_request", "entities": {"amount": "1799 rupees", "shop": "burger king"}, "source": "v4", "split": "train"}
+{"text": "dinner ki quality bohot kharab thi, mujhe full refund chahiye.", "intent": "refund_request", "entities": {"item": "dinner"}, "source": "v4", "split": "train"}
+{"text": "order id ORD-492 books ke liye delivery location change karni padegi please", "intent": "change_address", "entities": {"order_id": "ORD-492", "item": "books"}, "source": "v4", "split": "train"}
+{"text": "₹380 ka saman adhoora mil gaya hai", "intent": "missing_item", "entities": {"amount": "₹380"}, "source": "v4", "split": "train"}
+{"text": "delivery address galat hai, jaldi update karo", "intent": "change_address", "entities": {}, "source": "v4", "split": "train"}
+{"text": "blinkit pe coupon add hua par balance same dikha rha", "intent": "coupon_issue", "entities": {"shop": "blinkit"}, "source": "v4", "split": "train"}
+{"text": "tamatar wala parcel doosre ghar pe bhejo", "intent": "change_address", "entities": {"item": "tamatar"}, "source": "v4", "split": "train"}
+{"text": "Flipkart ka app install hua hai but crash ho rha hai", "intent": "app_issue", "entities": {"shop": "Flipkart"}, "source": "v4", "split": "train"}
+{"text": "a one shop se 949 rupees ka saman mila. Ek cheez ki kami hai.", "intent": "missing_item", "entities": {"shop": "a one shop", "amount": "949 rupees"}, "source": "v4", "split": "train"}
+{"text": "4 ghante se app hang ho chuka hai", "intent": "app_issue", "entities": {"time": "4 ghante"}, "source": "v4", "split": "train"}
+{"text": "koi insaan hai yahan ya sirf bot chalta hai? baat karni hai mujhe", "intent": "talk_to_human", "entities": {}, "source": "v4", "split": "validation"}
+{"text": "flipkart order number 23179 sabzi cancel", "intent": "cancel_order", "entities": {"shop": "flipkart", "order_id": "23179", "item": "sabzi"}, "source": "v4", "split": "train"}
+{"text": "lunch maanga tha par pizza aa gayi, naya bhejo", "intent": "exchange_item", "entities": {"item": "lunch", "received": "pizza"}, "source": "v4", "split": "train"}
+{"text": "a one shop se ₹1149 ki kurti ka spray ekdum dried up tha bottle me", "intent": "damaged_item", "entities": {"item": "kurti", "shop": "a one shop", "amount": "₹1149"}, "source": "v4", "split": "validation"}
+{"text": "order number 489746 food order kiya tha saree de diya", "intent": "wrong_item", "entities": {"item": "food", "received": "saree", "order_id": "489746"}, "source": "v4", "split": "train"}
+{"text": "order no 15564745 me facewash miss", "intent": "missing_item", "entities": {"order_id": "15564745", "item": "facewash"}, "source": "v4", "split": "train"}
+{"text": "bigbasket pe payment successful dikhaya par order missing hai", "intent": "payment_failed", "entities": {"shop": "bigbasket"}, "source": "v4", "split": "train"}
+{"text": "30 hours se yahi loop chal raha hai, mujhe real person mile", "intent": "talk_to_human", "entities": {"time": "30 hours"}, "source": "v4", "split": "train"}
+{"text": "fruits wala order deliver ho gaya likha hai par dikh hi nahi rha", "intent": "order_status", "entities": {"item": "fruits"}, "source": "v4", "split": "train"}
+{"text": "ek hafta ho gaya, refund ki koi update nahi mili", "intent": "refund_status", "entities": {"time": "ek hafta"}, "source": "v4", "split": "validation"}
+{"text": "parso se app se save hua data hai to bhi login nahi ho pa rha aaj", "intent": "app_issue", "entities": {"time": "parso"}, "source": "v4", "split": "train"}
+{"text": "burger king se liya tha, order number 113624 me kuch aur aaya", "intent": "wrong_item", "entities": {"shop": "burger king", "order_id": "113624"}, "source": "v4", "split": "train"}
+{"text": "zepto se liya tha lunch, 20 din ho gaye, cancel karo", "intent": "cancel_order", "entities": {"shop": "zepto", "item": "lunch", "time": "20 din"}, "source": "v4", "split": "train"}
+{"text": "The delivery guy came parso but I was at office, I need to talk to support now", "intent": "talk_to_human", "entities": {"time": "parso"}, "source": "v4", "split": "train"}
+{"text": "Bigbasket se liya tha order number 515857, cancel karo", "intent": "cancel_order", "entities": {"shop": "Bigbasket", "order_id": "515857"}, "source": "v4", "split": "train"}
+{"text": "ek hafta ho gaya refund nahi aaya kya hua karo", "intent": "refund_status", "entities": {"time": "ek hafta"}, "source": "v4", "split": "train"}
+{"text": "black laptop bag order kiya tha par green milkr diya hai", "intent": "wrong_item", "entities": {"item": "black laptop bag", "received": "green"}, "source": "v4", "split": "train"}
+{"text": "mixer ka return request pending hai 10 tareekh se sharma store se, koi kaam nahi ho raha", "intent": "return_item", "entities": {"item": "mixer", "time": "10 tareekh", "shop": "sharma store"}, "source": "v4", "split": "train"}
+{"text": "Please connect me to an agent, I raised issue kal for order number 198814", "intent": "talk_to_human", "entities": {"order_id": "198814", "time": "kal"}, "source": "v4", "split": "train"}
+{"text": "app hang ho gya hai abhi mehat", "intent": "app_issue", "entities": {}, "source": "v4", "split": "train"}
+{"text": "order number #341 ka order cancel kaise kare", "intent": "cancel_order", "entities": {"order_id": "#341"}, "source": "v4", "split": "train"}
+{"text": "pocket se alag hi chiz nikli hai mujhe", "intent": "wrong_item", "entities": {}, "source": "v4", "split": "train"}
+{"text": "monday ko momos order kiya tha #56259153, ye cancel karna hai kaise?", "intent": "cancel_order", "entities": {"item": "momos", "time": "monday", "order_id": "#56259153"}, "source": "v4", "split": "train"}
+{"text": "kurti order no 4314 ka address badlo, galti se purana laga diya", "intent": "change_address", "entities": {"item": "kurti", "order_id": "4314"}, "source": "v4", "split": "train"}
+{"text": "website pe login button hi nahi dhik rha", "intent": "app_issue", "entities": {}, "source": "v4", "split": "train"}
+{"text": "a one shop pe coupon apply kiya par total nahi ghataya", "intent": "coupon_issue", "entities": {"shop": "a one shop"}, "source": "v4", "split": "train"}
+{"text": "bag mein saman tha par ek cheez aur honi chahiye thi", "intent": "missing_item", "entities": {}, "source": "v4", "split": "train"}
+{"text": "bhai mere order me bedsheet ka address galti se purana laga tha, naya sahi karo", "intent": "change_address", "entities": {"item": "bedsheet"}, "source": "v4", "split": "train"}
+{"text": "897 rupaye ka khaana aaya but ek dish missing", "intent": "missing_item", "entities": {"item": "khaana", "amount": "897 rupaye"}, "source": "v4", "split": "train"}
+{"text": "2649 rupaye ki order me bread ki packets kam hai", "intent": "missing_item", "entities": {"item": "bread", "amount": "2649 rupaye"}, "source": "v4", "split": "train"}
+{"text": "maine white keyboard maanga tha par red aaya hai, yeh kya hua order number 67591", "intent": "wrong_item", "entities": {"item": "white keyboard", "received": "red", "order_id": "67591"}, "source": "v4", "split": "train"}
+{"text": "cake order number OD47991598 se dedh ghanta se gaya hai", "intent": "order_status", "entities": {"item": "cake", "order_id": "OD47991598", "time": "dedh ghanta"}, "source": "v4", "split": "train"}
+{"text": "krishna general store kurti is stitched wrong, replace it or refund", "intent": "exchange_item", "entities": {"shop": "krishna general store", "item": "kurti"}, "source": "v4", "split": "train"}
+{"text": "Order 642 ke ₹263 refund ki status bataiye", "intent": "refund_status", "entities": {"order_id": "642", "amount": "₹263"}, "source": "v4", "split": "train"}
+{"text": "10 tareekh ka order return karna hai", "intent": "return_item", "entities": {"time": "10 tareekh"}, "source": "v4", "split": "train"}
+{"text": "mera 20% ka coupon galat ho gaya kya karu", "intent": "coupon_issue", "entities": {}, "source": "v4", "split": "train"}
+{"text": "swiggy se refund chahiye, galti se order hua", "intent": "refund_request", "entities": {"shop": "swiggy"}, "source": "v4", "split": "train"}
+{"text": "Annapurna Sweets se kurti ke sath liya hua oil ekdum kadwa pad gya tha", "intent": "damaged_item", "entities": {"item": "kurti", "shop": "Annapurna Sweets"}, "source": "v4", "split": "train"}
+{"text": "Biryani House order number 19621142 galat hai", "intent": "wrong_item", "entities": {"shop": "Biryani House", "order_id": "19621142"}, "source": "v4", "split": "validation"}
+{"text": "khana order kiya tha toh ye totally garam nahi hai, sirf itna sa aaya hai", "intent": "damaged_item", "entities": {"item": "khana"}, "source": "v4", "split": "train"}
+{"text": "biryani mai masala kam tha, dusra bhejo", "intent": "exchange_item", "entities": {"item": "biryani"}, "source": "v4", "split": "train"}
+{"text": "A One Shop se paisa cut hua par order nahi bana", "intent": "payment_failed", "entities": {"shop": "A One Shop"}, "source": "v4", "split": "train"}
+{"text": "biryani house se shampoo 194 rupees ka toota hua", "intent": "damaged_item", "entities": {"item": "shampoo", "amount": "194 rupees", "shop": "biryani house"}, "source": "v4", "split": "train"}
+{"text": "tiffin cancel kaise kare", "intent": "cancel_order", "entities": {"item": "tiffin"}, "source": "v4", "split": "train"}
+{"text": "bhai maine white earphones order kiye the but safed aaye ajio se, return approve karo tasli nahi ho rahi", "intent": "return_item", "entities": {"item": "white earphones", "received": "safed", "shop": "ajio"}, "source": "v4", "split": "train"}
+{"text": "order no OD27969 me size change karna hai, thoda bada chahiye", "intent": "exchange_item", "entities": {"order_id": "OD27969"}, "source": "v4", "split": "train"}
+{"text": "blinkit se purchase hua hai, isi ko return karna hai", "intent": "return_item", "entities": {"shop": "blinkit"}, "source": "v4", "split": "train"}
+{"text": "royal bakery se doodh laaya gaya tha, kharab tha, refund do.", "intent": "refund_request", "entities": {"shop": "royal bakery", "item": "doodh"}, "source": "v4", "split": "train"}
+{"text": "fresh mart se liya tha ye, return process karo", "intent": "return_item", "entities": {"shop": "fresh mart"}, "source": "v4", "split": "train"}
+{"text": "daily needs shop se order number 79787 liya tha parcel galat hai", "intent": "wrong_item", "entities": {"order_id": "79787", "shop": "daily needs shop"}, "source": "v4", "split": "train"}
+{"text": "dedh ghanta se app mein pagination refresh nahi ho rhi hain", "intent": "app_issue", "entities": {"time": "dedh ghanta"}, "source": "v4", "split": "train"}
+{"text": "983 rs ka bill aya hai order OD164423 mein, chips missing the.", "intent": "missing_item", "entities": {"amount": "983 rs", "order_id": "OD164423", "item": "chips"}, "source": "v4", "split": "train"}
+{"text": "aadha ghanta se late hai, bigbasket se bhi yaar", "intent": "order_status", "entities": {"time": "aadha ghanta", "shop": "bigbasket"}, "source": "v4", "split": "train"}
+{"text": "mere paas 500 ka coupon tha wo expire kiya kya?", "intent": "coupon_issue", "entities": {}, "source": "v4", "split": "validation"}
+{"text": "mujhe flat no change karna hai", "intent": "change_address", "entities": {}, "source": "v4", "split": "train"}
+{"text": "bottle ki cap tight nahi hai. exchange karo.", "intent": "exchange_item", "entities": {"item": "bottle"}, "source": "v4", "split": "train"}
+{"text": "bigbasket pe se kuch nahi aaya", "intent": "missing_item", "entities": {"shop": "bigbasket"}, "source": "v4", "split": "train"}
+{"text": "sharma store ki profile page pe data galat hai", "intent": "app_issue", "entities": {"shop": "sharma store"}, "source": "v4", "split": "train"}
+{"text": "jacket me ghoont hai aur button gire hue", "intent": "damaged_item", "entities": {"item": "jacket"}, "source": "v4", "split": "train"}
+{"text": "682 rs ki Myntra delivery se kuch item nahi aaye", "intent": "missing_item", "entities": {"amount": "682 rs", "shop": "Myntra"}, "source": "v4", "split": "train"}
+{"text": "bhai address wrong ho gya, change karo", "intent": "change_address", "entities": {}, "source": "v4", "split": "train"}
+{"text": "style point ka code enter kiya par error aa raha hai", "intent": "coupon_issue", "entities": {"shop": "style point"}, "source": "v4", "split": "train"}
+{"text": "blinkit se aayi thi galat cheez", "intent": "wrong_item", "entities": {"shop": "blinkit"}, "source": "v4", "split": "train"}
+{"text": "refund chahiye laptop bag daily needs shop se", "intent": "refund_request", "entities": {"item": "laptop bag", "shop": "daily needs shop"}, "source": "v4", "split": "train"}
+{"text": "order no #479593 ke liye nayi jagah bhejo", "intent": "change_address", "entities": {"order_id": "#479593"}, "source": "v4", "split": "train"}
+{"text": "checkout page pe error aa rha hai har baar", "intent": "app_issue", "entities": {}, "source": "v4", "split": "train"}
+{"text": "order no ORD-223431 galat item pack karo next time", "intent": "wrong_item", "entities": {"order_id": "ORD-223431"}, "source": "v4", "split": "train"}
+{"text": "ajio order OD4883 check karo item bilkul alag hai", "intent": "wrong_item", "entities": {"shop": "ajio", "order_id": "OD4883"}, "source": "v4", "split": "train"}
+{"text": "parso power bank dekha, saree mila, return karo", "intent": "return_item", "entities": {"time": "parso", "item": "power bank", "received": "saree"}, "source": "v4", "split": "train"}
+{"text": "ORD-756221 ke liye naya address do", "intent": "change_address", "entities": {"order_id": "ORD-756221"}, "source": "v4", "split": "train"}
+{"text": "999 ke item ke liye double charge ho gaya hai", "intent": "payment_failed", "entities": {"amount": "999"}, "source": "v4", "split": "train"}
+{"text": "Bigbasket pe discount nahi aaya, kya galat hua?", "intent": "coupon_issue", "entities": {"shop": "Bigbasket"}, "source": "v4", "split": "train"}
+{"text": "₹692 ka watch order nahi dikh raha lekin transaction history mein success likha hai", "intent": "payment_failed", "entities": {"amount": "₹692", "item": "watch"}, "source": "v4", "split": "train"}
+{"text": "delivery bhai kha ho gayi?", "intent": "order_status", "entities": {}, "source": "v4", "split": "validation"}
+{"text": "gupta kirana se liya tha par item kharaab hai, please refund karo.", "intent": "refund_request", "entities": {"shop": "gupta kirana"}, "source": "v4", "split": "validation"}
+{"text": "flipkart ka website abhi hang ho gya tha mere phone par", "intent": "app_issue", "entities": {"shop": "flipkart"}, "source": "v4", "split": "train"}
+{"text": "order number 1535 keyboard bhi late hai na", "intent": "order_status", "entities": {"item": "keyboard", "order_id": "1535"}, "source": "v4", "split": "train"}
+{"text": "krishna general store se khareeda, coupon ka fayda nahi mila", "intent": "coupon_issue", "entities": {"shop": "krishna general store"}, "source": "v4", "split": "validation"}
+{"text": "order no OD449 jeans do ghante se late hai", "intent": "order_status", "entities": {"order_id": "OD449", "item": "jeans", "time": "do ghante"}, "source": "v4", "split": "train"}
+{"text": "order 267 me saare items nahi aaye", "intent": "missing_item", "entities": {"order_id": "267"}, "source": "v4", "split": "train"}
+{"text": "order no 5653 mei kuch aur hi cheez pakdi gayi hai", "intent": "wrong_item", "entities": {"order_id": "5653"}, "source": "v4", "split": "train"}
+{"text": "refund chahiye books ke liye", "intent": "refund_request", "entities": {"item": "books"}, "source": "v4", "split": "train"}
+{"text": "app 20 min se crash ho rhi hai", "intent": "app_issue", "entities": {"time": "20 min"}, "source": "v4", "split": "train"}
+{"text": "Mcdonalds se kurti liya tha kya, joke hai? cancel karo", "intent": "cancel_order", "entities": {"item": "kurti", "shop": "Mcdonalds"}, "source": "v4", "split": "train"}
+{"text": "183 rupaye gaye charger order confirm nahi hua", "intent": "payment_failed", "entities": {"amount": "183", "item": "charger"}, "source": "v4", "split": "train"}
+{"text": "burger king se kuch nahi mila sirf khali box aaya", "intent": "missing_item", "entities": {"shop": "burger king"}, "source": "v4", "split": "train"}
+{"text": "City Electronics se mobile world store wala order number ORD-36374765 aaya, 886 rs ka item hai par cable nahi", "intent": "missing_item", "entities": {"amount": "886 rs", "shop": "City Electronics", "order_id": "ORD-36374765"}, "source": "v4", "split": "train"}
+{"text": "Saman aaya hai lekin kuch missing tha. Kripya batao niche.", "intent": "missing_item", "entities": {}, "source": "v4", "split": "train"}
+{"text": "amazon se liya tha kuch nahi mila", "intent": "missing_item", "entities": {"shop": "amazon"}, "source": "v4", "split": "train"}
+{"text": "blinkit ne kya diya hai ye wo item hi nahi hai", "intent": "wrong_item", "entities": {"shop": "blinkit"}, "source": "v4", "split": "validation"}
+{"text": "jacket ka button khul raha hai, pls naya jacket bhej dena", "intent": "exchange_item", "entities": {"item": "jacket"}, "source": "v4", "split": "train"}
+{"text": "i ordered cake but got books, please replace or refund", "intent": "exchange_item", "entities": {"item": "cake", "received": "books"}, "source": "v4", "split": "train"}
+{"text": "aaj subah se fresh mart ki site pe images bhi nahi dikh rhi", "intent": "app_issue", "entities": {"shop": "fresh mart", "time": "aaj subah"}, "source": "v4", "split": "train"}
+{"text": "2 din se try kar raha hu, return karo", "intent": "return_item", "entities": {"time": "2 din"}, "source": "v4", "split": "train"}
+{"text": "kapoor shoes se refund karo karo", "intent": "refund_request", "entities": {"shop": "kapoor shoes"}, "source": "v4", "split": "train"}
+{"text": "mouse order kiya tha par kurti aayi 15 din pehle, return karo.", "intent": "return_item", "entities": {"item": "mouse", "received": "kurti", "time": "15 din"}, "source": "v4", "split": "train"}
+{"text": "order no OD78818932 me headphone ka address sara galat hai", "intent": "change_address", "entities": {"order_id": "OD78818932", "item": "headphone"}, "source": "v4", "split": "validation"}
+{"text": "order id 114 ke liye kisi real human se baat karna hai", "intent": "talk_to_human", "entities": {"order_id": "114"}, "source": "v4", "split": "train"}
+{"text": "blinkit delivery kha atki hai?", "intent": "order_status", "entities": {"shop": "blinkit"}, "source": "v4", "split": "train"}
+{"text": "quick cancel kar do order", "intent": "cancel_order", "entities": {}, "source": "v4", "split": "train"}
+{"text": "white books manga tha Mcdonalds ne laal ki bheji hai kya", "intent": "wrong_item", "entities": {"item": "white books", "received": "laal", "shop": "Mcdonalds"}, "source": "v4", "split": "train"}
+{"text": "meri jacket order id 336718 me kharab aayi hai, ₹466 wapas karo please.", "intent": "refund_request", "entities": {"amount": "₹466", "item": "jacket", "order_id": "336718"}, "source": "v4", "split": "train"}
+{"text": "khaana kharida tha par paise gaye order nahi bana", "intent": "payment_failed", "entities": {"item": "khaana"}, "source": "v4", "split": "validation"}
+{"text": "kal breakfast ka item return kiya tha, paise kab milenge?", "intent": "refund_status", "entities": {"time": "kal", "item": "breakfast"}, "source": "v4", "split": "train"}
+{"text": "refund status bta dijiye please", "intent": "refund_status", "entities": {}, "source": "v4", "split": "train"}
+{"text": "a one shop pe coupon code enter kiya, par bill same chal gaya", "intent": "coupon_issue", "entities": {"shop": "a one shop"}, "source": "v4", "split": "train"}
+{"text": "pizza ke liye ₹2899 diye the 45 days pehle par order nahi dikha", "intent": "payment_failed", "entities": {"amount": "₹2899", "time": "45 days", "item": "pizza"}, "source": "v4", "split": "train"}
+{"text": "city electronics ka coupon apply nhi ho raha hai bhai", "intent": "coupon_issue", "entities": {"shop": "city electronics"}, "source": "v4", "split": "train"}
+{"text": "swiggy app se address save karte hi kuch gadbad ho jata hai", "intent": "app_issue", "entities": {"shop": "swiggy"}, "source": "v4", "split": "train"}
+{"text": "laal bottle chahiye thi, pink aa gayi hai. 56295", "intent": "wrong_item", "entities": {"item": "laal bottle", "received": "pink", "order_id": "56295"}, "source": "v4", "split": "train"}
+{"text": "6 din se wait kar rahi hoon, cancel kijiye", "intent": "cancel_order", "entities": {"time": "6 din"}, "source": "v4", "split": "train"}
+{"text": "yaar, order number OD612 ke baare me insaan se baat karni hai", "intent": "talk_to_human", "entities": {"order_id": "OD612"}, "source": "v4", "split": "validation"}
+{"text": "jeans ke liye debit failed notification mila hai", "intent": "payment_failed", "entities": {"item": "jeans"}, "source": "v4", "split": "train"}
+{"text": "khaana kharab tha, refund chahiye", "intent": "refund_request", "entities": {"item": "khaana"}, "source": "v4", "split": "train"}
+{"text": "tamatar bheja tha ama books aa gaya parso se pehle return karo", "intent": "return_item", "entities": {"item": "tamatar", "received": "books", "time": "parso"}, "source": "v4", "split": "train"}
+{"text": "Krishna General Store ki books ki halat kharab hai", "intent": "damaged_item", "entities": {"item": "books", "shop": "Krishna General Store"}, "source": "v4", "split": "train"}
+{"text": "10 din se refund kiya hua hai ab tak nahi aya", "intent": "refund_status", "entities": {"time": "10 din"}, "source": "v4", "split": "train"}
+{"text": "order no 91966 ka paisa laao", "intent": "refund_request", "entities": {"order_id": "91966"}, "source": "v4", "split": "validation"}
+{"text": "Swiggy pe 787 rupaye ki chappal aayi hai jhadi hui", "intent": "damaged_item", "entities": {"amount": "787 rupaye", "shop": "Swiggy", "item": "chappal"}, "source": "v4", "split": "train"}
+{"text": "amazon se red kurti mangi thi, white aa gayi. order #373", "intent": "wrong_item", "entities": {"shop": "amazon", "item": "red kurti", "received": "white", "order_id": "#373"}, "source": "v4", "split": "train"}
+{"text": "order 79476 mai kuch cheezein hi nahi aayi hain", "intent": "missing_item", "entities": {"order_id": "79476"}, "source": "v4", "split": "train"}
+{"text": "rs 526 dekar mangaya tha par saman adhoora mila", "intent": "missing_item", "entities": {"amount": "rs 526"}, "source": "v4", "split": "train"}
+{"text": "shoes ka ek pair hi aaya aur dono toote hue", "intent": "damaged_item", "entities": {"item": "shoes"}, "source": "v4", "split": "train"}
+{"text": "Royal Bakery se order no 11379139 cancel karo, bread nahi chahiye, amount wapas karo", "intent": "cancel_order", "entities": {"shop": "Royal Bakery", "order_id": "11379139", "item": "bread"}, "source": "v4", "split": "train"}
+{"text": "upi se cut hua par screen pe error aa rha tha", "intent": "payment_failed", "entities": {}, "source": "v4", "split": "validation"}
+{"text": "jacket ek hafta se bheja nahi ja raha", "intent": "order_status", "entities": {"time": "ek hafta", "item": "jacket"}, "source": "v4", "split": "train"}
+{"text": "address change option nahi mil raha, help karo", "intent": "change_address", "entities": {}, "source": "v4", "split": "train"}
+{"text": "ek hafta se order cancel nahi ho raha, kya kare?", "intent": "cancel_order", "entities": {"time": "ek hafta"}, "source": "v4", "split": "train"}
+{"text": "deliver likha hai system mein, sach mein aaya kya tha?", "intent": "order_status", "entities": {}, "source": "v4", "split": "train"}
+{"text": "2 din pehle ka order cancel", "intent": "cancel_order", "entities": {"time": "2 din pehle"}, "source": "v4", "split": "train"}
+{"text": "chips order kiya tha box mei chai thi", "intent": "wrong_item", "entities": {"item": "chips", "received": "chai"}, "source": "v4", "split": "train"}
+{"text": "order 652311 me wrong size aya. replace karo.", "intent": "exchange_item", "entities": {"order_id": "652311"}, "source": "v4", "split": "train"}
+{"text": "dominos wale 50% off coupon kaam nahi kar raha aaj", "intent": "coupon_issue", "entities": {"shop": "dominos"}, "source": "v4", "split": "train"}
+{"text": "mcdonalds first order ka 100 off nahi aa raha, bataao kya karein?", "intent": "coupon_issue", "entities": {"shop": "mcdonalds"}, "source": "v4", "split": "train"}
+{"text": "gupta kirana ki list blank aa rhi hai", "intent": "app_issue", "entities": {"shop": "gupta kirana"}, "source": "v4", "split": "train"}
+{"text": "parso se baat karne ki koshish kar raha hoon order ORD-143525 ke bataye matter me", "intent": "talk_to_human", "entities": {"time": "parso", "order_id": "ORD-143525"}, "source": "v4", "split": "train"}
+{"text": "swiggy pe order no OD47218969 cancel karo turant, refund bana dena", "intent": "cancel_order", "entities": {"order_id": "OD47218969", "shop": "swiggy"}, "source": "v4", "split": "train"}
+{"text": "search bar mei kuch likhne par page band ho jata hai", "intent": "app_issue", "entities": {}, "source": "v4", "split": "train"}
+{"text": "bhai galti se galat pin code yaad aa gaya, address update karna hota hai", "intent": "change_address", "entities": {}, "source": "v4", "split": "train"}
+{"text": "burger king ka flat 100 off code work nahi kar raha bro", "intent": "coupon_issue", "entities": {"shop": "burger king"}, "source": "v4", "split": "train"}
+{"text": "Balaji Medical se liya tha bottle, return karna hai.", "intent": "return_item", "entities": {"shop": "Balaji Medical", "item": "bottle"}, "source": "v4", "split": "validation"}
+{"text": "mixer garbar hai, replace karo pls", "intent": "exchange_item", "entities": {"item": "mixer"}, "source": "v4", "split": "train"}
+{"text": "khana mangaya tha par headphone mila, OD9173", "intent": "wrong_item", "entities": {"item": "khana", "received": "headphone", "order_id": "OD9173"}, "source": "v4", "split": "train"}
+{"text": "Ye item mujhe pasand nahi aaya, kya main iska exchange karwa sakta hoon?", "intent": "exchange_item", "entities": {}, "source": "v4", "split": "train"}
+{"text": "tiffin order 521 ka refund karo", "intent": "refund_request", "entities": {"item": "tiffin", "order_id": "521"}, "source": "v4", "split": "train"}
+{"text": "order number 422 me charger ki address update karo pls", "intent": "change_address", "entities": {"order_id": "422", "item": "charger"}, "source": "v4", "split": "train"}
+{"text": "burger king ka combo discount issue ho rha hai, please check karo", "intent": "coupon_issue", "entities": {"shop": "burger king"}, "source": "v4", "split": "train"}
+{"text": "2899 rupaye cut hue 4 days se order place nahi hua", "intent": "payment_failed", "entities": {"amount": "2899 rupaye", "time": "4 days"}, "source": "v4", "split": "train"}
+{"text": "Kripya mera paisa wapas kijiye, service theek nahi thi.", "intent": "refund_request", "entities": {}, "source": "v4", "split": "train"}
+{"text": "Order is pending since parso for order id 65718766, I need to talk to human", "intent": "talk_to_human", "entities": {"order_id": "65718766", "time": "parso"}, "source": "v4", "split": "train"}
+{"text": "549 rupaye ke books mein se adhik hissa gaira hai", "intent": "missing_item", "entities": {"amount": "549 rupaye", "item": "books"}, "source": "v4", "split": "train"}
+{"text": "ek kichhe ghayab hai", "intent": "missing_item", "entities": {}, "source": "v4", "split": "train"}
+{"text": "meesho pe size filter select karne par screen freeze ho jate hai", "intent": "app_issue", "entities": {"shop": "meesho"}, "source": "v4", "split": "train"}
+{"text": "20 minute se ₹1949 atke hue hain", "intent": "payment_failed", "entities": {"time": "20 minute", "amount": "₹1949"}, "source": "v4", "split": "train"}
+{"text": "kal mixer ki payment ki thi Sharma Store par order nahi", "intent": "payment_failed", "entities": {"time": "kal", "item": "mixer", "shop": "Sharma Store"}, "source": "v4", "split": "train"}
+{"text": "khana order kiya tha, bill 999 rs ka hai par glass nahi", "intent": "missing_item", "entities": {"item": "khana", "amount": "999 rs"}, "source": "v4", "split": "train"}
+{"text": "watch maanga tha par food aaya hai, return karna hai.", "intent": "return_item", "entities": {"item": "watch", "received": "food"}, "source": "v4", "split": "train"}
+{"text": "order number 82227432 jaha kiya hai please batao", "intent": "order_status", "entities": {"order_id": "82227432"}, "source": "v4", "split": "train"}
+{"text": "Kuch cheez nahi mili aaj ki delivery mein. Kya karna hoga?", "intent": "missing_item", "entities": {}, "source": "v4", "split": "train"}
+{"text": "khaana khana ke refund me itna wait kyu hai?", "intent": "refund_status", "entities": {"item": "khaana"}, "source": "v4", "split": "train"}
+{"text": "kal ko pickup bola tha ab tak koi nahi aaya, return karna hai urgently", "intent": "return_item", "entities": {"time": "kal"}, "source": "v4", "split": "train"}
+{"text": "order mein coupon apply hua par total badha", "intent": "coupon_issue", "entities": {}, "source": "v4", "split": "train"}
+{"text": "parso se earphones order tha, app me delivered likha hai par hanth mein kuch nahi", "intent": "order_status", "entities": {"time": "parso", "item": "earphones"}, "source": "v4", "split": "train"}
+{"text": "monday ko order kiya tha, ab cancel karna hai", "intent": "cancel_order", "entities": {"time": "monday"}, "source": "v4", "split": "train"}
+{"text": "Ajio pe new user coupon show hi nahi ho raha", "intent": "coupon_issue", "entities": {"shop": "Ajio"}, "source": "v4", "split": "train"}
+{"text": "1699 rupees wala refund do", "intent": "refund_request", "entities": {"amount": "1699 rupees"}, "source": "v4", "split": "train"}
+{"text": "headphone cap missing rs 178", "intent": "missing_item", "entities": {"amount": "rs 178", "item": "headphone"}, "source": "v4", "split": "train"}
+{"text": "size select nahi ho rha", "intent": "app_issue", "entities": {}, "source": "v4", "split": "train"}
+{"text": "biryani house se ek hafta pehle order number OD827722 kiya tha, cancel karna hai", "intent": "cancel_order", "entities": {"shop": "biryani house", "time": "ek hafta pehle", "order_id": "OD827722"}, "source": "v4", "split": "train"}
+{"text": "kal se app freeze ho rha hai", "intent": "app_issue", "entities": {"time": "kal"}, "source": "v4", "split": "train"}
+{"text": "do ghante se cart add nahi ho pa rha", "intent": "app_issue", "entities": {"time": "do ghante"}, "source": "v4", "split": "train"}
+{"text": "pink power bank mangaya tha but white aya hai. correct wala bhejo.", "intent": "exchange_item", "entities": {"item": "pink power bank", "received": "white"}, "source": "v4", "split": "train"}
+{"text": "pichle hafte ka order, return karo", "intent": "return_item", "entities": {"time": "pichle hafte"}, "source": "v4", "split": "train"}
+{"text": "bhai Flipkart pe order 5936 lipstick chahiye thi laptop bag avaya", "intent": "wrong_item", "entities": {"item": "lipstick", "received": "laptop bag", "order_id": "5936", "shop": "Flipkart"}, "source": "v4", "split": "train"}
+{"text": "45 min late hai order 5227, kya hua", "intent": "order_status", "entities": {"time": "45 min", "order_id": "5227"}, "source": "v4", "split": "train"}
+{"text": "item from annapurna sweets is broken, kindly replace it else refund", "intent": "exchange_item", "entities": {"shop": "annapurna sweets"}, "source": "v4", "split": "train"}
+{"text": "₹915 ka refund ab tak nahi aaya", "intent": "refund_status", "entities": {"amount": "₹915"}, "source": "v4", "split": "train"}
+{"text": "please connect me to human agent, I have been on hold since 30 days for order 51622", "intent": "talk_to_human", "entities": {"time": "30 days", "order_id": "51622"}, "source": "v4", "split": "train"}
+{"text": "Punjabi Dhaba se 1299 rupaye ke shoes aaye, ye toot gaye the", "intent": "damaged_item", "entities": {"shop": "Punjabi Dhaba", "amount": "1299 rupaye", "item": "shoes"}, "source": "v4", "split": "train"}
+{"text": "Kapoor Shoes ki offer pe discount dikh raha hai par payment pe kam nahi ho raha", "intent": "coupon_issue", "entities": {"shop": "Kapoor Shoes"}, "source": "v4", "split": "train"}
+{"text": "Swiggy pe saree li thi order no ORD-5547, return karna hai", "intent": "return_item", "entities": {"shop": "Swiggy", "item": "saree", "order_id": "ORD-5547"}, "source": "v4", "split": "train"}
+{"text": "15 days se wait kar raha hoon, order no 744 cancel karo", "intent": "cancel_order", "entities": {"time": "15 days", "order_id": "744"}, "source": "v4", "split": "train"}
+{"text": "order OD484732 ki kurti ka refund monday se pendding hai", "intent": "refund_status", "entities": {"order_id": "OD484732", "time": "monday", "item": "kurti"}, "source": "v4", "split": "train"}
+{"text": "bhai bas ek choti si jagah galat likhi, address edit kar do pls", "intent": "change_address", "entities": {}, "source": "v4", "split": "validation"}
+{"text": "please cancel my order immediately", "intent": "cancel_order", "entities": {}, "source": "v4", "split": "train"}
+{"text": "plz speed up my refund process yaar", "intent": "refund_status", "entities": {}, "source": "v4", "split": "train"}
+{"text": "bot se kuch matlab nahi, koi human agent bhejo", "intent": "talk_to_human", "entities": {}, "source": "v4", "split": "train"}
+{"text": "daily needs shop ka 50 off code use karo to band ho jaata hai", "intent": "coupon_issue", "entities": {"shop": "daily needs shop"}, "source": "v4", "split": "train"}
+{"text": "power bank nahi aaya, saara refund de do", "intent": "refund_request", "entities": {"item": "power bank"}, "source": "v4", "split": "train"}
+{"text": "meesho pe 921 rs wala item aaya hai tootya hua", "intent": "damaged_item", "entities": {"amount": "921 rs", "shop": "meesho"}, "source": "v4", "split": "train"}
+{"text": "refund abhi tak nahi aaya, ek hafta ho gya", "intent": "refund_status", "entities": {"time": "ek hafta"}, "source": "v4", "split": "train"}
+{"text": "order no ORD-1245 mei lunch tha na chips mil gaye", "intent": "wrong_item", "entities": {"order_id": "ORD-1245", "item": "lunch", "received": "chips"}, "source": "v4", "split": "train"}
+{"text": "zomato subah se khana toh aana chahiye tha n", "intent": "order_status", "entities": {"shop": "zomato", "time": "subah", "item": "khana"}, "source": "v4", "split": "train"}
+{"text": "order id 17364 deliver mark kar diya tumne? kya hua ye", "intent": "order_status", "entities": {"order_id": "17364"}, "source": "v4", "split": "train"}
+{"text": "thik hai order number ORD-215315 amazon se kya hua", "intent": "order_status", "entities": {"order_id": "ORD-215315", "shop": "amazon"}, "source": "v4", "split": "train"}
+{"text": "maine mixer bhejwa tha par operation nahi ho raha, refund do.", "intent": "refund_request", "entities": {"item": "mixer"}, "source": "v4", "split": "validation"}
+{"text": "order cancel kaise kare?", "intent": "cancel_order", "entities": {}, "source": "v4", "split": "train"}
+{"text": "order number OD357 laal books came kaala, do replacement or refund", "intent": "exchange_item", "entities": {"item": "laal books", "received": "kaala", "order_id": "OD357"}, "source": "v4", "split": "validation"}
+{"text": "mandi wale ghar jaane wala tha, ab subah wala address chahiye", "intent": "change_address", "entities": {}, "source": "v4", "split": "train"}
+{"text": "thali waali return request pe response nahi de rahe, please help karo", "intent": "return_item", "entities": {"item": "thali"}, "source": "v4", "split": "validation"}
+{"text": "parso login hua tha abhi tak session expire ho rha hai", "intent": "app_issue", "entities": {"time": "parso"}, "source": "v4", "split": "train"}
+{"text": "order id OD399 me lunch miss", "intent": "missing_item", "entities": {"order_id": "OD399", "item": "lunch"}, "source": "v4", "split": "validation"}
+{"text": "45 days se ye screen aa rhi hai", "intent": "app_issue", "entities": {"time": "45 days"}, "source": "v4", "split": "train"}
+{"text": "kaala keyboard mangi thi, white aa gaya. 846", "intent": "wrong_item", "entities": {"item": "kaala keyboard", "received": "white", "order_id": "846"}, "source": "v4", "split": "train"}
+{"text": "OD417 ke liye insaan se baat karni hai", "intent": "talk_to_human", "entities": {"order_id": "OD417"}, "source": "v4", "split": "train"}
+{"text": "biryani house se toy car liya tha rs 2599 ka hisaab kharab ho gaya hai", "intent": "payment_failed", "entities": {"item": "toy car", "shop": "biryani house", "amount": "rs 2599"}, "source": "v4", "split": "train"}
+{"text": "20 din se app update nahi mil rha", "intent": "app_issue", "entities": {"time": "20 din"}, "source": "v4", "split": "train"}
