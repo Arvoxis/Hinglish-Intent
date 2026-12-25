@@ -4,6 +4,7 @@
 
 **A 2B language model, fine-tuned on a 6 GB laptop GPU, that turns messy Hinglish customer messages into structured JSON.**
 
+[![Tests](https://github.com/Arvoxis/Hinglish-Intent/actions/workflows/tests.yml/badge.svg)](https://github.com/Arvoxis/Hinglish-Intent/actions/workflows/tests.yml)
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.5.1-EE4C2C?logo=pytorch&logoColor=white)
 ![Transformers](https://img.shields.io/badge/Transformers-5.16-FFD21E?logo=huggingface&logoColor=black)

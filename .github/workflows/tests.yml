@@ -1,0 +1,24 @@
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+      # The API tests use a fake model, so torch and a GPU aren't needed
+      - run: |
+          grep -E '^(fastapi|pydantic|httpx|pytest)==' requirements.txt > ci-requirements.txt
+          pip install -r ci-requirements.txt
+      - run: python -m pytest tests
+      - run: python scripts/check_test_set.py
