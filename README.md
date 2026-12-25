@@ -11,6 +11,8 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.168-009688?logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-GPU-2496ED?logo=docker&logoColor=white)
 
+<img src="docs/demo.png" alt="Demo page showing the intent and details found in three Hinglish messages" width="640">
+
 </div>
 
 ## What it does
@@ -34,7 +36,7 @@ kinds of detail: item, item received instead, shop, time, amount and order numbe
 | Details F1, validation | not supported | **83.8%** |
 | Details F1, test (20 details) | not supported | **64.7%** |
 | Valid JSON | – | **100%** |
-| Time per message, RTX 3050 6 GB laptop | – | 0.84 s median, 1.13 s p95 |
+| Time per message, RTX 3050 6 GB laptop, plugged in | – | about 1 s (0.84 s median on test, 1.01 s on validation) |
 
 **The test set is still small.** One message out of 30 is not evidence that the model beats the baseline on
 real messages; its clear advantage so far is extracting details. More real messages are being collected.

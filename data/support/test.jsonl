@@ -42,3 +42,16 @@
 {"id": 42, "writer": "w1", "text": "maine raja store se apple mangaye but vo sab kharab nikle", "intent": "damaged_item", "entities": {"item": "apple", "shop": "raja store"}}
 {"id": 43, "writer": "w1", "text": "aapke fast service se kharab item aaya hai, return karo", "intent": "return_item", "entities": {}}
 {"id": 44, "writer": "w1", "text": "kitne din mei refund ka paise ayega? refund id 129939", "intent": "refund_status", "entities": {}}
+{"id": 45, "writer": "w7", "text": "Mera order 7 din se deliver nahi hua", "intent": "order_status", "entities": {"time": "7 din"}}
+{"id": 46, "writer": "w7", "text": "15 min hogaye par khana nahi aaya abhi tak", "intent": "order_status", "entities": {"item": "khana", "time": "15 min"}}
+{"id": 47, "writer": "w7", "text": "Mereko mera paisa refund chahiye", "intent": "refund_request", "entities": {}}
+{"id": 48, "writer": "w7", "text": "Mujhe product exchange karna hai", "intent": "exchange_item", "entities": {}}
+{"id": 49, "writer": "w7", "text": "Product ki quality bohot kharab hai", "intent": "damaged_item", "entities": {}}
+{"id": 50, "writer": "w7", "text": "Apke customer care me koi phone nahi utha raha", "intent": "talk_to_human", "entities": {}}
+{"id": 51, "writer": "w7", "text": "Mujhe sirf ye Wale product ka refund chahiye", "intent": "refund_request", "entities": {}}
+{"id": 52, "writer": "w7", "text": "Itna thanda kyu hai ye", "intent": "damaged_item", "entities": {}}
+{"id": 53, "writer": "w8", "text": "Hi, mera order delivered dikha raha hai. Lekin order mere ghar pe nahi mila hai.", "intent": "order_status", "entities": {}}
+{"id": 54, "writer": "w8", "text": "Maine return ke liye request raise kiya tha, lekin abhi tak return pickup initiate nahi hua hai.", "intent": "return_item", "entities": {}}
+{"id": 55, "writer": "w8", "text": "Mera khana abhi tak nahi aaya hai. Delivery time 35 mins tha abhi 50 mins se upar ho gaya hai. Bad service from restaurant.", "intent": "order_status", "entities": {"item": "khana", "time": "50 mins"}}
+{"id": 56, "writer": "w8", "text": "Mera coupon add ho gaya hai. Par balance dikha nahi raha hai.", "intent": "coupon_issue", "entities": {}}
+{"id": 57, "writer": "w8", "text": "Product return policy ke anusar maine product return kiya. Lekin, vendor return accept nahi ker raha hai", "intent": "return_item", "entities": {}}
