@@ -7,11 +7,13 @@ same message twice.
 Needs GEMINI_API_KEY or SARVAM_API_KEY in .env. Run from the project folder:
   python scripts/compare_llm.py gemini --on validation --limit 10   (a quick try)
   python scripts/compare_llm.py sarvam --on test
+  python scripts/compare_llm.py gemini --on test --group 20   (for a small daily limit)
 """
 
 import argparse
 import json
 import os
+import random
 import re
 import time
 
@@ -47,13 +49,13 @@ PROVIDERS = {
 }
 
 
-def ask(url: str, key: str, model: str, prompt: str, effort: str) -> dict:
+def ask(url: str, key: str, model: str, prompt: str, effort: str, max_tokens: int = 8000) -> dict:
     """Return the reply, how long it took and how many tokens it used."""
     body = {
         "model": model,
         "messages": [{"role": "user", "content": prompt}],
         "reasoning_effort": effort,
-        "max_tokens": 8000,  # hidden thinking counts too; 2000 cut some answers off
+        "max_tokens": max_tokens,  # hidden thinking counts too; 2000 cut some answers off
     }
     for attempt in range(15):
         start = time.perf_counter()
@@ -100,6 +102,25 @@ def json_part(reply: str) -> str:
     return found.group() if found else ""
 
 
+def ask_group(texts: list[str], intents: str, *provider) -> dict[str, str]:
+    """Send several messages in one request. Returns {message: reply} for those answered."""
+    rules = fill("compare_llm.md", {"intents": intents}).split("## Message")[0]
+    numbered = "\n".join(f"{n}. {text}" for n, text in enumerate(texts, start=1))
+    prompt = (
+        f"{rules}## Messages\nJudge each message on its own. They are from different customers.\n{numbered}\n\n"
+        "Return only a JSON array with one element per message, with no other text:\n"
+        '[{"number": 1, "intent": "...", "entities": {"item": "..."}}]\n'
+        "Use {} for entities when there are none."
+    )
+    reply = ask(*provider[:3], prompt, provider[3], max_tokens=30000)["reply"]
+    try:
+        answers = json.loads(reply[reply.index("[") : reply.rindex("]") + 1])
+    except ValueError:
+        return {}
+    by_number = {a.get("number"): a for a in answers if isinstance(a, dict)}
+    return {text: json.dumps(by_number[n], ensure_ascii=False) for n, text in enumerate(texts, start=1) if n in by_number}
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("provider", choices=PROVIDERS)
@@ -108,6 +129,7 @@ def main() -> None:
         "--effort", default="low", help="how much the model thinks first"
     )
     parser.add_argument("--limit", type=int, help="only use the first few messages")
+    parser.add_argument("--group", type=int, default=1, help="messages per request")
     args = parser.parse_args()
     provider = PROVIDERS[args.provider]
     model, url, key_name = provider["model"], provider["url"], provider["key"]
@@ -130,10 +152,25 @@ def main() -> None:
     )
 
     SAVE_DIR.mkdir(parents=True, exist_ok=True)
+    group = f"_group{args.group}" if args.group > 1 else ""
     save_file = (
-        SAVE_DIR / f"{re.sub(r'[^A-Za-z0-9.-]+', '_', model)}_{args.effort}.jsonl"
+        SAVE_DIR / f"{re.sub(r'[^A-Za-z0-9.-]+', '_', model)}_{args.effort}{group}.jsonl"
     )
     saved = {row["text"]: row for row in read_jsonl(save_file)}
+    if args.group > 1:
+        todo = [text for text in rows["text"] if text not in saved]
+        random.Random(0).shuffle(todo)  # so neighbouring messages don't hint at each other
+        for start in range(0, len(todo), args.group):
+            batch = todo[start : start + args.group]
+            replies = ask_group(batch, intents, url, key, model, args.effort)
+            with save_file.open("a", encoding="utf-8", newline="\n") as file:
+                for text, reply in replies.items():
+                    saved[text] = {"text": text, "reply": reply}
+                    file.write(json.dumps(saved[text], ensure_ascii=False) + "\n")
+            print(f"{len(replies)} of {len(batch)} answered", flush=True)
+        if missing := sum(text not in saved for text in rows["text"]):
+            raise SystemExit(f"{missing} messages got no answer. Run the same command again.")
+
     for number, text in enumerate(rows["text"], start=1):
         if text in saved:
             continue
@@ -149,13 +186,15 @@ def main() -> None:
 
     results = pd.DataFrame([saved[text] for text in rows["text"]])
     scores = score_answers(rows, [json_part(reply) for reply in results["reply"]])
-    cost = (
-        results["input_tokens"].mean() * price_in
-        + results["output_tokens"].mean() * price_out
-    )
     print(f"\n{model} (effort {args.effort}) on {len(rows)} {args.on} messages")
     print(
         f"  intent {scores['intent']:.1%}  details F1 {scores['details_f1']:.1%}  valid {scores['valid']:.0%}"
+    )
+    if args.group > 1:
+        return  # speed and cost only mean something with one message per request
+    cost = (
+        results["input_tokens"].mean() * price_in
+        + results["output_tokens"].mean() * price_out
     )
     print(
         f"  seconds/message {results['seconds'].median():.2f} typical, {results['seconds'].quantile(0.95):.2f} slow (p95)"

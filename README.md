@@ -30,20 +30,44 @@ kinds of detail: item, item received instead, shop, time, amount and order numbe
 
 ## Results
 
-| | TF-IDF + logistic regression | **Fine-tuned Qwen3.5-2B** |
-|---|---|---|
-| Intent accuracy, validation (183 AI-written messages) | 88.0% | **92.3%** |
-| Intent accuracy, test (30 messages from 5 real people) | 27 / 30 | **28 / 30** |
-| Details F1, validation | not supported | **83.8%** |
-| Details F1, test (20 details) | not supported | **64.7%** |
-| Valid JSON | – | **100%** |
-| Time per message, RTX 3050 6 GB laptop, plugged in | – | about 1 s (0.84 s median on test, 1.01 s on validation) |
+**60 real messages from 7 people**, kept out of training and never used to choose or tune a model.
 
-**The test set is still small.** One message out of 30 is not evidence that the model beats the baseline on
-real messages; its clear advantage so far is extracting details. More real messages are being collected.
+| | Intent | Details F1 | Time per message | Cost per 1,000 |
+|---|---|---|---|---|
+| TF-IDF + logistic regression | 54 / 60 | not supported | – | – |
+| **This model (2B, fine-tuned)** | **56 / 60** | **62.3%** | **about 1 s, on a laptop GPU** | **no API fee** |
+| Sarvam 105B (API) | 60 / 60 | 87.2% | 2.4 s | ₹38 |
+| Gemini Helium (API) | 60 / 60 | 97.2% | not measured | not measured |
+
+**The large models are better, mainly at details.** That gap is well outside chance (95% range: 8 to 43 points
+behind Sarvam, 20 to 52 behind Gemini). The intent differences, including this model's lead over TF-IDF, are too
+small to call with 60 messages.
+
+What the small model offers instead: it runs offline on a 6 GB laptop, has no per-message fee, and keeps customer
+messages on your own machine.
+
+<details>
+<summary>How the comparison was run</summary>
+
+- The hosted models got the full labelling rules in their prompt, with low reasoning effort.
+- Gemini received 20 messages per request because of its free-tier limit, so its speed and cost aren't reported.
+- This model's speed was measured separately with the laptop plugged in: 1.09 s median on 30 validation messages.
+- The test labels were drafted by an LLM that isn't in this table and then reviewed by me. That may favour
+  large models, which could share its judgement on borderline cases.
+- 27 of the 60 messages are my own, and the training data imitates my style. On the other 33, this model got 29
+  intents right and TF-IDF 28.
+- The first 30 messages were also scored during development, for three versions of this model. The final version was
+  chosen on validation, and even scored lower on those 30 than the one before it (28 against 30).
+- One general complaint fitted none of the 14 intents and was [left out](data/support/out_of_scope.jsonl).
+- On 183 AI-written validation messages, which favour this model, it scored 92.3% on intent and 83.8% on details,
+  against 91.3% and 85.6% for Sarvam and 88.0% on intent for TF-IDF.
+
+</details>
 
 ## What I learned
 
+- **Validation on synthetic data was too optimistic.** On AI-written messages this model looked level with
+  Sarvam 105B. On real messages it fell clearly behind on details. Only the human-written test showed that.
 - **Clean labels beat more training.** Many of the first model's "mistakes" were errors in the answer key.
   Correcting the validation labels alone moved details F1 from 67.7% to 76.7%, with no change to the model.
 - **Targeted data fixes specific gaps.** The first training set had almost no amounts, shops or order
@@ -61,7 +85,7 @@ real messages; its clear advantage so far is extracting details. More real messa
 1. **Data.** Qwen3.8-27B wrote messages in the style of 13 real examples. gpt-oss labelled each one without
    being told the intended intent, and disagreements were dropped. I reviewed a random sample of 196 and
    removed about 10%.
-2. **Test set.** Real messages from 5 people, kept out of training. Generated messages that were too similar
+2. **Test set.** Real messages from 7 people, kept out of training. Generated messages that were too similar
    to a test message were removed. Labels were AI-drafted from [written rules](data/support/LABELS.md) and
    reviewed by me.
 3. **Model choice.** Three small models compared with the same few-shot prompt before any training.
@@ -111,6 +135,9 @@ python -m pytest tests            # uses a fake model, so no GPU needed
 ## Limitations
 
 - The training messages are AI-written, and most weren't checked by hand. Expect some wrong labels.
+- It misses details in formats the training data lacked. "order no 102" never appeared there, only forms like
+  "ORD-27479", so it doesn't pick that number up.
+- It gave no usable answer for 2 of the 60 test messages, both about returns that were already in progress.
 - One intent per message. If a customer asks for two things, it returns the first.
 - It covers online shopping and food delivery only. There is no "none of these" intent, so other text gets a
   wrong label or no answer.

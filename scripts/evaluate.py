@@ -37,6 +37,9 @@ def main() -> None:
     ]  # one at a time, like real customers
     # score_answers reads replies as text, so turn each result back into its JSON answer
     replies = [json.dumps(r) if r["valid"] else "" for r in results]
+    save_file = ROOT / "data" / "raw" / "llm_replies" / f"ours_{args.on}.json"
+    save_file.parent.mkdir(parents=True, exist_ok=True)
+    save_file.write_text(json.dumps(dict(zip(rows["text"], replies, strict=True)), ensure_ascii=False), encoding="utf-8")
     times = pd.Series([r["latency_ms"] for r in results]) / 1000
 
     groups = {"all": rows["text"].notna()}

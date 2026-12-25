@@ -55,3 +55,6 @@
 {"id": 55, "writer": "w8", "text": "Mera khana abhi tak nahi aaya hai. Delivery time 35 mins tha abhi 50 mins se upar ho gaya hai. Bad service from restaurant.", "intent": "order_status", "entities": {"item": "khana", "time": "50 mins"}}
 {"id": 56, "writer": "w8", "text": "Mera coupon add ho gaya hai. Par balance dikha nahi raha hai.", "intent": "coupon_issue", "entities": {}}
 {"id": 57, "writer": "w8", "text": "Product return policy ke anusar maine product return kiya. Lekin, vendor return accept nahi ker raha hai", "intent": "return_item", "entities": {}}
+{"id": 58, "writer": "w1", "text": "abey aur kitna time hai yaar, breakfast jaldi bhejoo", "intent": "order_status", "entities": {"item": "breakfast"}}
+{"id": 59, "writer": "w1", "text": "maine ek usb adaptor order kiya tha vo ab tak nhi aaya hai", "intent": "order_status", "entities": {"item": "usb adaptor"}}
+{"id": 60, "writer": "w1", "text": "phone order kiya tha but sath mei charger nahi hai", "intent": "missing_item", "entities": {"item": "phone"}}
