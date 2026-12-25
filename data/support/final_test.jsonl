@@ -1,0 +1,25 @@
+{"id": 1, "writer": "f1", "text": "meine fresh mart se 10 aande mangaye the par bas 6 hi aaye hai, baaki 4 bhejo", "intent": "missing_item", "entities": {"item": "aande", "shop": "fresh mart"}}
+{"id": 2, "writer": "f1", "text": "abey yaar 40 min pehle order kiya tha ice cream, when will it come?", "intent": "order_status", "entities": {"item": "ice cream", "time": "40 min pehle"}}
+{"id": 3, "writer": "f1", "text": "i applied the first200 coupon for polar bear but vo kaam nhi kar raha hei.", "intent": "coupon_issue", "entities": {"shop": "polar bear"}}
+{"id": 4, "writer": "f1", "text": "maine laal jogger mangaye the size S but aapne size L diya hai, exchange karo", "intent": "exchange_item", "entities": {"item": "laal jogger"}}
+{"id": 5, "writer": "f1", "text": "maine zara ka shirt mangaya tha tumlog ne toh hnm ka de diya, return karo isko", "intent": "return_item", "entities": {"item": "zara ka shirt", "received": "hnm"}}
+{"id": 6, "writer": "f1", "text": "yaar order no 129aD293 check karo, 15 min pehle kiya tha kab ayega, app mei toh 10 min delivery likha hai", "intent": "order_status", "entities": {"order_id": "129aD293", "time": "15 min pehle"}}
+{"id": 7, "writer": "f1", "text": "bhaisahab mujhe batao ki ye 2L dudh ke jagah 5L kyu aaya hai? return karo", "intent": "return_item", "entities": {"item": "dudh"}}
+{"id": 8, "writer": "f1", "text": "i have a issue. maine gpay kiya hai for my lunch order but order register nahi hua hai, payment is processed", "intent": "payment_failed", "entities": {"item": "lunch"}}
+{"id": 9, "writer": "f1", "text": "bro check order id 1ad923 because mujhe receive nahi hua hai, it show's delivered in the app", "intent": "order_status", "entities": {"order_id": "1ad923"}}
+{"id": 10, "writer": "f1", "text": "ye aap bahut lag kar rha hai, server issue or my network?", "intent": "app_issue", "entities": {}}
+{"id": 11, "writer": "f2", "text": "maine kuch aur design order kiya or ye koi or design aa gaya, return karo", "intent": "return_item", "entities": {}}
+{"id": 12, "writer": "f2", "text": "bhai chicken  chilli order ki thi, kaha hai?", "intent": "order_status", "entities": {"item": "chicken  chilli"}}
+{"id": 13, "writer": "f2", "text": "bhai jaldi khaan lao yaar bhook lag rahi hai", "intent": "order_status", "entities": {"item": "khaan"}}
+{"id": 14, "writer": "f2", "text": "ye juice itna khatta kyo hai?", "intent": "damaged_item", "entities": {"item": "juice"}}
+{"id": 15, "writer": "f2", "text": "bhai thoda sugar syrup maanga that ye apne kya de diya?", "intent": "wrong_item", "entities": {"item": "sugar syrup"}}
+{"id": 16, "writer": "f2", "text": "maine sneakers magaya tha aur delivered dikkha raha hai, but wo mujhe nhi mila hai!", "intent": "order_status", "entities": {"item": "sneakers"}}
+{"id": 17, "writer": "f2", "text": "yaar ye shirt photo mei accha lag raha hai but idhar asli me accha nhi lag raha hai.", "intent": "wrong_item", "entities": {"item": "shirt"}}
+{"id": 18, "writer": "f2", "text": "bhai maine mani biriyani mangaya tha ye birbal kyo aa gaya?", "intent": "wrong_item", "entities": {"item": "mani biriyani", "received": "birbal"}}
+{"id": 19, "writer": "f2", "text": "i think mera order flat f-64 me de diya but actually f-65 me dena tha.", "intent": "change_address", "entities": {}}
+{"id": 20, "writer": "f2", "text": "are ye blanket  me soft likha but ye to bahot stiff hai!", "intent": "wrong_item", "entities": {"item": "blanket"}}
+{"id": 21, "writer": "f2", "text": "bhai usme likha tha 4 inches ka cupboaard hai, but ye to 5 nikla!", "intent": "wrong_item", "entities": {"item": "cupboaard"}}
+{"id": 22, "writer": "f2", "text": "bhai order number 31j9838f4 kaha hai?", "intent": "order_status", "entities": {"order_id": "31j9838f4"}}
+{"id": 23, "writer": "f2", "text": "mera order number 2hdf754y hai, itna late kar rahe ho aur fir bhi diya to galat order number diya , 2nf7854n4!", "intent": "wrong_item", "entities": {"order_id": "2hdf754y"}}
+{"id": 24, "writer": "f2", "text": "bhai yellow  and bright light order kiya tha aur ye white aur dim light aa gaya, bhai jaldi replace karo.", "intent": "exchange_item", "entities": {"item": "yellow  and bright light", "received": "white aur dim light"}}
+{"id": 25, "writer": "f2", "text": "bhai maine 14th dec ko ek court order kiya tha, aaj 24th hai, vo log bol rahe the ki 19th dec tak aa jayega, aur mujhe kal function me jaana hai kya kar rahe ho bhai, paisa bhi pura nhi dunga aur ratings bhi kam dunga.", "intent": "order_status", "entities": {"item": "court", "time": "14th dec"}}
